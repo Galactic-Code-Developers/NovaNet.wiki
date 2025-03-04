@@ -134,7 +134,7 @@ NovaNet penalizes validators who:
 
 Penalties are calculated as:
 
-$$P_s = R_v \times Slashing\_Penalty$$
+$$P_s = R_v \times Slashing Penalty$$
 
 where:
 - $$P_s$$ = Slashing penalty
