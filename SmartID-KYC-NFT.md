@@ -28,7 +28,7 @@ SmartID KYC NFTs are soulbound tokens (SBTs) that represent verified digital ide
 $$ID_{Smart} = H_{QSH}(P) \cdot ZK_{proof}$$
 
 Where:
-- $$H_{QSH}(P)$$* = Quantum-secure hash of personal identity data  
+- $$H_{QSH}(P)$$ = Quantum-secure hash of personal identity data  
 - $$ZK_{proof}$$ = Zero-Knowledge Proof ensuring identity verification  
 - $$ID_{Smart}$$ = Non-transferable SmartID NFT  
 
