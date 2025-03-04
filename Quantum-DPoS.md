@@ -45,9 +45,9 @@ $$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$$
 
 
 Where:  
-- ** $$V_{selected}$$** is the **final list of selected validators**  
-- ** $$S_{voter}$$ ** is the **stake contribution of voters**  
-- ** $$A(v)## ** is the **AI fairness weight assigned to each validator**  
+-  $$V_{selected}$$ is the **final list of selected validators**  
+-  $$S_{voter}$$ is the **stake contribution of voters**  
+-  $$A(v)$$ is the **AI fairness weight assigned to each validator**  
 
 ✔ **Ensures small validators have a fair chance**  
 ✔ **Eliminates validator oligarchy and prevents centralization**  
@@ -63,9 +63,8 @@ Traditional DPoS uses **classical cryptography**, which is **vulnerable to quant
 ✔ **Quantum Zero-Knowledge Proof Acceleration (QD-ZKA)**  
 
 #### **Quantum Hashing for Transaction Integrity:**
-\\[
-H_q = H_m \\times QR_h
-\\]
+
+$$H_q = H_m \\times QR_h$$
 
 ✔ **Ensures validator transactions remain immutable and quantum-resistant**  
 ✔ **Prevents Sybil attacks and malicious validator tampering**  
@@ -78,13 +77,13 @@ Traditional blockchains **rotate validators in a predictable way**, leading to *
 NovaNet’s **Q-DPoS eliminates this flaw** using **Quantum Superposition Validator Assignment**.
 
 #### **Mathematical Model:**
-\\[
-\\Psi_v = \\sum_{i=1}^{N} \\alpha_i |V_i\\rangle
-\\]
+
+$$Psi_v = \\sum_{i=1}^{N} \\alpha_i |V_i\\rangle$$
+
 
 Where:  
-- **\\( \\Psi_v \\)** is the **quantum superposition state of all validators**  
-- **\\( |V_i\\rangle \\)** is the **validator’s quantum state representation**  
+- $$Psi_v$$ is the **quantum superposition state of all validators**  
+- $$|V_i\\rangle$$ is the **validator’s quantum state representation**  
 
 ✔ **Ensures validators are rotated instantaneously without predictability**  
 ✔ **Prevents validator collusion and governance manipulation**  
