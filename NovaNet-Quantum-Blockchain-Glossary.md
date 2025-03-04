@@ -1,0 +1,1 @@
+NovaNet Quantum Blockchain Glossary
