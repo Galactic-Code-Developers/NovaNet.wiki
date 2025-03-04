@@ -90,17 +90,20 @@ Where:
 * **Stronger privacy compared to classical ZKPs**  
 
 ### **🔹 Post-Quantum Secure ZK Verifications**
+
 * **Prevents future quantum decryption attacks**  
 * **Ensures blockchain security against future quantum computers**  
 
 ### **🔹 AI-Optimized Fraud Detection**
+
 * **AI-enhanced verification detects malicious proofs**  
 * **Prevents attackers from manipulating ZK transactions**  
 
 ---
 
 ## **4. Implementation in NovaNet**
-NovaNet’s **Quantum-Assisted ZK-Proofs (Q-ZKPs) are fully integrated into:**  
+NovaNet’s **Quantum-Assisted ZK-Proofs (Q-ZKPs) are fully integrated into:**
+  
 🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
 🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
 
