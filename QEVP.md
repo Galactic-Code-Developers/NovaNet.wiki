@@ -40,9 +40,9 @@ Once validators are selected, QEVP **uses Quantum Random Number Generators (QRNG
 $$P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}$$
 
 where:  
-- **\\( S(v_i) \\)** is the **stake weight of validator \\( v_i \\)**  
-- **\\( F(v_i) \\)** is the **AI-driven fairness adjustment factor**  
-- **\\( Q(v_i) \\)** is the **Quantum Randomness factor from QRNG**  
+- $$S(v_i)$$ is the **stake weight of validator $$v_i$$**  
+- $$F(v_i)$$ is the **AI-driven fairness adjustment factor**  
+- $$Q(v_i)$$ is the **Quantum Randomness factor from QRNG**  
 
 * **No validator can manipulate the election process**  
 * **Prevents validator stagnation and long-term validator dominance**  
@@ -61,7 +61,7 @@ $$L(v) = \\frac{1}{N} \\sum_{i=1}^{N} P_q(v_i) \\times W(v_i)$$
 
 
 Where:  
-- $$ L(v)$$ is the **assigned workload for validator $$v$$**  
+- $$L(v)$$ is the **assigned workload for validator $$v$$**  
 - $$W(v_i)$$ represents **historical validator performance scores**  
 
 * **Ensures validator workload is fairly distributed**  
@@ -120,7 +120,7 @@ NovaNet’s **Quantum Entangled Validator Pools (QEVP) are fully integrated into
 
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 🔗 [Quantum-Assisted ZK-Rollups (NovaZK)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaZK)  
 
 ---
