@@ -47,9 +47,9 @@ NovaNet is being deployed in **four phases**:
 ---
 
 ## NovaNet Ecosystem
-🔹 **NOVA Token** – Used for staking, validator rewards, and governance.  
-🔹 **AI-Powered Governance** – Prevents manipulation of voting power.  
-🔹 **Cross-Chain Interoperability** – NovaNet is designed to **connect with Ethereum, Solana, and Polkadot**.
+**NOVA Token** – Used for staking, validator rewards, and governance.  
+**AI-Powered Governance** – Prevents manipulation of voting power.  
+**Cross-Chain Interoperability** – NovaNet is designed to **connect with Ethereum, Solana, and Polkadot**.
 
 ---
 
