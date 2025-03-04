@@ -150,7 +150,7 @@ contract QBSKYC {
 
 ---
 
-## **6. Conclusion: Why QBS is the Future of Blockchain Security**
+## **6. Why QBS is the Future of Blockchain Security**
 Quantum computing threatens **traditional blockchain cryptography**. **Quantum-Resistant Blockchain Security (QBS)**:
 * **Eliminates vulnerabilities in classical digital signatures.**  
 * **Ensures smart contract execution remains quantum-secure.**  
