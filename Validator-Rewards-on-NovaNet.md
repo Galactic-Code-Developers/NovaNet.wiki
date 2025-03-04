@@ -25,15 +25,13 @@ Validators earn rewards based on:
 
 The reward formula is:
 
-\[
-R_v = BBR \times VSW \times NPM
-\]
+$$R_v = BBR \times VSW \times NPM$$
 
 where:
-- **\( R_v \)** = Total validator reward
-- **\( BBR \)** = Base block reward (in NOVA tokens)
-- **\( VSW \)** = Staking weight of validator
-- **\( NPM \)** = AI-based performance multiplier
+- $$R_v$$ = Total validator reward
+- $$BBR$$ = Base block reward (in NOVA tokens)
+- $$VSW$$ = Staking weight of validator
+- $$NPM$$ = AI-based performance multiplier
 
 ✔ **This ensures fair distribution and prevents centralization risks.**
 
@@ -64,7 +62,7 @@ Save and exit (`CTRL + X`, `Y`, `ENTER`).
 ---
 
 ## **3. Enabling AI-Driven Reward Optimization**
-NovaNet uses **AI-powered governance** to optimize validator rewards, preventing **stake dominance** and ensuring **fair validator distribution**.
+NovaNet uses AI-powered governance to optimize validator rewards, preventing stake dominance and ensuring fair validator distribution.
 
 To enable AI-based scaling:
 
