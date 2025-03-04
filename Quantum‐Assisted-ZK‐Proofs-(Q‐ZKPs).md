@@ -25,14 +25,14 @@ A standard Zero-Knowledge Proof operates using the following equation:
 
 $$ P_{ZK} = H_m(T) $$
 
-where:  
-- $$H_m(T)$$ is the **traditional cryptographic hash of a transaction $$T$$  
+Where:  
+- $$H_m(T)$$ is the **traditional cryptographic hash of a transaction** $$T$$  
 
 NovaNet’s Q-ZKPs introduce a quantum-enhanced variation:
 
 $$ P_{QZK} = H_q(T) $$
 
-where:  
+Where:  
 - $$ H_q(T) = H_m(T) \\times QR_h$$$ (Quantum-Enhanced Hashing)  
 - $$ QR_h $$ represents the quantum entropy factor  
 
