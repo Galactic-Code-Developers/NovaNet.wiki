@@ -133,9 +133,9 @@ Where:
 ## **6. DID Implementation in NovaNet**
 NovaNet integrates **DID into its Quantum Blockchain Infrastructure** using:
 
-** * Layer-1 Blockchain:** **Immutable, quantum-resistant storage for identities.**  
-** * Post-Quantum Cryptography:** **Prevents quantum-based attacks on digital signatures.**  
-** * Zero-Knowledge Proofs:** **Ensures privacy and confidentiality in identity verification.**  
+** Layer-1 Blockchain:** **Immutable, quantum-resistant storage for identities.**  
+** Post-Quantum Cryptography:** **Prevents quantum-based attacks on digital signatures.**  
+** Zero-Knowledge Proofs:** **Ensures privacy and confidentiality in identity verification.**  
 
 * **A fully decentralized and quantum-secure identity ecosystem.**  
 
