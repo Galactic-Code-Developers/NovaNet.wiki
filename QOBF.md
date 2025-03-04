@@ -18,81 +18,81 @@ QOBF **optimizes blockchain finality** through three core innovations:
 ### **1.1 Quantum-Assisted Validator Selection (QAVS)**
 NovaNet selects validators for block finalization using **Quantum Random Number Generators (QRNGs)** and **AI-based fairness scaling**.
 
-✔ **Ensures unbiased validator selection**  
-✔ **Prevents staking monopolization**  
-✔ **Optimizes validator rotations dynamically**  
+* **Ensures unbiased validator selection**  
+* **Prevents staking monopolization**  
+* **Optimizes validator rotations dynamically**  
 
 **Mathematical Model for Quantum Validator Selection:**
-\[
-V_{final} = H_{QRNG}(S) \times W_{AI}
-\]
-Where:
-- **\( V_{final} \)** = Finalized validator set  
-- **\( H_{QRNG}(S) \)** = Quantum-random hash function for stake distribution  
-- **\( W_{AI} \)** = AI-weighted fairness adjustment  
 
-✔ **Ensures validator selection is truly random and secure**  
+$$V_{final} = H_{QRNG}(S) \times W_{AI}$$
+
+Where:
+- $$V_{final}$$ = Finalized validator set  
+- $$H_{QRNG}(S)$$ = Quantum-random hash function for stake distribution  
+- $$W_{AI}$$ = AI-weighted fairness adjustment  
+
+* **Ensures validator selection is truly random and secure**  
 
 ---
 
 ### **1.2 Quantum Randomized Block Finalization**
 NovaNet’s QOBF achieves **instant finality** by integrating **quantum state superposition** in block finalization.
 
-✔ **No need for multiple confirmations**  
-✔ **Prevents chain reorganization attacks**  
-✔ **Reduces time-to-finality to milliseconds**  
+* **No need for multiple confirmations**  
+* **Prevents chain reorganization attacks**  
+* **Reduces time-to-finality to milliseconds**  
 
 **Quantum Block Finalization Model:**
-\[
-B_{final} = \sum_{i=1}^{N} |B_i\rangle
-\]
-Where:
-- **\( B_{final} \)** = Quantum-finalized block state  
-- **\( B_i \)** = Candidate blocks in superposition  
-- **\( N \)** = Number of validator-confirmed blocks  
 
-✔ **Ensures only one valid block is finalized per round**  
+$$B_{final} = \sum_{i=1}^{N} |B_i\rangle$$
+
+Where:
+- $$B_{final}$$* = Quantum-finalized block state  
+- $$B_i$$ = Candidate blocks in superposition  
+- $$N$$ = Number of validator-confirmed blocks  
+
+* **Ensures only one valid block is finalized per round**  
 
 ---
 
 ### **1.3 Post-Quantum Cryptographic Security**
-QOBF secures **finalized blocks** with **Post-Quantum Cryptography (PQC)**, ensuring **quantum-safe transaction finality**.
+QOBF secures finalized blocks with Post-Quantum Cryptography (PQC), ensuring quantum-safe transaction finality.
 
-✔ **Uses Lattice-Based Cryptography (CRYSTALS-DILITHIUM, FALCON)**  
-✔ **Prevents quantum decryption attacks on blockchain state**  
-✔ **Ensures immutability against future quantum computing threats**  
+* **Uses Lattice-Based Cryptography (CRYSTALS-DILITHIUM, FALCON)**  
+* **Prevents quantum decryption attacks on blockchain state**  
+* **Ensures immutability against future quantum computing threats**  
 
 **Mathematical Model for Quantum-Secure Finality Signatures:**
-\[
-\sigma_{final} = H_{lattice}(B_{final}) \cdot S + e
-\]
-Where:
-- **\( H_{lattice} \)** = Lattice-based cryptographic hash  
-- **\( B_{final} \)** = Finalized block state  
-- **\( S \)** = Validator signing key  
-- **\( e \)** = Error vector for quantum-resistance  
 
-✔ **Ensures block finality is cryptographically secured from quantum attacks**  
+$$\sigma_{final} = H_{lattice}(B_{final}) \cdot S + e$$
+
+Where:
+- $$H_{lattice}$$ = Lattice-based cryptographic hash  
+- $$B_{final}$$* = Finalized block state  
+- $$S$$ = Validator signing key  
+- $$e$$ = Error vector for quantum-resistance  
+
+* **Ensures block finality is cryptographically secured from quantum attacks**  
 
 ---
 
 ## **2. AI-Powered Block Finalization Optimization**
 NovaNet integrates **AI-driven block finalization**, analyzing **network conditions, validator performance, and staking fairness**.
 
-✔ **Predicts block congestion and optimizes finalization time**  
-✔ **Prevents validator collusion using AI-detected anomalies**  
-✔ **Ensures fair reward distribution for finalization nodes**  
+* **Predicts block congestion and optimizes finalization time**  
+* **Prevents validator collusion using AI-detected anomalies**  
+* **Ensures fair reward distribution for finalization nodes**  
 
 **AI-Based Block Finalization Adjustment:**
-\[
-T_{final} = T_{raw} \times (1 - \alpha_{AI})
-\]
-Where:
-- **\( T_{final} \)** = Optimized finality time  
-- **\( T_{raw} \)** = Default finalization time  
-- **\( \alpha_{AI} \)** = AI-driven optimization factor  
 
-✔ **Finality time is reduced dynamically, ensuring maximum efficiency**  
+$$T_{final} = T_{raw} \times (1 - \alpha_{AI})$$
+
+Where:
+- $$T_{final}$$ = Optimized finality time  
+- $$T_{raw}$$ = Default finalization time  
+- $$\alpha_{AI}$$ = AI-driven optimization factor  
+
+* **Finality time is reduced dynamically, ensuring maximum efficiency**  
 
 ---
 
@@ -105,7 +105,7 @@ Where:
 | **Validator Selection** | Deterministic | **Quantum Randomness (QRNG)** |
 | **Scalability** | Limited | **High TPS, Instant Finality** |
 
-✔ **QOBF eliminates blockchain inefficiencies while ensuring quantum-resistant finality.**  
+* **QOBF eliminates blockchain inefficiencies while ensuring quantum-resistant finality.**  
 
 ---
 
@@ -115,7 +115,7 @@ Where:
 💰 **DeFi & Smart Contracts** – Finalizes smart contract transactions without risk of double-spending.  
 🏛 **AI-Governed Consensus Mechanisms** – AI-optimized validator selection prevents manipulation.  
 
-✔ **QOBF is designed for high-performance blockchain applications.**  
+* **QOBF is designed for high-performance blockchain applications.**  
 
 ---
 
@@ -132,7 +132,7 @@ NovaNet’s **Quantum-Optimized Block Finality (QOBF)** revolutionizes blockchai
 
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 🔗 [Quantum-Assisted Validator Selection (QAVS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVS)  
 🔗 [Quantum Secure Blockchain Architecture](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSBA)  
 
