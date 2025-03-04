@@ -1,14 +1,15 @@
 # Quantum Delegated Proof-of-Stake (Q-DPoS)
 
 ## **Introduction**
-Quantum Delegated Proof-of-Stake (**Q-DPoS**) is a **next-generation consensus mechanism** that combines:  
-✔ **Quantum Random Number Generators (QRNGs)** for validator selection  
-✔ **AI-Optimized Voting Fairness** to prevent validator monopolization  
-✔ **Quantum-Secured Cryptography (Post-Quantum Cryptography - PQC)** for security  
-✔ **Quantum Entangled Validator Pools (QEVP)** to eliminate collusion risks  
-✔ **Instantaneous Validator Rotation Using Quantum Superposition**  
+Quantum Delegated Proof-of-Stake (**Q-DPoS**) is a **next-generation consensus mechanism** that combines:
+  
+∙ **Quantum Random Number Generators (QRNGs)** for validator selection  
+∙ **AI-Optimized Voting Fairness** to prevent validator monopolization  
+∙ **Quantum-Secured Cryptography (Post-Quantum Cryptography - PQC)** for security  
+∙ **Quantum Entangled Validator Pools (QEVP)** to eliminate collusion risks  
+∙ **Instantaneous Validator Rotation Using Quantum Superposition**  
 
-Unlike classical DPoS, where a small group of validators is selected based on stake, Q-DPoS introduces true randomness and AI-driven fairness scaling to ensure decentralized, secure, and tamper-proof blockchain governance.
+Unlike classical DPoS, which selects a small group of validators based on stake, Q-DPoS introduces true randomness and AI-driven fairness scaling to ensure decentralized, secure, and tamper-proof blockchain governance.
 
 ---
 
@@ -29,8 +30,8 @@ Where:
 - $$Q(v_i)$$ is the **quantum entropy factor** from QRNG  
 - $$F(v_i)$$ is the **AI-driven fairness adjustment**  
 
-✔ **Prevents validator monopolization**  
-✔ **Ensures that validator selection is unpredictable and tamper-proof**  
+∙ **Prevents validator monopolization**  
+∙ **Ensures that validator selection is unpredictable and tamper-proof**  
 
 ---
 
@@ -49,25 +50,26 @@ Where:
 -  $$S_{voter}$$ is the **stake contribution of voters**  
 -  $$A(v)$$ is the **AI fairness weight assigned to each validator**  
 
-✔ **Ensures small validators have a fair chance**  
-✔ **Eliminates validator oligarchy and prevents centralization**  
+∙ **Ensures small validators have a fair chance**  
+∙ **Eliminates validator oligarchy and prevents centralization**  
 
 ---
 
 ### **Step 3: Quantum-Secured Validator Execution**
 Traditional DPoS uses **classical cryptography**, which is **vulnerable to quantum attacks** in the future.  
 
-**Q-DPoS secures validator transactions using:**  
-✔ **Post-Quantum Cryptography (PQC)**  
-✔ **Quantum Hashing**  
-✔ **Quantum Zero-Knowledge Proof Acceleration (QD-ZKA)**  
+**Q-DPoS secures validator transactions using:**
+  
+∙ **Post-Quantum Cryptography (PQC)**  
+∙ **Quantum Hashing**  
+∙ **Quantum Zero-Knowledge Proof Acceleration (QD-ZKA)**  
 
 #### **Quantum Hashing for Transaction Integrity:**
 
 $$H_q = H_m \\times QR_h$$
 
-✔ **Ensures validator transactions remain immutable and quantum-resistant**  
-✔ **Prevents Sybil attacks and malicious validator tampering**  
+∙ **Ensures validator transactions remain immutable and quantum-resistant**  
+∙ **Prevents Sybil attacks and malicious validator tampering**  
 
 ---
 
@@ -85,8 +87,8 @@ Where:
 - $$Psi_v$$ is the **quantum superposition state of all validators**  
 - $$|V_i\\rangle$$ is the **validator’s quantum state representation**  
 
-✔ **Ensures validators are rotated instantaneously without predictability**  
-✔ **Prevents validator collusion and governance manipulation**  
+∙ **Ensures validators are rotated instantaneously without predictability**  
+∙ **Prevents validator collusion and governance manipulation**  
 
 ---
 
@@ -105,10 +107,11 @@ Where:
 ---
 
 ## **3. Security Advantages Over Traditional DPoS**
-✔ **Quantum Entanglement prevents validator collusion**  
-✔ **Quantum Cryptography ensures future-proof blockchain security**  
-✔ **Quantum ZK-Proofs enhance transaction privacy and efficiency**  
-✔ **AI prevents voting monopolization and enhances governance fairness**  
+
+∙ **Quantum Entanglement prevents validator collusion**  
+∙ **Quantum Cryptography ensures future-proof blockchain security**  
+∙ **Quantum ZK-Proofs enhance transaction privacy and efficiency**  
+∙ **AI prevents voting monopolization and enhances governance fairness**  
 
 ---
 
@@ -117,16 +120,18 @@ NovaNet’s **Q-DPoS is fully integrated into Layer-1 and Layer-2 solutions**:
 🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
 🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
 
-✔ **All smart contracts, validator nodes, and security mechanisms are quantum-enhanced.**  
+∙ **All smart contracts, validator nodes, and security mechanisms are quantum-enhanced.**  
 
 ---
 
 ## **5. Conclusion: Why NovaNet’s Q-DPoS is the Future**
-🚀 **NovaNet’s Quantum DPoS (Q-DPoS) solves all traditional DPoS weaknesses by:**  
-✔ **Eliminating validator centralization risks with QRNGs**  
-✔ **Enhancing fairness with AI-driven governance and dynamic validator selection**  
-✔ **Preventing Sybil attacks with Quantum Hashing and Post-Quantum Cryptography (PQC)**  
-✔ **Accelerating transactions using Quantum-Assisted ZK-Proofs (QD-ZKA)**  
+
+🚀 **NovaNet’s Quantum DPoS (Q-DPoS) solves all traditional DPoS weaknesses by:**
+  
+∙ **Eliminating validator centralization risks with QRNGs**  
+∙ **Enhancing fairness with AI-driven governance and dynamic validator selection**  
+∙ **Preventing Sybil attacks with Quantum Hashing and Post-Quantum Cryptography (PQC)**  
+∙ **Accelerating transactions using Quantum-Assisted ZK-Proofs (QD-ZKA)**  
 
 🌍 **This is the next evolution of blockchain governance and security.**  
 
@@ -140,10 +145,11 @@ NovaNet’s **Q-DPoS is fully integrated into Layer-1 and Layer-2 solutions**:
 ---
 
 ## **7. How to Contribute**
-NovaNet is **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and updating consensus models.**  
-✔ **Providing research on quantum computing and blockchain integration.**  
+NovaNet is **open-source**, and we welcome contributions! You can help by: 
+ 
+∙ **Forking the repository and submitting pull requests.**  
+∙ **Improving documentation and updating consensus models.**  
+∙ **Providing research on quantum computing and blockchain integration.**  
 
 🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
