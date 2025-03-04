@@ -1,7 +1,7 @@
 # Quantum-Assisted Execution Layer (QAEL)
 
 ## **Introduction**
-The Quantum-Assisted Execution Layer (QAEL) is NovaNet’s advanced hybrid execution model. It combines classical and quantum computing to optimize smart contract execution, transaction validation, and computational efficiency.  
+NovaNet's advanced hybrid execution model, the Quantum-Assisted Execution Layer (QAEL), combines classical and quantum computing to optimize smart contract execution, transaction validation, and computational efficiency.  
 
 Traditional blockchain execution layers suffer from:  
 * **Slow smart contract execution due to sequential processing**  
@@ -68,8 +68,8 @@ $$E_{QAEL} = P_c (T) + P_q (T)$$
 
 Where:  
 - $$E_{QAEL}$$ is the **total execution time in QAEL**  
-- $$P_c(T)$$ is the **classical processing time for transaction $$T$$ **  
-- $$P_q(T)$$ is the **quantum-optimized processing time for transaction $$T$$ **  
+- $$P_c(T)$$ is the **classical processing time for transaction $$T$$**  
+- $$P_q(T)$$ is the **quantum-optimized processing time for transaction $$T$$**  
 
 * **Ensures maximum scalability without breaking existing dApp functionality**  
 
