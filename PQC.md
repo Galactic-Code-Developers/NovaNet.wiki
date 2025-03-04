@@ -74,9 +74,9 @@ A plaintext message $$M$$ is encrypted as:
 
 $$C = M \\cdot G + E$$
 
-where:  
-- $$G** is a **generator matrix**  
-- $$E** is an **error vector** that introduces security  
+Where:  
+- $$G$$ is a **generator matrix**  
+- $$E$$ is an **error vector** that introduces security  
 
 * **Used for secure peer-to-peer transactions and encrypted messaging**  
 * **Quantum-safe encryption model for decentralized applications**  
