@@ -12,9 +12,9 @@ NovaNet’s **QEB protocol** eliminates common bridge vulnerabilities, such as *
 
 ## **1. How Quantum Entangled Bridges (QEB) Work**
 QEB replaces conventional cross-chain methods with **quantum-assisted trustless verification** by leveraging:  
-🔹 **Quantum-Resistant Signatures** – Uses **Lattice-Based Cryptography (CRYSTALS-DILITHIUM, FALCON)** to prevent attacks.  
-🔹 **Quantum-Assisted State Replication** – Synchronizes blockchain states without relying on centralized nodes.  
-🔹 **Quantum Key Distribution (QKD)** – Uses quantum encryption to prevent bridge exploits.  
+* **Quantum-Resistant Signatures** – Uses **Lattice-Based Cryptography (CRYSTALS-DILITHIUM, FALCON)** to prevent attacks.  
+* **Quantum-Assisted State Replication** – Synchronizes blockchain states without relying on centralized nodes.  
+* **Quantum Key Distribution (QKD)** – Uses quantum encryption to prevent bridge exploits.  
 
 ### **1.1 Quantum-Resistant Bridge Validation**
 Traditional blockchain bridges validate transactions through **relayers and multi-signature mechanisms**, creating centralization risks. **QEB replaces these with:**  
@@ -77,10 +77,10 @@ QEB is fully integrated into NovaNet’s **Quantum Blockchain Infrastructure**, 
 ---
 
 ## **6. Conclusion: Why QEB is the Future of Blockchain Bridges**
-🔹 **Eliminates traditional bridge hacks with quantum-secure cryptography.**  
-🔹 **Instantaneous, tamper-proof cross-chain transactions using entanglement-based verification.**  
-🔹 **AI-driven bridge optimization ensures low-cost and high-speed asset transfers.**  
-🔹 **Future-proof security against classical and quantum computing threats.**  
+* **Eliminates traditional bridge hacks with quantum-secure cryptography.**  
+* **Instantaneous, tamper-proof cross-chain transactions using entanglement-based verification.**  
+* **AI-driven bridge optimization ensures low-cost and high-speed asset transfers.**  
+* **Future-proof security against classical and quantum computing threats.**  
 
 **NovaNet’s QEB is redefining blockchain interoperability with quantum-assisted trustless verification.**  
 
