@@ -1,16 +1,16 @@
 # Quantum Dot Processing Units (QD-PUs)
 
 ## **Introduction**
-Quantum Dot Processing Units (**QD-PUs**) are next-generation **quantum-assisted computing devices** that leverage **quantum dot nanotechnology** to accelerate **blockchain computation, smart contract execution, and cryptographic security**.  
+Quantum Dot Processing Units (QD-PUs) are next-generation quantum-assisted computing devices that leverage quantum dot nanotechnology to accelerate blockchain computation, smart contract execution, and cryptographic security.  
 
 NovaNet integrates **QD-PUs** to:  
 
-✔ **Optimize smart contract execution using Quantum Parallelism**  
-✔ **Enhance blockchain scalability with Quantum-Assisted Computation**  
-✔ **Secure transactions through Post-Quantum Cryptography (PQC)**  
-✔ **Reduce energy consumption compared to classical computation models**  
+* **Optimize smart contract execution using Quantum Parallelism**  
+* **Enhance blockchain scalability with Quantum-Assisted Computation**  
+* **Secure transactions through Post-Quantum Cryptography (PQC)**  
+* **Reduce energy consumption compared to classical computation models**  
 
-By integrating **Quantum Dot Processing Units**, NovaNet ensures **fast, scalable, and quantum-resistant blockchain technology**.
+By integrating Quantum Dot Processing Units, NovaNet ensures fast, scalable, and quantum-resistant blockchain technology.
 
 ---
 
@@ -18,39 +18,37 @@ By integrating **Quantum Dot Processing Units**, NovaNet ensures **fast, scalabl
 ### **Step 1: Quantum Dot Parallel Computation**
 QD-PUs utilize **quantum dots** to represent quantum states, enabling **parallel computation at a nanoscale level**.
 
-Each **quantum dot** is an **artificial atom** capable of maintaining quantum superposition, allowing QD-PUs to **perform multiple computations simultaneously**.
+Each quantum dot is an artificial atom capable of maintaining quantum superposition, allowing QD-PUs to perform multiple computations simultaneously.
 
 #### **Mathematical Model for Quantum Dot Parallel Processing:**
-\\[
-Q_{process} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle
-\\]
 
-where:  
-- **\\( Q_{process} \\)** represents **quantum-assisted transaction processing**  
-- **\\( |T_i\\rangle \\)** represents **individual smart contract transactions**  
-- **\\( \\sqrt{N} \\)** represents **quantum parallelism efficiency**  
+$$Q_{process} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle$$
 
-✔ **Accelerates smart contract execution compared to classical processors**  
-✔ **Supports high-performance DeFi, AI-driven dApps, and secure transactions**  
+Where:  
+- $$Q_{process}$$ represents **quantum-assisted transaction processing**  
+- $$|T_i\\rangle$$ represents **individual smart contract transactions**  
+- $$\sqrt{N}$$ represents **quantum parallelism efficiency**  
+
+* **Accelerates smart contract execution compared to classical processors**  
+* **Supports high-performance DeFi, AI-driven dApps, and secure transactions**  
 
 ---
 
 ### **Step 2: Energy-Efficient Computation**
 Traditional blockchain networks rely on **high-energy computation models** for mining and transaction validation.  
-QD-PUs **reduce energy consumption** by utilizing **nano-scale quantum dots** to perform calculations with **minimal power usage**.
+QD-PUs reduce energy consumption by utilizing nano-scale quantum dots to perform calculations with minimal power usage.
 
 #### **Energy Efficiency Model:**
-\\[
-E_{QD} = E_c \\times (1 - \\beta_{qd})
-\\]
+
+$$E_{QD} = E_c \\times (1 - \\beta_{qd})$$
 
 where:  
-- **\\( E_{QD} \\)** is the **energy consumption using QD-PUs**  
-- **\\( E_c \\)** is the **energy consumption of classical processing units**  
-- **\\( \\beta_{qd} \\)** represents **quantum dot efficiency scaling factor**  
+- $$E_{QD}$$ is the **energy consumption using QD-PUs**  
+- $$E_c$$ is the **energy consumption of classical processing units**  
+- $$\beta_{qd}$$* represents **quantum dot efficiency scaling factor**  
 
-✔ **Reduces computational energy costs for blockchain execution**  
-✔ **Enables sustainable and eco-friendly blockchain processing**  
+* **Reduces computational energy costs for blockchain execution**  
+* **Enables sustainable and eco-friendly blockchain processing**  
 
 ---
 
@@ -60,17 +58,16 @@ QD-PUs integrate **Post-Quantum Cryptography (PQC)** to **secure smart contracts
 NovaNet’s QD-PUs utilize **Lattice-Based Cryptography and Quantum Hashing** for transaction security.
 
 #### **Mathematical Model for Quantum Hashing:**
-\\[
-H_q = H_m \\times QR_h
-\\]
 
-where:  
-- **\\( H_q \\)** is the **quantum-secured hash**  
-- **\\( H_m \\)** is the **classical hash function**  
-- **\\( QR_h \\)** is the **Quantum Randomness factor**  
+$$H_q = H_m \\times QR_h$$
 
-✔ **Ensures blockchain transactions remain quantum-resistant**  
-✔ **Prevents quantum attacks from breaking cryptographic security**  
+Where:  
+- $$H_q$$ is the **quantum-secured hash**  
+- $$H_m$$ is the **classical hash function**  
+- $$QR_h$$ is the **Quantum Randomness factor**  
+
+* **Ensures blockchain transactions remain quantum-resistant**  
+* **Prevents quantum attacks from breaking cryptographic security**  
 
 ---
 
@@ -83,22 +80,22 @@ where:
 | **Security** | Vulnerable to Quantum Attacks | **Post-Quantum Cryptographic Protection** |
 | **Scalability** | Limited | **Highly Scalable (Quantum-Assisted Processing)** |
 
-✔ **QD-PUs accelerate blockchain execution, making NovaNet faster and more efficient**  
+* **QD-PUs accelerate blockchain execution, making NovaNet faster and more efficient**  
 
 ---
 
 ## **3. Security & Performance Advantages**
 ### **🔹 Ultra-Fast Smart Contract Execution**
-✔ **Processes multiple blockchain transactions in parallel**  
-✔ **Optimized for DeFi, AI-driven dApps, and large-scale computations**  
+* **Processes multiple blockchain transactions in parallel**  
+* **Optimized for DeFi, AI-driven dApps, and large-scale computations**  
 
 ### **🔹 Quantum-Resistant Security**
-✔ **Prevents future quantum decryption attacks on blockchain data**  
-✔ **Ensures long-term cryptographic security with PQC**  
+* **Prevents future quantum decryption attacks on blockchain data**  
+* **Ensures long-term cryptographic security with PQC**  
 
 ### **🔹 Low Energy Consumption**
-✔ **Reduces energy costs compared to traditional blockchain processing**  
-✔ **Enables sustainable, eco-friendly blockchain infrastructure**  
+* **Reduces energy costs compared to traditional blockchain processing**  
+* **Enables sustainable, eco-friendly blockchain infrastructure**  
 
 ---
 
@@ -115,10 +112,10 @@ QD-PUs are fully integrated into NovaNet’s **Quantum Blockchain Infrastructure
 
 ## **5. Conclusion: Why QD-PUs Are the Future of Blockchain Processing**
 🚀 **NovaNet’s QD-PUs revolutionize blockchain computation by:**  
-✔ **Providing ultra-fast smart contract execution using quantum dots**  
-✔ **Reducing energy consumption for sustainable blockchain growth**  
-✔ **Ensuring future-proof security against quantum computing attacks**  
-✔ **Optimizing blockchain scalability and performance**  
+* **Providing ultra-fast smart contract execution using quantum dots**  
+* **Reducing energy consumption for sustainable blockchain growth**  
+* **Ensuring future-proof security against quantum computing attacks**  
+* **Optimizing blockchain scalability and performance**  
 
 🌍 **QD-PUs are redefining the way blockchain transactions are processed!**  
 
