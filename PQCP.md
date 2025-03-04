@@ -37,7 +37,7 @@ NovaNet replaces vulnerable cryptographic techniques with **quantum-resistant se
 NovaNet **removes RSA and ECC key exchanges**, replacing them with **Lattice-Based Cryptography**, which remains **secure against quantum attacks**.
 
 #### **Mathematical Model for Lattice-Based Encryption:**
-A private key \\( S \\) and public key \\( P \\) are generated as:
+A private key $$S$$ and public key $$P$$ are generated as:
 
 $$P = S \\cdot A + e$$
 
