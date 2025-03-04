@@ -73,7 +73,7 @@ AIPG **optimizes governance voting** by using AI to detect **inactive voters, co
 
 $$V_{influence} = \\frac{S_i}{S_{total}} \\times T_{weight} \\times AI_{adjust}$$
 
-where:  
+Where:  
 - $$V_{influence}$$ = Weighted voting power  
 - $$S_i$$ = User’s staked NOVA tokens  
 - $$S_{total}$$ = Total stake in the governance pool  
@@ -126,16 +126,16 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 🔹 **Validator Selection: AI + Quantum-Assisted Validator Pools (QEVP)**  
 🔹 **Governance Voting: AI-Enhanced Proposal Evaluation & Security**  
 
-✔ **NovaNet provides the world’s first AI-driven, quantum-assisted governance model**  
+* **NovaNet provides the world’s first AI-driven, quantum-assisted governance model**  
 
 ---
 
 ## **4. Conclusion: Why AIPG is the Future of Blockchain Governance**
 🚀 **NovaNet’s AI-Powered Governance redefines decentralized decision-making by:**  
-✔ **Using AI to evaluate proposals and prevent governance manipulation**  
-✔ **Enhancing validator selection through AI + Quantum-Assisted algorithms**  
-✔ **Encouraging voter participation with AI-driven engagement rewards**  
-✔ **Protecting blockchain governance from Sybil attacks and fraud**  
+* **Using AI to evaluate proposals and prevent governance manipulation**  
+* **Enhancing validator selection through AI + Quantum-Assisted algorithms**  
+* **Encouraging voter participation with AI-driven engagement rewards**  
+* **Protecting blockchain governance from Sybil attacks and fraud**  
 
 🌍 **AIPG ensures a fair, intelligent, and decentralized governance model!**  
 
@@ -151,9 +151,9 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 
 ## **6. How to Contribute**
 NovaNet’s **AI-Powered Governance** is **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and updating governance models.**  
-✔ **Providing research on AI-driven decentralized governance.**  
+* **Forking the repository and submitting pull requests.**  
+* **Improving documentation and updating governance models.**  
+* **Providing research on AI-driven decentralized governance.**  
 
 🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
