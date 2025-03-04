@@ -31,11 +31,11 @@ Each governance proposal is **analyzed in real-time** using AI-based models, ran
 
 $$S_{proposal} = \\alpha R + \\beta F + \\gamma I + \\delta S$$
 
-where:  
+Where:  
 - $$S_{proposal}$$ = Proposal Score  
 - $$R$$ = Relevance Score  
 - $$F$$ = Feasibility Score  
-- *$$I$$ = Impact Score  
+- $$I$$ = Impact Score  
 - $$S$$ = Security Score  
 - $$\alpha, \beta, \gamma, \delta$$ = Weighting factors (AI-adjusted)  
 
