@@ -114,7 +114,7 @@ NovaZK is designed as an **integral Layer-2 solution** for **NovaNet’s Quantum
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-ZKP)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 
 ---
 
