@@ -33,7 +33,7 @@ where:
 - $$VSW$$ = Staking weight of validator
 - $$NPM$$ = AI-based performance multiplier
 
-✔ **This ensures fair distribution and prevents centralization risks.**
+* **This ensures fair distribution and prevents centralization risks.**
 
 ---
 
@@ -54,8 +54,8 @@ reward_rate = 0.08   # 8% annualized staking reward
 slashing_penalty = 0.02  # 2% penalty for downtime
 ```
 
-✔ **Validators must stake at least 1,000 NOVA tokens to participate.**  
-✔ **Rewards are dynamically adjusted based on validator activity.**
+* **Validators must stake at least 1,000 NOVA tokens to participate.**  
+* **Rewards are dynamically adjusted based on validator activity.**
 
 Save and exit (`CTRL + X`, `Y`, `ENTER`).
 
@@ -70,9 +70,9 @@ To enable AI-based scaling:
 novanet-cli enable-ai-rewards
 ```
 
-✔ **Reduces rewards for inactive validators**  
-✔ **Increases rewards for high-uptime validators**  
-✔ **Balances staking distribution to prevent monopolization**
+* **Reduces rewards for inactive validators**  
+* **Increases rewards for high-uptime validators**  
+* **Balances staking distribution to prevent monopolization**
 
 ---
 
@@ -83,8 +83,8 @@ Validators must **distribute earned rewards** to delegators. To enable **auto-re
 novanet-cli set-reward-distribution --percentage 90
 ```
 
-✔ **90% of earned rewards will be automatically distributed to stakers**  
-✔ **The validator keeps 10% as a commission**
+* **90% of earned rewards will be automatically distributed to stakers**  
+* **The validator keeps 10% as a commission**
 
 ### **Adjusting Reward Commission**
 To modify the commission percentage:
@@ -93,8 +93,8 @@ To modify the commission percentage:
 novanet-cli set-commission --percentage 15
 ```
 
-✔ **This sets validator commission to 15% of block rewards.**  
-✔ **Validators with lower commission rates may attract more delegators.**
+* **This sets validator commission to 15% of block rewards.**  
+* **Validators with lower commission rates may attract more delegators.**
 
 ---
 
@@ -115,7 +115,7 @@ Delegator Distribution: 90%
 Next Payout: 12 hours
 ```
 
-✔ **Validators can track rewards in real-time.**
+* **Validators can track rewards in real-time.**
 
 To withdraw rewards manually:
 
@@ -133,13 +133,11 @@ NovaNet penalizes validators who:
 
 Penalties are calculated as:
 
-\[
-P_s = R_v \times Slashing\_Penalty
-\]
+$$P_s = R_v \times Slashing\_Penalty$$
 
 where:
-- **\( P_s \)** = Slashing penalty
-- **\( R_v \)** = Earned validator reward
+- $$P_s$$ = Slashing penalty
+- $$R_v$$ = Earned validator reward
 - **Slashing Penalty = 2% (default)**
 
 If a validator's **uptime drops below 90%**, they receive a **reduced reward**. Below 70% uptime, their **stake may be slashed**.
@@ -169,8 +167,8 @@ To delegate NOVA:
 novanet-cli stake --amount 500 --validator NOVA1x3y5a8...
 ```
 
-✔ **Delegators receive passive rewards based on validator performance.**  
-✔ **Higher-staked validators distribute larger rewards.**
+* **Delegators receive passive rewards based on validator performance.**  
+* **Higher-staked validators distribute larger rewards.**
 
 To check staking rewards:
 
@@ -265,4 +263,3 @@ NovaNet’s **Validator Reward System** is **open-source**, and we welcome contr
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 🌍 **NovaNet’s AI-powered validator rewards ensure fair, scalable, and decentralized blockchain security!**
-```
