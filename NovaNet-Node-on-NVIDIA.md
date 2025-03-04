@@ -267,16 +267,16 @@ Join our community below!
 ---
 
 ## **11. Related Links**
-🔗 [[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [[Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)  
-🔗 [[Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
+🔗 [Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
-💬 **Discord:** [[Join Discussion](https://discord.gg/NovaNet)](https://discord.gg/NovaNet)  
-📢 **Twitter:** [[@NovaNet_Official](https://twitter.com/NovaNet_Official)](https://twitter.com/NovaNet_Official)  
-👨‍💻 **Telegram:** [[Community Chat](https://t.me/NovaNetChat)](https://t.me/NovaNetChat)  
+💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 🌍 **Deploy NovaNet nodes on AI-powered edge devices and redefine blockchain decentralization!**
 ```
