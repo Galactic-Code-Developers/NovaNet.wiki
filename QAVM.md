@@ -1,12 +1,12 @@
 # Quantum-Assisted Virtual Machine (QAVM)
 
 ## **Introduction**
-The **Quantum-Assisted Virtual Machine (QAVM)** is NovaNet’s advanced execution environment that integrates **Quantum Computing, AI Optimization, and Post-Quantum Cryptography** to enhance **smart contract execution, blockchain performance, and security**.
+The Quantum-Assisted Virtual Machine (QAVM) is NovaNet’s advanced execution environment. It integrates Quantum Computing, AI Optimization, and Post-Quantum Cryptography to enhance smart contract execution, blockchain performance, and security.
 
 Traditional blockchain virtual machines (e.g., **EVM, WASM**) suffer from:
-✔ **High computational costs for complex smart contracts**  
-✔ **Limited parallel execution capability**  
-✔ **Vulnerability to future quantum attacks**  
+* **High computational costs for complex smart contracts**  
+* **Limited parallel execution capability**  
+* **Vulnerability to future quantum attacks**  
 
 **NovaNet QAVM solves these challenges by:**
 * **Integrating Quantum-Assisted Processing** for ultra-fast smart contract execution  
