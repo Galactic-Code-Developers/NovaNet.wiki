@@ -34,8 +34,8 @@ NovaNet’s Q-ZKPs introduce a quantum-enhanced variation:
 $$ P_{QZK} = H_q(T) $$
 
 Where:  
-- $$ H_q(T) = H_m(T) \\times QR_h$$$ (Quantum-Enhanced Hashing)  
-- $$ QR_h $$ represents the quantum entropy factor  
+- $$H_q(T) = H_m(T)times QR_h$$$ (Quantum-Enhanced Hashing)  
+- $$QR_h$$ represents the quantum entropy factor  
 
 * **Quantum-assisted hashing reduces computational complexity**  
 * **Prevents classical brute-force decryption attacks**  
