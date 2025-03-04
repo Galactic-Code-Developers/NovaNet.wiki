@@ -42,7 +42,7 @@ NovaNet Q-DPoS fixes this issue with AI-driven fairness scaling, which adjusts s
 
 #### **Mathematical Model:**
 
-$$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$$
+
 
 
 Where:
