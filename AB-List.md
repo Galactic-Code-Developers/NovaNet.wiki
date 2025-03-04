@@ -48,7 +48,7 @@
 ✅ **AI-Powered Governance (AIPG)**  
 ✅ **NOVA Token: Utility & Staking**  
 
-🔲 **On-Chain Treasury Management with AI**  
+✅ **On-Chain Treasury Management with AI (OCTM)**  
 🔲 **Incentive & Reward Distribution Model**  
 🔲 **Sustainable Economic Scaling of NovaNet**  
 
