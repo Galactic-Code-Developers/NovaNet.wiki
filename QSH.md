@@ -61,7 +61,7 @@ Traditional hashing methods allow **accidental hash collisions** (where two diff
 $$H_{QEH}(x_1, x_2) = H(x_1) \oplus H(x_2) \oplus Entanglement(x_1, x_2)$$
 
 Where:
-- $$H(x_1) \), \( H(x_2)$$ = Classical hashes
+- $$H(x_1), H(x_2)$$ = Classical hashes
 - $$Entanglement(x_1, x_2)$$ = Quantum state correlation preventing identical outputs
 
 * **Eliminates duplicate hash states, preventing collision attacks.**
