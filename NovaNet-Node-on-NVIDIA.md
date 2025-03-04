@@ -1,31 +1,31 @@
 # Deploying a NovaNet Node on NVIDIA Jetson Orin Nano Supercomputer
 
 ## **Introduction**
-NovaNet allows **efficient, AI-powered, quantum-secure blockchain validation** on **low-cost, high-performance edge devices** like **NVIDIA’s Jetson Orin Nano Supercomputer**.  
+NovaNet allows efficient, AI-powered, quantum-secure blockchain validation on low-cost, high-performance edge devices like NVIDIA’s Jetson Orin Nano Supercomputer.  
 
 This guide provides **step-by-step instructions** on how to:  
-✔ **Set up a NovaNet node on Jetson Orin Nano**  
-✔ **Initialize a node with the Genesis block**  
-✔ **Sync with the NovaNet blockchain network**  
-✔ **Configure validator settings for Quantum DPoS (Q-DPoS)**  
+* **Set up a NovaNet node on Jetson Orin Nano**  
+* **Initialize a node with the Genesis block**  
+* **Sync with the NovaNet blockchain network**  
+* **Configure validator settings for Quantum DPoS (Q-DPoS)**  
 
 By leveraging **Jetson Orin Nano’s AI acceleration and low power consumption**, NovaNet achieves:  
-✔ **Decentralized node deployment with minimal energy usage**  
-✔ **AI-enhanced transaction processing and security monitoring**  
-✔ **Quantum-resistant cryptographic validation**  
+* **Decentralized node deployment with minimal energy usage**  
+* **AI-enhanced transaction processing and security monitoring**  
+* **Quantum-resistant cryptographic validation**  
 
 ---
 
 ## **1. Prerequisites**
 Before starting, ensure you have:  
-✔ **NVIDIA Jetson Orin Nano Developer Kit**  
-✔ **Ubuntu 20.04 LTS or JetPack SDK installed**  
-✔ **At least 8GB RAM and 128GB SSD storage**  
-✔ **Stable internet connection (10 Mbps recommended)**  
-✔ **NOVA CLI & Docker installed**  
+* **NVIDIA Jetson Orin Nano Developer Kit**  
+* **Ubuntu 20.04 LTS or JetPack SDK installed**  
+* **At least 8GB RAM and 128GB SSD storage**  
+* **Stable internet connection (10 Mbps recommended)**  
+* **NOVA CLI & Docker installed**  
 
 **Recommended Power Supply:**  
-✔ **USB-C 5V/4A adapter (20W power consumption)**  
+* **USB-C 5V/4A adapter (20W power consumption)**  
 
 ---
 
@@ -102,9 +102,9 @@ novanet-cli init --chain-id novanet-mainnet --genesis ~/.novanet/genesis.json
 ```
 
 This will generate:  
-✔ **Node identity (private & public keys)**  
-✔ **Default database storage directory**  
-✔ **P2P networking configuration**  
+* **Node identity (private & public keys)**  
+* **Default database storage directory**  
+* **P2P networking configuration**  
 
 ---
 
@@ -164,9 +164,9 @@ To **enable AI-assisted governance**:
 novanet-cli enable-ai-governance
 ```
 
-✔ **Smart contract proposals will be analyzed using AI models**  
-✔ **Validator fairness will be optimized automatically**  
-✔ **Sybil attack detection is enhanced with AI monitoring**  
+* **Smart contract proposals will be analyzed using AI models**  
+* **Validator fairness will be optimized automatically**  
+* **Sybil attack detection is enhanced with AI monitoring**  
 
 ---
 
@@ -204,8 +204,8 @@ To enable **ZK-Rollup acceleration**:
 novanet-cli enable-zk-acceleration
 ```
 
-✔ **Privacy transactions will execute 70% faster**  
-✔ **On-device AI will verify ZKPs at lower energy cost**  
+* **Privacy transactions will execute 70% faster**  
+* **On-device AI will verify ZKPs at lower energy cost**  
 
 ---
 
@@ -248,16 +248,16 @@ Check the logs:
 journalctl -u novanet -f
 ```
 
-✔ **Your node will now automatically restart on system reboot!**  
+* **Your node will now automatically restart when the system reboots!**  
 
 ---
 
 ## **10. Conclusion: Why Jetson Orin Nano is Ideal for NovaNet Nodes**
 By deploying NovaNet on **Jetson Orin Nano**, you achieve:  
-✔ **Low-cost, energy-efficient blockchain validation**  
-✔ **AI-accelerated smart contract execution**  
-✔ **Decentralized validator selection with Quantum DPoS**  
-✔ **Edge-based privacy transactions with ZK-Acceleration**  
+* **Low-cost, energy-efficient blockchain validation**  
+* **AI-accelerated smart contract execution**  
+* **Decentralized validator selection with Quantum DPoS**  
+* **Edge-based privacy transactions with ZK-Acceleration**  
 
 🚀 **NovaNet is now running on a quantum-secure, AI-powered, and decentralized blockchain!**  
 
@@ -267,9 +267,9 @@ Join our community below!
 ---
 
 ## **11. Related Links**
-🔗 [[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [[Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)  
-🔗 [[Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
+🔗 [[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
+🔗 [[Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)  
+🔗 [[Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
 
 ---
 
