@@ -30,7 +30,7 @@ Where:
 - $$H_{LBC}$$ is a **lattice-based cryptographic hash function**  
 - $$C$$ is the **smart contract code**  
 - $$S$$ is the **private signing key**  
-- $$e$$** is the **error vector ensuring post-quantum security**  
+- $$e$$ is the **error vector ensuring post-quantum security**  
 
 * **Prevents quantum-based signature forgery and contract manipulation**  
 
