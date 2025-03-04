@@ -124,7 +124,7 @@ QD-PUs are fully integrated into NovaNet’s **Quantum Blockchain Infrastructure
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 🔗 [Quantum Entangled Ledger (QEL)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEL)  
 
 ---
