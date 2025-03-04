@@ -75,7 +75,7 @@ $$V_{influence} = \\frac{S_i}{S_{total}} \\times T_{weight} \\times AI_{adjust}$
 
 where:  
 - $$V_{influence}$$ = Weighted voting power  
-- $$S_i \\)** = User’s staked NOVA tokens  
+- $$S_i$$ = User’s staked NOVA tokens  
 - $$S_{total}$$ = Total stake in the governance pool  
 - $$T_{weight}$$ = Time-weighted governance engagement score  
 - $$AI_{adjust}$$ = AI-based adjustment factor to prevent vote manipulation  
@@ -144,7 +144,7 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 ## **5. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS  
 🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEVP)  
 
 ---
