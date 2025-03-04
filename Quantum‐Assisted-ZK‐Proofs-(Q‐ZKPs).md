@@ -57,11 +57,11 @@ $$ P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle $$
 NovaNet’s **Q-ZKPs integrate Post-Quantum Cryptography (PQC)** to ensure future security.
 
 #### **Quantum-Secured ZK Verification Model:**
-$$ V_{QZK} = V_m \\times QR_v $$
+$$V_{QZK} = V_m \\times QR_v$$
 
-where:  
-- $$ V_m $$ is the classical verifier function  
-- $$ QR_v $$ represents quantum randomness  
+Where:  
+- $$V_m$$ is the classical verifier function  
+- $$QR_v$$ represents quantum randomness  
 
 ✔ **Prevents attacks from future quantum computers**  
 ✔ **Ensures that ZK-Proofs remain resistant to decryption**  
