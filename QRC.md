@@ -34,7 +34,7 @@ NovaNet integrates multiple **Post-Quantum Cryptographic (PQC) algorithms** to s
 NovaNet replaces RSA/ECC with **Lattice-Based Encryption**, which is resistant to quantum attacks.
 
 #### **Mathematical Model for Lattice-Based Encryption:**
-A private key $$S4$ and public key $$P$$ are generated as:
+A private key $$S$$ and public key $$P$$ are generated as:
 
 $$P = S \\cdot A + e$$
 
