@@ -81,7 +81,7 @@ $$R = \sum_{i=1}^{n} W_i \times P_i$$
 
 Where:
 - $$R$$ = Treasury risk score  
-- $$W_i$$ = Weight of risk factor $$i$$)  
+- $$W_i$$ = Weight of risk factor $$i$$  
 - $$P_i$$ = Probability of event $$i$$ occurring  
 
 * **Automated treasury monitoring reduces financial risk.**  
