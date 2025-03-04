@@ -89,7 +89,7 @@ Where:
 - $$H_{LBC}$$ is a **lattice-based cryptographic hash function**  
 - $$m$$ is the **message being signed**  
 - $$S$$ is the **secret signing key**  
-- $$e4$ is the **error vector ensuring security**  
+- $$e$$ is the **error vector ensuring security**  
 
 * **Ensures post-quantum security for blockchain transactions and validator authentication**  
 
