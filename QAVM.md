@@ -27,12 +27,11 @@ When a smart contract is deployed on QAVM:
 #### **Mathematical Model for Quantum Execution:**
 
 $$T_{QAVM} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |SC_i\\rangle$$
-]
 
 Where:  
 - $$T_{QAVM}$$ is the total execution time in the Quantum Virtual Machine  
 - $$SC_i$$ represents individual smart contract computations  
-- $$\sqrt{N}$4 is the quantum parallel processing efficiency  
+- $$\sqrt{N}$$ is the quantum parallel processing efficiency  
 
 * **Faster execution of smart contracts via quantum parallelism**  
 * **Lower computational overhead compared to classical VMs**  
@@ -48,7 +47,7 @@ NovaNet’s **AI-Driven Execution Layer** reduces gas fees by:
 
 $$G_{opt} = G_c \\times (1 - \\alpha_{AI})$$
 
-where:  
+Where:  
 - $$G_{opt}$$ is the optimized gas cost  
 - $$G_c$$ is the classical gas fee  
 - $$\\alpha_{AI}$$ represents the AI-based optimization factor  
