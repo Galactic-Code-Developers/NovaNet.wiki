@@ -68,7 +68,7 @@ $$V_i = S_i \\times T_{weight}$$
 
 
 Where:  
-- $$V_i$$ is the **voting power of user \\( i \\)**  
+- $$V_i$$ is the **voting power of user $$ i $$**  
 - $$S_i$$ is the **staked NOVA balance**  
 - $$T_{weight}$$ is the **time-weighting factor for long-term staking**  
 
