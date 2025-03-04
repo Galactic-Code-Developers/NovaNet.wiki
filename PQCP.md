@@ -74,7 +74,7 @@ Where:
 NovaNet uses **McEliece Cryptosystem**, a code-based encryption scheme, to **secure blockchain transactions**.
 
 #### **Mathematical Model for Code-Based Encryption:**
-A plaintext message **$$ M$$** is encrypted as:
+A plaintext message **$$M$$** is encrypted as:
 
 $$C = M \\cdot G + E$$
 
