@@ -50,8 +50,8 @@ NovaNet follows a **dynamic minting model** to prevent **inflationary risks**.
 $$M_t = BBR \times \left(1 - \frac{t}{T_{max}}\right)$$
 
 Where:  
-- $$M_t$$* = Newly minted NOVA tokens per block  
-- $$BBR$$* = Base Block Reward (initially 5 NOVA per block)  
+- $$M_t$$ = Newly minted NOVA tokens per block  
+- $$BBR$$ = Base Block Reward (initially 5 NOVA per block)  
 - $$t$$ = Current block height  
 - $$T_{max}$$ = Total supply limit (1B tokens)  
 
