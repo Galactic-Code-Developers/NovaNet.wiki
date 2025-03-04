@@ -61,7 +61,7 @@ The **NTRU (Nth-degree truncated polynomial ring units)** cryptosystem is a **la
    - A secret polynomial **$$(x)$$** and a public polynomial **$$h(x)$$** are chosen.
    - The public key is computed as:
 
-$$h(x) = f^{-1}(x) \\cdot g(x) \mod q$4
+$$h(x) = f^{-1}(x) \\cdot g(x) \mod q$$
 
 2. **Encryption of a Message $$m(x)$$**:  
    - A random polynomial **$$r(x)$$** is selected.
@@ -85,7 +85,7 @@ A private key **$$S$$** generates a lattice-based signature:
 
 $$\sigma = H_{LBC}(m) \cdot S + e$$
 
-where:  
+Where:  
 - $$H_{LBC}$$ is a **lattice-based cryptographic hash function**  
 - $$m$$ is the **message being signed**  
 - $$S$$ is the **secret signing key**  
@@ -135,7 +135,7 @@ NovaNet integrates **Lattice-Based Cryptography (LBC)** across multiple layers:
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQCP)  
 🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 
 ---
 
