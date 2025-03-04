@@ -44,8 +44,9 @@ NovaNet Q-DPoS fixes this issue with AI-driven fairness scaling, which adjusts s
 
 $$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$$
 
-$$ V_{selected} $$ is the **final list of selected validators** 
+
 Where:
+- $$V_{selected}$$
 - $$S_{voter}$$ is the **stake contribution of voters**  
 - $$A(v)$$ is the **AI fairness weight assigned to each validator** 
 
