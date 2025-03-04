@@ -2,35 +2,35 @@
 
 ## What is NovaNet?
 NovaNet is a next-generation **Quantum Blockchain** that integrates:
-✔ **Quantum-Assisted Smart Contracts**
-✔ **AI-Optimized Consensus (Q-DPoS)**
-✔ **Quantum-Resistant Cryptography**
-✔ **ZK-Rollups for Privacy Transactions**
-✔ **Gasless Transactions & Sustainable Validator Economy**
+* **Quantum-Assisted Smart Contracts**
+* **AI-Optimized Consensus (Q-DPoS)**
+* **Quantum-Resistant Cryptography**
+* **ZK-Rollups for Privacy Transactions**
+* **Gasless Transactions & Sustainable Validator Economy**
 
-NovaNet aims to **bridge classical and quantum computing** for the **future of decentralized applications, finance, and identity verification**.
+NovaNet aims to bridge classical and quantum computing for the future of decentralized applications, finance, and identity verification.
 
 ---
 
 ## Key Features
-### 🔹 **Quantum Delegated Proof-of-Stake (Q-DPoS)**
-NovaNet introduces **Quantum-Assisted Validator Selection** using **Quantum Random Number Generators (QRNGs)** and **AI-driven fairness scaling**, ensuring **unbiased and secure validator assignments**.
+### **Quantum Delegated Proof-of-Stake (Q-DPoS)**
+NovaNet introduces Quantum-Assisted Validator Selection, which uses Quantum Random Number Generators (QRNGs) and AI-driven fairness scaling to ensure unbiased and secure validator assignments.
 
-### 🔹 **Quantum-Assisted Virtual Machine (QAVM)**
-✔ **Faster Smart Contracts** – Optimized execution using **Quantum Dot Processing Units (QD-PUs)**.  
-✔ **Gasless Transactions** – AI-based fee optimization ensures **zero or near-zero gas costs**.  
+### **Quantum-Assisted Virtual Machine (QAVM)**
+* **Faster Smart Contracts** – Optimized execution using **Quantum Dot Processing Units (QD-PUs)**.  
+* **Gasless Transactions** – AI-based fee optimization ensures **zero or near-zero gas costs**.  
 
-### 🔹 **Zero-Knowledge Proof Acceleration**
-✔ **Quantum-Optimized ZK-Proofs** for privacy transactions.  
-✔ **Post-Quantum Cryptography (PQC)** ensures security against **quantum attacks**.  
+### **Zero-Knowledge Proof Acceleration**
+* **Quantum-Optimized ZK-Proofs** for privacy transactions.  
+* **Post-Quantum Cryptography (PQC)** ensures security against **quantum attacks**.  
 
-### 🔹 **Self-Sovereign Identity (SSI) & KYC NFTs**
-✔ **Quantum-Secure KYC NFT Model** for **Web3 authentication**.  
-✔ **Decentralized ID verification** without exposing sensitive user data.  
+### **Self-Sovereign Identity (SSI) & KYC NFTs**
+* **Quantum-Secure KYC NFT Model** for **Web3 authentication**.  
+* **Decentralized ID verification** without exposing sensitive user data.  
 
-### 🔹 **Quantum Entangled Ledger (QEL)**
-✔ **Instant finality** with **no chain forks**.  
-✔ **Validator consensus in near-zero latency** using **Quantum Entangled Validator Pools (QEVP)**.  
+### **Quantum Entangled Ledger (QEL)**
+* **Instant finality** with **no chain forks**.  
+* **Validator consensus in near-zero latency** using **Quantum Entangled Validator Pools (QEVP)**.  
 
 ---
 
@@ -56,9 +56,9 @@ NovaNet is being deployed in **four phases**:
 ## Getting Started
 ### 🔗 **How to Contribute**
 NovaNet is **open-source**! You can contribute by:
-✔ **Forking the repository**  
-✔ **Submitting issues & feature requests**  
-✔ **Developing smart contracts, SDKs, or APIs**  
+* **Forking the repository**  
+* **Submitting issues & feature requests**  
+* **Developing smart contracts, SDKs, or APIs**  
 
 💻 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)
 
