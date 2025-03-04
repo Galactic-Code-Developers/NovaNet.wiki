@@ -29,7 +29,7 @@ $$\Psi_{QEL} = \\sum_{i=1}^{N} \\alpha_i |B_i\\rangle$$
 
 Where:  
 - $$\\Psi_{QEL}$$ represents the **quantum entangled state of all ledger blocks**  
-- $$|B_i\\rangle$$ is the **quantum state representation of block \\( B_i \\)**  
+- $$|B_i\\rangle$$ is the **quantum state representation of block $$B_i$$**  
 - $$\alpha_i$$ is the **entanglement coefficient**  
 
 * **Instantaneous block confirmation and integrity checks**  
