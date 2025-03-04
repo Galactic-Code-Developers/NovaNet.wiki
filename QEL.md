@@ -46,8 +46,8 @@ NovaNet’s QEL **integrates Quantum Hashing** to prevent data tampering.
 $$H_q(B_i) = H_m(B_i) \\times QR_h$$
 
 Where:  
-- $$H_q(B_i)$$* is the **quantum-secured hash of block $$B_i$$**  
-- $$H_m(B_i)$$* is the **traditional cryptographic hash**  
+- $$H_q(B_i)$$ is the **quantum-secured hash of block $$B_i$$**  
+- $$H_m(B_i)$$ is the **traditional cryptographic hash**  
 - $$QR_h$$ is the **Quantum Randomness factor from QRNG**  
 
 * **Impossible for quantum computers to reverse-engineer ledger hashes**  
