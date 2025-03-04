@@ -119,7 +119,7 @@ NovaNet replaces **traditional ECDSA-based signatures** with **XMSS and SPHINCS+
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQCP)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
 
 ---
