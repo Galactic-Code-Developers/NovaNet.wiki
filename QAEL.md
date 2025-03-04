@@ -30,7 +30,7 @@ $$Q_{exec} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |SC_i\\rangle$$
 
 Where:  
 - $$Q_{exec}$$ represents **quantum-accelerated smart contract execution**  
-- $$SC_i4$ represents **individual smart contract computations**  
+- $$SC_i$$ represents **individual smart contract computations**  
 - $$\\sqrt{N}$$ denotes **quantum-enhanced parallel efficiency**  
 
 * **Enables real-time execution of complex DeFi and AI-driven dApps**  
