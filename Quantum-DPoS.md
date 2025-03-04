@@ -20,14 +20,14 @@ Traditional DPoS selects validators through **manual voting**, allowing **wealth
 In contrast, **NovaNet Q-DPoS** selects validators using **Quantum Random Number Generators (QRNGs)**.
 
 #### **Mathematical Model:**
-\\[
-$$P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}$$
-\\]
+
+$P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}$
+
 
 where:  
-- **\\( S(v_i) \\)** is the **staked tokens** of validator \\( v_i \\)  
-- **\\( Q(v_i) \\)** is the **quantum entropy factor** from QRNG  
-- **\\( F(v_i) \\)** is the **AI-driven fairness adjustment**  
+- **\\( $S(v_i)$ \\)** is the **staked tokens** of validator \\( $v_i$ \\)  
+- **\\( $Q(v_i)$ \\)** is the **quantum entropy factor** from QRNG  
+- **\\( $F(v_i)$ \\)** is the **AI-driven fairness adjustment**  
 
 ✔ **Prevents validator monopolization**  
 ✔ **Ensures that validator selection is unpredictable and tamper-proof**  
@@ -37,12 +37,12 @@ where:
 ### **Step 2: AI-Driven Fairness Scaling**
 Traditional DPoS suffers from **stake centralization**, where a **few large stakeholders control governance**.  
 
-NovaNet Q-DPoS **fixes this issue** with **AI-driven fairness scaling**, which **adjusts stake influence dynamically**.
+NovaNet Q-DPoS fixes this issue with AI-driven fairness scaling, which adjusts stake influence dynamically.
 
 #### **Mathematical Model:**
-\\[
-V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)
-\\]
+
+$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$
+
 
 where:  
 - **\\( V_{selected} \\)** is the **final list of selected validators**  
