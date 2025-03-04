@@ -21,7 +21,7 @@ In contrast, **NovaNet Q-DPoS** selects validators using **Quantum Random Number
 
 #### **Mathematical Model:**
 \\[
-P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}
+$$P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}$$
 \\]
 
 where:  
