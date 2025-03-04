@@ -25,7 +25,7 @@ $$Psi_v = \\sum_{i=1}^{N} \\alpha_i |V_i\\rangle$$
 where:  
 - $$Psi_v$$ is the **quantum superposition of all validator states**  
 - $$|V_i\\rangle$$ represents a **validator entangled in the selection pool**  
-- $$\alpha_i$$** is the **probability amplitude for validator selection**  
+- $$\alpha_i$$ is the **probability amplitude for validator selection**  
 
 * **Ensures validator selection is purely random and unbiased**  
 * **Prevents malicious actors from predicting validator assignments**  
