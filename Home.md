@@ -68,9 +68,8 @@ NovaNet is **open-source**! You can contribute by:
 🔗 **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**  
 🔗 **[Glossary of Terms](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaNet-Quantum-Blockchain-Glossary)**  
 🔗 **[Consensus Mechanism Overview](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)**
----
-🔗 **[NovaNet Core](https://github.com/Galactic-Code-Developers/NovaNet-Core)**
-🔗 **[NovaNet Validator](https://github.com/Galactic-Code-Developers/NovaNet-Validator)**
+* **[NovaNet Core](https://github.com/Galactic-Code-Developers/NovaNet-Core)**
+* **[NovaNet Validator](https://github.com/Galactic-Code-Developers/NovaNet-Validator)**
 
 ---
 
