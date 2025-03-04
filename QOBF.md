@@ -68,7 +68,7 @@ $$\sigma_{final} = H_{lattice}(B_{final}) \cdot S + e$$
 
 Where:
 - $$H_{lattice}$$ = Lattice-based cryptographic hash  
-- $$B_{final}$$* = Finalized block state  
+- $$B_{final}$$ = Finalized block state  
 - $$S$$ = Validator signing key  
 - $$e$$ = Error vector for quantum-resistance  
 
