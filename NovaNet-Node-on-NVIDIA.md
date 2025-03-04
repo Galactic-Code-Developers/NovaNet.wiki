@@ -260,10 +260,7 @@ By deploying NovaNet on **Jetson Orin Nano**, you achieve:
 * **Edge-based privacy transactions with ZK-Acceleration**  
 
 🚀 **NovaNet is now running on a quantum-secure, AI-powered, and decentralized blockchain!**  
-
-Would you like **additional details on configuring validator rewards, network security, or AI-driven governance automation?**  
-Join our community below!  
-
+ 
 ---
 
 ## **11. Related Links**
