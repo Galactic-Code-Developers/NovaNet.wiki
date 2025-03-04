@@ -252,7 +252,7 @@ journalctl -u novanet -f
 
 ---
 
-## **10. Conclusion: Why Jetson Orin Nano is Ideal for NovaNet Nodes**
+## **10. Why Jetson Orin Nano is Ideal for NovaNet Nodes**
 By deploying NovaNet on **Jetson Orin Nano**, you achieve:  
 * **Low-cost, energy-efficient blockchain validation**  
 * **AI-accelerated smart contract execution**  
