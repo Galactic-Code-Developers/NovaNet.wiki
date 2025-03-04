@@ -55,9 +55,8 @@ NovaNet replaces **ECDSA-based signatures** with **Quantum-Secured Hash-Based Si
 A private key $$sk$$ generates a Merkle Tree:
 
 $$H_{root} = H(H_{L_1}, H_{L_2}, ..., H_{L_n})$$
-\\]
 
-where:  
+Where:  
 - $$H_{root}$$ is the **public key (Merkle root hash)**  
 - $$H_{L_n}$$ are **leaf nodes representing individual signatures**  
 
