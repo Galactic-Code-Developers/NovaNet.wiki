@@ -106,7 +106,7 @@ QD-PUs are fully integrated into NovaNet’s **Quantum Blockchain Infrastructure
 🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
 🔹 **Smart Contract Execution: QD-PUs optimize transaction speeds & security**  
 
-✔ **NovaNet’s blockchain benefits from quantum-speed transaction finality**  
+* **NovaNet’s blockchain benefits from quantum-speed transaction finality**  
 
 ---
 
@@ -131,9 +131,9 @@ QD-PUs are fully integrated into NovaNet’s **Quantum Blockchain Infrastructure
 
 ## **7. How to Contribute**
 QD-PUs are **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and updating quantum computing models.**  
-✔ **Providing research on quantum dot nanotechnology applications in blockchain.**  
+* **Forking the repository and submitting pull requests.**  
+* **Improving documentation and updating quantum computing models.**  
+* **Providing research on quantum dot nanotechnology applications in blockchain.**  
 
 🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
