@@ -23,18 +23,18 @@ NovaNet’s Q-ZKPs improve upon traditional ZKPs by:
 #### **Mathematical Model:**
 A standard Zero-Knowledge Proof operates using the following equation:
 
-\\[ P_{ZK} = H_m(T) \\]
+$$ P_{ZK} = H_m(T) $$
 
 where:  
-- **\\( H_m(T) \\)** is the **traditional cryptographic hash of a transaction \\( T \\)**  
+- $$ H_m(T) $$ is the **traditional cryptographic hash of a transaction \\( T \\)**  
 
 NovaNet’s Q-ZKPs introduce a quantum-enhanced variation:
 
-\\[ P_{QZK} = H_q(T) \\]
+$$ P_{QZK} = H_q(T) $$
 
 where:  
-- **\\( H_q(T) = H_m(T) \\times QR_h \\)** (Quantum-Enhanced Hashing)  
-- **\\( QR_h \\)** represents the quantum entropy factor  
+- $$ H_q(T) = H_m(T) \\times QR_h 4$ (Quantum-Enhanced Hashing)  
+- $$ QR_h $$ represents the quantum entropy factor  
 
 ✔ **Quantum-assisted hashing reduces computational complexity**  
 ✔ **Prevents classical brute-force decryption attacks**  
@@ -46,7 +46,7 @@ Traditional ZKPs require **significant computational resources**, leading to **h
 NovaNet’s **Q-ZKPs leverage Quantum Dot Processors (QD-PUs)** to speed up proof generation.
 
 #### **Mathematical Model:**
-\\[ P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle \\]
+$$ P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle $$
 
 ✔ **Quantum Superposition enables simultaneous proof computation**  
 ✔ **Reduces verification time from minutes to milliseconds**  
@@ -57,11 +57,11 @@ NovaNet’s **Q-ZKPs leverage Quantum Dot Processors (QD-PUs)** to speed up proo
 NovaNet’s **Q-ZKPs integrate Post-Quantum Cryptography (PQC)** to ensure future security.
 
 #### **Quantum-Secured ZK Verification Model:**
-\\[ V_{QZK} = V_m \\times QR_v \\]
+$$ V_{QZK} = V_m \\times QR_v $$
 
 where:  
-- **\\( V_m \\)** is the classical verifier function  
-- **\\( QR_v \\)** represents quantum randomness  
+- $$ V_m $$ is the classical verifier function  
+- $$ QR_v $$ represents quantum randomness  
 
 ✔ **Prevents attacks from future quantum computers**  
 ✔ **Ensures that ZK-Proofs remain resistant to decryption**  
@@ -120,7 +120,7 @@ NovaNet’s **Quantum-Assisted ZK-Proofs (Q-ZKPs) are fully integrated into:**
 ## **6. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [NovaZK (Quantum-Assisted ZK-Rollups)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaZK)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 
 ---
 
