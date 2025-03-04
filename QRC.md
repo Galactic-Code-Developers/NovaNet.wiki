@@ -39,8 +39,8 @@ A private key $$S$$ and public key $$P$$ are generated as:
 $$P = S \\cdot A + e$$
 
 where:  
-- $$S4$ is the **secret key (private key)**  
-- $$A4$ is a **random lattice matrix**  
+- $$S$$ is the **secret key (private key)**  
+- $$A$$ is a **random lattice matrix**  
 - $$e$$ is a **small error term for noise hardness**  
 
 * **Quantum-resistant key exchange for secure wallet access**  
