@@ -66,7 +66,7 @@ NovaNet is **open-source**! You can contribute by:
 
 ## 📚 Additional Resources
 🔗 **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**  
-🔗 **[Glossary of Terms](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaNet_Glossary_Wiki)**  
+🔗 **[Glossary of Terms](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaNet-Quantum-Blockchain-Glossary)**  
 🔗 **[Consensus Mechanism Overview](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)**  
 
 ---
