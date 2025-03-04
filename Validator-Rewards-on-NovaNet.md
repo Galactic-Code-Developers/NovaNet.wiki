@@ -127,6 +127,7 @@ novanet-cli withdraw-rewards
 
 ## **6. Slashing & Penalties for Low Uptime**
 NovaNet penalizes validators who:
+
 ❌ **Go offline for extended periods**  
 ❌ **Fail to validate transactions**  
 ❌ **Engage in malicious activity**  
