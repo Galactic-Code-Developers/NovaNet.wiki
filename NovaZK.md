@@ -14,18 +14,18 @@ NovaZK **combines ZK-Rollups with quantum processing**, making it one of the fas
 
 ## **1. How NovaZK Works**
 
-NovaZK utilizes **Quantum-Assisted Zero-Knowledge Rollups (Q-ZK Rollups)**, which process transactions off-chain while ensuring **cryptographic security and privacy**.
+NovaZK utilizes Quantum-Assisted Zero-Knowledge Rollups (Q-ZK Rollups), which process transactions off-chain while ensuring cryptographic security and privacy.
 
 ### **Step 1: Batch Transactions Using Zero-Knowledge Proofs (ZKPs)**
 - Instead of verifying transactions **one by one**, NovaZK **aggregates multiple transactions** into a **single proof**.
 - The **batch is then submitted to NovaNet’s Layer-1** for final validation.
 - **Quantum-Assisted Computation** accelerates ZKP generation.
 
-\\[ ZK_{proof} = H_q(T_1, T_2, ..., T_n) \\]
+$$ZK_{proof} = H_q(T_1, T_2, ..., T_n)$$
 
-where:  
-- **\\( H_q \\)** is the **Quantum Hashing Function**  
-- **\\( T_1, T_2, ..., T_n \\)** are the transactions being validated  
+Where:  
+- $$H_q$$ is the **Quantum Hashing Function**  
+- $$T_1, T_2, ..., T_n $$ are the transactions being validated  
 
 ✔ **Batch processing reduces computational load on Layer-1**  
 ✔ **Gas fees are significantly lower**  
@@ -39,7 +39,7 @@ Traditional ZKPs are computationally expensive. **NovaZK accelerates proof gener
 - The efficiency gain is achieved through **Quantum Superposition & Parallelization**.  
 
 #### **Mathematical Model:**
-\\[ P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle \\]
+$$P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle$$
 
 ✔ **Quantum Superposition enables parallel processing of multiple transactions**  
 ✔ **Scalability is enhanced without sacrificing security**  
@@ -50,7 +50,7 @@ Traditional ZKPs are computationally expensive. **NovaZK accelerates proof gener
 Traditional cryptographic proofs may be **vulnerable to quantum computing attacks**. NovaZK integrates **Post-Quantum Cryptography (PQC) & Quantum Hashing**:
 
 #### **Quantum Hashing for Secure Transactions**
-\\[ H_q = H_m \\times QR_h \\]
+$$H_q = H_m \\times QR_h$$
 
 ✔ **Resistant to quantum decryption attacks**  
 ✔ **Ensures data integrity in a post-quantum world**  
