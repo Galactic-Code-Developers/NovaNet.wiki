@@ -3,10 +3,10 @@
 ## **Introduction**
 NovaZK is **NovaNet’s Layer-2 scaling and privacy solution** that leverages **Quantum-Assisted Zero-Knowledge Rollups (Q-ZK Rollups)** to:  
 
-✔ **Enhance blockchain scalability** by batching multiple transactions into a single proof  
-✔ **Improve privacy and security** through **Quantum Zero-Knowledge Proofs (Q-ZKPs)**  
-✔ **Optimize computation efficiency** using **Quantum Dot Processors (QD-PUs)**  
-✔ **Reduce gas fees and enable near-instant finality** for transactions  
+* **Enhance blockchain scalability** by batching multiple transactions into a single proof  
+* **Improve privacy and security** through **Quantum Zero-Knowledge Proofs (Q-ZKPs)**  
+* **Optimize computation efficiency** using **Quantum Dot Processors (QD-PUs)**  
+* **Reduce gas fees and enable near-instant finality** for transactions  
 
 NovaZK **combines ZK-Rollups with quantum processing**, making it one of the fastest and most secure privacy-focused Layer-2 solutions in blockchain.
 
@@ -41,8 +41,8 @@ Traditional ZKPs are computationally expensive. **NovaZK accelerates proof gener
 #### **Mathematical Model:**
 $$P_{ZK} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |T_i\\rangle$$
 
-✔ **Quantum Superposition enables parallel processing of multiple transactions**  
-✔ **Scalability is enhanced without sacrificing security**  
+* **Quantum Superposition enables parallel processing of multiple transactions**  
+* **Scalability is enhanced without sacrificing security**  
 
 ---
 
@@ -52,8 +52,8 @@ Traditional cryptographic proofs may be **vulnerable to quantum computing attack
 #### **Quantum Hashing for Secure Transactions**
 $$H_q = H_m \\times QR_h$$
 
-✔ **Resistant to quantum decryption attacks**  
-✔ **Ensures data integrity in a post-quantum world**  
+* **Resistant to quantum decryption attacks**  
+* **Ensures data integrity in a post-quantum world**  
 
 ---
 
@@ -75,16 +75,16 @@ $$H_q = H_m \\times QR_h$$
 ## **3. Security & Privacy Advantages**
 
 ### **🔹 Quantum-Secured Zero-Knowledge Proofs**
-✔ **Ensures transaction data remains private**  
-✔ **Eliminates the need for raw data disclosure while proving validity**  
+* **Ensures transaction data remains private**  
+* **Eliminates the need for raw data disclosure while proving validity**  
 
 ### **🔹 AI-Optimized Fraud Detection**
-✔ **Identifies malicious activity in ZK-Rollup batches**  
-✔ **Ensures transactions are cryptographically sound**  
+* **Identifies malicious activity in ZK-Rollup batches**  
+* **Ensures transactions are cryptographically sound**  
 
 ### **🔹 Post-Quantum Encryption**
-✔ **Prevents future decryption attacks from quantum computers**  
-✔ **Guarantees blockchain integrity over long-term adoption**  
+* **Prevents future decryption attacks from quantum computers**  
+* **Guarantees blockchain integrity over long-term adoption**  
 
 ---
 
@@ -96,16 +96,17 @@ NovaZK is designed as an **integral Layer-2 solution** for **NovaNet’s Quantum
 🔹 **Scales smart contracts and privacy transactions**  
 🔹 **Optimized for DeFi, KYC, and cross-chain interoperability**  
 
-✔ **All smart contracts, transactions, and rollups are quantum-enhanced.**  
+* **All smart contracts, transactions, and rollups are quantum-enhanced.**  
 
 ---
 
 ## **5. Conclusion: Why NovaZK is the Future of Privacy & Scaling**
-🚀 **NovaZK solves traditional ZK-Rollup limitations by:**  
-✔ **Using Quantum Computing to accelerate proof generation**  
-✔ **Eliminating high gas fees with Quantum Batch Processing**  
-✔ **Integrating Post-Quantum Cryptography for future security**  
-✔ **Enabling decentralized, private, and scalable transactions**  
+🚀 **NovaZK solves traditional ZK-Rollup limitations by:**
+  
+* **Using Quantum Computing to accelerate proof generation**  
+* **Eliminating high gas fees with Quantum Batch Processing**  
+* **Integrating Post-Quantum Cryptography for future security**  
+* **Enabling decentralized, private, and scalable transactions**  
 
 🌍 **NovaZK is the first truly Quantum-Optimized ZK-Rollup solution!**  
 
@@ -120,9 +121,9 @@ NovaZK is designed as an **integral Layer-2 solution** for **NovaNet’s Quantum
 
 ## **7. How to Contribute**
 NovaZK is **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and updating consensus models.**  
-✔ **Providing research on quantum computing and blockchain integration.**  
+* **Forking the repository and submitting pull requests.**  
+* **Improving documentation and updating consensus models.**  
+* **Providing research on quantum computing and blockchain integration.**  
 
 🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
