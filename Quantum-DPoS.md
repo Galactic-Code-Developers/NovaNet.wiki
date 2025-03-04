@@ -46,10 +46,9 @@ $$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$$
 
 
 Where:
-  
-- $$V_{selected}$$ is the **final list of selected validators**  
 - $$S_{voter}$$ is the **stake contribution of voters**  
-- $$A(v)$$ is the **AI fairness weight assigned to each validator**  
+- $$A(v)$$ is the **AI fairness weight assigned to each validator**
+- $$V_{selected}$$ is the **final list of selected validators**  
 
 ∙ **Ensures small validators have a fair chance**  
 ∙ **Eliminates validator oligarchy and prevents centralization**  
