@@ -8,7 +8,7 @@ Quantum Delegated Proof-of-Stake (**Q-DPoS**) is a **next-generation consensus m
 ✔ **Quantum Entangled Validator Pools (QEVP)** to eliminate collusion risks  
 ✔ **Instantaneous Validator Rotation Using Quantum Superposition**  
 
-Unlike **classical DPoS**, where **a small group of validators is selected based on stake**, **Q-DPoS introduces true randomness and AI-driven fairness scaling** to ensure **decentralized, secure, and tamper-proof blockchain governance**.
+Unlike classical DPoS, where a small group of validators is selected based on stake, Q-DPoS introduces true randomness and AI-driven fairness scaling to ensure decentralized, secure, and tamper-proof blockchain governance.
 
 ---
 
@@ -24,10 +24,10 @@ In contrast, **NovaNet Q-DPoS** selects validators using **Quantum Random Number
 $P_q(v_i) = \\frac{S(v_i) \\times F(v_i) \\times Q(v_i)}{\\sum_{j=1}^{N} S(v_j) \\times F(v_j) \\times Q(v_j)}$
 
 
-where:  
-- **\\( $S(v_i)$ \\)** is the **staked tokens** of validator \\( $v_i$ \\)  
-- **\\( $Q(v_i)$ \\)** is the **quantum entropy factor** from QRNG  
-- **\\( $F(v_i)$ \\)** is the **AI-driven fairness adjustment**  
+Where:  
+- ** $S(v_i)$ ** is the **staked tokens** of validator  $v_i$  
+- ** $Q(v_i)$ ** is the **quantum entropy factor** from QRNG  
+- ** $F(v_i)$ ** is the **AI-driven fairness adjustment**  
 
 ✔ **Prevents validator monopolization**  
 ✔ **Ensures that validator selection is unpredictable and tamper-proof**  
@@ -41,13 +41,13 @@ NovaNet Q-DPoS fixes this issue with AI-driven fairness scaling, which adjusts s
 
 #### **Mathematical Model:**
 
-$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$
+$$V_{selected} = \\arg \\max_{V} \\sum_{i=1}^{N} S_{voter} \\times A(v)$$
 
 
-where:  
-- **\\( V_{selected} \\)** is the **final list of selected validators**  
-- **\\( S_{voter} \\)** is the **stake contribution of voters**  
-- **\\( A(v) \\)** is the **AI fairness weight assigned to each validator**  
+Where:  
+- ** $$V_{selected}$$** is the **final list of selected validators**  
+- ** $$S_{voter}$$ ** is the **stake contribution of voters**  
+- ** $$A(v)## ** is the **AI fairness weight assigned to each validator**  
 
 ✔ **Ensures small validators have a fair chance**  
 ✔ **Eliminates validator oligarchy and prevents centralization**  
@@ -82,7 +82,7 @@ NovaNet’s **Q-DPoS eliminates this flaw** using **Quantum Superposition Valida
 \\Psi_v = \\sum_{i=1}^{N} \\alpha_i |V_i\\rangle
 \\]
 
-where:  
+Where:  
 - **\\( \\Psi_v \\)** is the **quantum superposition state of all validators**  
 - **\\( |V_i\\rangle \\)** is the **validator’s quantum state representation**  
 
