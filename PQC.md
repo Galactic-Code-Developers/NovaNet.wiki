@@ -39,8 +39,8 @@ A secret key $$S$$ and public key $$P$$ are generated as:
 
 $$P = S \\cdot A + e$$
 
-where:  
-- $$S4$ is the **private key**  
+Where:  
+- $$S$$ is the **private key**  
 - $$A$$ is a **random lattice matrix**  
 - $$e$$ is a **small noise term**  
 
