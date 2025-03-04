@@ -12,7 +12,7 @@ Traditional smart contracts suffer from:
 **NovaNet’s Quantum-Secure Smart Contracts (QSSC) solve these issues by:**  
 * **Integrating Post-Quantum Cryptography (PQC) for transaction security**  
 * **Using Quantum-Assisted Execution Layer (QAEL) for faster processing**  
-* **Ensuring privacy with Post-Quantum Zero-Knowledge Proofs (PQ-ZKPs)**  
+* **Ensuring Privacy with Post-Quantum Zero-Knowledge Proofs (PQ-ZKPs)**  
 * **Reducing gas costs through Quantum Dot Processing Units (QD-PUs)**  
 
 ---
@@ -49,7 +49,7 @@ $$Q_{exec} = \\frac{1}{\\sqrt{N}} \sum_{i=1}^{N} |T_i\rangle$$
 Where:  
 - $$Q_{exec}$$ represents **quantum-accelerated contract execution**  
 - $$T_i$$ represents **individual transactions in the contract**  
-- $$\sqrt{N}$$* denotes **quantum-enhanced parallel execution**  
+- $$\sqrt{N}$$ denotes **quantum-enhanced parallel execution**  
 
 * **Enables large-scale DeFi, AI-powered dApps, and enterprise-grade contracts**  
 
@@ -66,7 +66,7 @@ A smart contract proof $$ZK_{proof}$$ is computed as:
 
 $$ZK_{proof} = H_q (C, R_{challenge})$$
 
-where:  
+Where:  
 - $$H_q$$ is a **quantum-resistant hash function**  
 - $$C$$ is the **smart contract logic**  
 - $$R_{challenge}$$ is the **random challenge value**  
@@ -86,7 +86,7 @@ NovaNet introduces **gasless contract execution** using **Quantum Batch Processi
 $$G_{QSSC} = G_c \times (1 - \alpha_{AI})$$
 
 
-where:  
+Where:  
 - $$G_{QSSC}$$* is the **optimized gas fee for Quantum-Secure Smart Contracts**  
 - $$G_c$$ is the **base gas fee for classical execution**  
 - $$\alpha_{AI}$$ is the **AI-driven scaling factor**  
