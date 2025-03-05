@@ -101,7 +101,7 @@ Where:
 | **Block Finality** | Rotational block producers | **Instantaneous Validator Rotation (Quantum Superposition)** |
 | **51% Attack Resistance** | Medium | **Quantum Entangled Validator Pools (QEVP) prevent collusion** |
 
-✔ **Q-DPoS enhances decentralization, security, and scalability compared to classical DPoS.**  
+∙ **Q-DPoS enhances decentralization, security, and scalability compared to classical DPoS.**  
 
 ---
 
