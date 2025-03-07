@@ -75,7 +75,7 @@ NovaNet is **open-source**! You can contribute by:
 
 ## 🚀 Join the Community!
 📢 **Follow NovaNet for updates**:  
-🔹 **Twitter** – [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+🔹 **Twitter** – [@NovaNetChain](https://twitter.com/NovaNetChain)  
 🔹 **Discord** – [Join the Discussion](https://discord.gg/NovaNet)  
 🔹 **Telegram** – [Community Chat](https://t.me/NovaNetChat)  
 
