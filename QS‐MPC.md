@@ -51,7 +51,7 @@ Where:
 
 $$F(x_1, x_2, ..., x_n) \Rightarrow Homomorphic(F(S_1, S_2, ..., S_n))$$
 
-- Function $$F$4 is computed **directly on encrypted data** using **fully homomorphic encryption (FHE)**.  
+- Function $$F$$ is computed **directly on encrypted data** using fully homomorphic encryption (FHE).  
 - The result remains **encrypted** until all parties reconstruct the final output.
 
 ### **Zero-Knowledge Proof for Validation**
@@ -88,9 +88,9 @@ $$ZK \text{-} Proof: \exists \{S_1, ..., S_n\} \text{ such that } F(S_1, ..., S_
 ## **QS-MPC in Action: Use Case Scenario**
 ### **Scenario: Private Staking Rewards Calculation**
 1. Validators stake funds in NovaNet, but staking rewards must remain private.  
-2. The staking amounts are **encrypted using QS-MPC, and homomorphic computation calculates rewards without exposing individual stake amounts.  
+2. The staking amounts are encrypted using QS-MPC, and homomorphic computation calculates rewards without exposing individual stake amounts.  
 3. AI-assisted fraud detection ensures no validator manipulates the final computation.  
-4. The final staking reward is revealed ONLY after consensus is reached, ensuring fairness **without data exposure.  
+4. The final staking reward is revealed ONLY after consensus is reached, ensuring fairness without data exposure.  
 
 ---
 
