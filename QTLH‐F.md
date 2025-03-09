@@ -9,7 +9,7 @@ QTLH-F provides tamper-proof, sequentially verifiable time locks that protect tr
 
 ## **Key Features of QTLH-F**
 * **Quantum-Resistant Sequential Hashing** – Prevents early decryption using post-quantum cryptographic techniques.  
-* **AI-Powered Adaptive Time-Locking** – Adjusts **time-lock durations based on network conditions and validator behavior.  
+* **AI-Powered Adaptive Time-Locking** – Adjusts time-lock durations based on network conditions and validator behavior.  
 * **Validator Rotation & Secure Time-Release Staking** – Ensures validators cannot manipulate stake unlock times or epoch rotations.  
 * **Post-Quantum Security with Lattice-Based Hashing** – Protects against quantum attacks on blockchain security.  
 * **On-Chain Enforcement for Time-Locked Transactions** – Smart contracts can verify time-locked conditions using QTLH-F hashes.  
