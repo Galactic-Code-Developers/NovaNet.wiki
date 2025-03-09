@@ -81,7 +81,7 @@ Let:
 
 $$H_q(B_t) = PQSBH(B_t)$$
 
-✔ **Prevents hash manipulation by quantum computers.**  
+* **Prevents hash manipulation by quantum computers.**  
 
 ---
 
