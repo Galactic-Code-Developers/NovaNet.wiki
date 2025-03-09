@@ -16,7 +16,7 @@ Traditional blockchains suffer from:
 
 ---
 
-## 🔄 **1. How QPoH Works**
+## **1. How QPoH Works**
 QPoH utilizes **Quantum Time Synchronization (QTS)** to pre-compute cryptographically secure timestamps for transactions, ensuring:  
 * **Sub-second transaction finality** without requiring multiple confirmations.  
 * **Quantum-Resistant Hashing (QRH)** prevents history alteration.  
@@ -33,7 +33,7 @@ QPoH utilizes **Quantum Time Synchronization (QTS)** to pre-compute cryptographi
 
 ---
 
-## ⚡ **2. Quantum Timestamping & Immutable Ordering**
+## **2. Quantum Timestamping & Immutable Ordering**
 ### **2.1 Quantum Time Synchronization (QTS)**
 Instead of relying on **validators for time sequencing**, **NovaNet QPoH** uses **quantum noise-generated timestamps**, preventing:  
 * **Manipulated transaction ordering.**  
@@ -91,7 +91,7 @@ $$F_{finality} = QTS_v \times AI_{accuracy}$$
 
 ---
 
-## 🚀 **5. QPoH Benefits Over Traditional Finality Mechanisms**
+## **5. QPoH Benefits Over Traditional Finality Mechanisms**
 | **Feature**                   | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QPoH (NovaNet)** |
 |--------------------------------|------------------|------------------|------------------|
 | **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ **High (>1M TPS)** |
