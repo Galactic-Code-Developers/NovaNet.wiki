@@ -95,7 +95,7 @@ $$QHL_{i+1} = H_q(QHL_i, \text{transaction data})$$
 
 ---
 
-## ⚛ **5. AI + Quantum Synergy: NVIDIA Jetson Orin Integration**
+## **5. AI + Quantum Synergy: NVIDIA Jetson Orin Integration**
 NovaNet leverages **NVIDIA Jetson Orin Nano AI acceleration** for:  
 * **AI-Powered Validator Selection & Reputation Scoring.**  
 * **Real-Time Fraud Detection & Sybil Attack Prevention.**  
