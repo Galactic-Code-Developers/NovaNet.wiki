@@ -51,7 +51,7 @@ Where:
 
 $$F(x_1, x_2, ..., x_n) \Rightarrow Homomorphic(F(S_1, S_2, ..., S_n))$$
 
-- Function $$F$$ is computed **directly on encrypted data** using fully homomorphic encryption (FHE).  
+- Function $$F$$ is computed directly on encrypted data using fully homomorphic encryption (FHE).  
 - The result remains **encrypted** until all parties reconstruct the final output.
 
 ### **Zero-Knowledge Proof for Validation**
@@ -102,5 +102,5 @@ $$ZK \text{-} Proof: \exists \{S_1, ..., S_n\} \text{ such that } F(S_1, ..., S_
 
 ---
 
-Quantum Secure Multi-Party Computation (QS-MPC) enables privacy-preserving, quantum-resistant, and AI-assisted decentralized computation. Its integration into validator consensus, governance, financial transactions, and cross-chain operations** ensures **next-generation security for NovaNet and beyond.
+Quantum Secure Multi-Party Computation (QS-MPC) enables privacy-preserving, quantum-resistant, and AI-assisted decentralized computation. Its integration into validator consensus, governance, financial transactions, and cross-chain operations ensures **next-generation security for NovaNet and beyond.
 
