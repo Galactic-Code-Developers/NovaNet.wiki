@@ -9,9 +9,9 @@ Traditional blockchain timestamps are vulnerable to:
 ❌ **Centralized time sources that create single points of failure.**  
 
 **NovaNet’s QETS addresses these issues by:**  
-✔ **Leveraging Quantum Entanglement for instant timestamp propagation.**  
-✔ **Utilizing AI-based Time Consistency Scoring to prevent timestamp forgery.**  
-✔ **Applying Post-Quantum Cryptographic Time Anchoring (PQTA) for unforgeable records.**  
+* **Leveraging Quantum Entanglement for instant timestamp propagation.**  
+* **Utilizing AI-based Time Consistency Scoring to prevent timestamp forgery.**  
+* **Applying Post-Quantum Cryptographic Time Anchoring (PQTA) for unforgeable records.**  
 
 ---
 
@@ -34,44 +34,40 @@ QETS ensures that **all validators maintain the same universal timestamp** using
 ## **2. Quantum Entanglement Time Synchronization**
 ### **2.1 Eliminating Blockchain Time Drift**
 Instead of relying on local system clocks, **QETS synchronizes all validators using entangled atomic clocks**, ensuring:  
-✔ **Validators receive an identical timestamp instantly.**  
-✔ **No single node can alter or manipulate time references.**  
-✔ **Reduces forking risk by enforcing time-consistent block ordering.**  
+* **Validators receive an identical timestamp instantly.**  
+* **No single node can alter or manipulate time references.**  
+* **Reduces forking risk by enforcing time-consistent block ordering.**  
 
 ### **Mathematical Model for Quantum-Secure Time Anchoring**
 Let:  
-- **\( T_q \)** be the **quantum timestamp**.  
-- **\( B_t \)** be the **block at time \( t \)**.  
-- **\( QETS(B_t) \)** be the **quantum-secure time anchoring function**.  
+- $$T_q$$ be the **quantum timestamp**.  
+- $$B_t$$ be the **block at time $$t$$**.  
+- $$QETS(B_t)$$* be the **quantum-secure time anchoring function**.  
 
-\[
-QETS(B_t) = H_q(T_q, B_t)
-\]
+$$QETS(B_t) = H_q(T_q, B_t)$$
 
-✔ **Ensures that block \( B_t \) has an immutable quantum-secure timestamp.**  
-✔ **Prevents fraudulent validators from modifying timestamps for personal gain.**  
+* **Ensures that block $$B_t$$ has an immutable quantum-secure timestamp.**  
+* **Prevents fraudulent validators from modifying timestamps for personal gain.**  
 
 ---
 
 ## **3. AI-Based Time Consistency Scoring (AI-TCS)**
 ### **3.1 AI Verification of Timestamp Validity**
 QETS integrates **AI-driven timestamp scoring**, preventing:  
-✔ **Validators from reporting inconsistent timestamps.**  
-✔ **Malicious nodes from advancing or delaying timestamps.**  
-✔ **Exploits where validators re-order transactions using manipulated timestamps.**  
+* **Validators from reporting inconsistent timestamps.**  
+* **Malicious nodes from advancing or delaying timestamps.**  
+* **Exploits where validators re-order transactions using manipulated timestamps.**  
 
 ### **Mathematical Model for AI Time Consistency Score**
 Let:  
-- **\( T_q \)** be the **quantum timestamp**.  
-- **\( \delta_t \)** be the **time difference across validators**.  
-- **\( S_{QETS} \)** be the **quantum time consistency score**.  
+- $$T_q$$ be the **quantum timestamp**.  
+- $$\delta_t$$ be the **time difference across validators**.  
+- $$S_{QETS}$$ be the **quantum time consistency score**.  
 
-\[
-S_{QETS} = \frac{1}{1 + e^{-\delta_t}}
-\]
+$$S_{QETS} = \frac{1}{1 + e^{-\delta_t}}$$
 
-✔ **If \( S_{QETS} \) is high, timestamp is considered valid.**  
-✔ **If \( S_{QETS} \) is low, the validator is flagged for potential timestamp forgery.**  
+* **If \( S_{QETS} \) is high, timestamp is considered valid.**  
+* **If \( S_{QETS} \) is low, the validator is flagged for potential timestamp forgery.**  
 
 ---
 
@@ -79,20 +75,18 @@ S_{QETS} = \frac{1}{1 + e^{-\delta_t}}
 ###  **4.1 Quantum-Secure Hashing for Time Anchors**
 Time-stamping data alone is not enough—**it must be cryptographically anchored** to prevent manipulation.
 
-✔ **QETS uses Post-Quantum Hashing (PQH) to secure timestamps.**  
-✔ **Every timestamp is recorded in a quantum-proof Merkelized time tree.**  
+* **QETS uses Post-Quantum Hashing (PQH) to secure timestamps.**  
+* **Every timestamp is recorded in a quantum-proof Merkelized time tree.**  
 
 ### **Mathematical Model for PQTA**
 Let:  
-- **\( H_q \)** be the **post-quantum hash function**.  
-- **\( T_q \)** be the **quantum timestamp**.  
-- **\( PQTA(T_q) \)** be the **time-anchoring function**.  
+- $$H_q$$ be the **post-quantum hash function**.  
+- $$T_q$$ be the **quantum timestamp**.  
+- $$PQTA(T_q)$$ be the **time-anchoring function**.  
 
-\[
-PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})
-\]
+$$PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})$$
 
-✔ **Guarantees that timestamps are immutable and verifiable across NovaNet.**  
+* **Guarantees that timestamps are immutable and verifiable across NovaNet.**  
 
 ---
 
@@ -104,9 +98,9 @@ PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})
 | **Fork Prevention via Time Consistency** | ❌ Prone to Forking | ⚠️ Medium Risk | ✅ **Zero Forking Risk** |
 | **AI-Based Time Verification**  | ❌ No AI | ❌ No AI | ✅ **Yes (AI + Quantum Analytics)** |
 
-✔ **Quantum-Secure Timestamp Anchoring prevents time forgery.**  
-✔ **Validators cannot manipulate timestamps for their benefit.**  
-✔ **Real-time AI verification ensures full validator synchronization.**  
+* **Quantum-Secure Timestamp Anchoring prevents time forgery.**  
+* **Validators cannot manipulate timestamps for their benefit.**  
+* **Real-time AI verification ensures full validator synchronization.**  
 
 ---
 
