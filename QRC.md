@@ -108,7 +108,7 @@ Quantum-Resistant Cryptography (QRC) is fully integrated into NovaNet’s infras
 ---
 
 ## **5. Conclusion: Why Quantum-Resistant Cryptography Is Essential**
-🚀 **NovaNet’s Quantum-Resistant Cryptography ensures:**  
+**NovaNet’s Quantum-Resistant Cryptography ensures:**  
 * **Protection against quantum attacks on blockchain networks**  
 * **Secure key exchange and smart contract signing with lattice-based cryptography**  
 * **Quantum-Resistant Zero-Knowledge Proofs for privacy and scalability**  
@@ -132,7 +132,7 @@ QRC is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on Post-Quantum Cryptography (PQC).**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
