@@ -99,7 +99,7 @@ Where:
 - $$F_{risk}$$ = Fraud risk score  
 - $$D_i$$ = Deviation from normal voting behavior  
 - $$N$$ = Number of governance participants  
-- $$\sigma(T_{anomaly}$$ = AI anomaly detection function  
+- $$\sigma(T_{anomaly})$$ = AI anomaly detection function  
 
 * **Prevents manipulation and strengthens trust in decentralized governance**  
 
