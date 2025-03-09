@@ -74,7 +74,7 @@ This ensures that blockchain transactions, validator rotations, and time-sensiti
 
 ---
 
-## **QTLH-F in Action: Example Scenario**
+## **QTLH-F in Action: Use Case Scenario**
 ### **Scenario: Time-Locked Validator Rewards**
 1. A validator earns rewards but cannot withdraw them until 200,000 blocks have passed**.  
 2. The rewards are time-locked using QTLH-F, preventing premature withdrawal.  
