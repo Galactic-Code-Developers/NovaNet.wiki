@@ -130,8 +130,8 @@ $$W_v = W_v \times (1 - AI_{risk} + Q_s)$$
 ---
 
 ## 📜 **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
-- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QPoH)**
-- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QRC)**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
+- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
+- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QRC)**
 
 ---
