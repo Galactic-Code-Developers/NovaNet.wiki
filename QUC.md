@@ -45,7 +45,7 @@ Let:
 
 The validator selection follows:
 
-$V_s = \operatorname{argmax} \left( Q_{rand} \times AI_{score} \times S_{weight} \right)$
+$$V_s=\operatorname{argmax}\left( Q_{rand}\times AI_{score}\times S_{weight}\right)$$
 
 * **Ensures fairness and prevents validator monopolization.**  
 * **Quantum entropy prevents predictability in validator selection.**  
@@ -64,7 +64,7 @@ QUC integrates **Quantum Proof-of-History (QPoH)** to achieve **sub-second final
 ### 📜 **Mathematical Model for Quantum Time Synchronization**
 Let:  
 - $$T_q$$ be the **quantum timestamp**.  
-- $$B_f4$ be the **finalized block**.  
+- $$B_f$$ be the **finalized block**.  
 - $$H_q$$ be the **quantum hash function**.  
 
 $$B_f = H_q(T_q, \text{previous block hash})$$
