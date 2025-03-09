@@ -90,7 +90,7 @@ $$PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})$$
 
 ---
 
-## 🚀 **5. QETS Benefits Over Traditional Timestamping**
+## **5. QETS Benefits Over Traditional Timestamping**
 | **Feature**                     | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QETS (NovaNet)** |
 |---------------------------------|------------------|------------------|------------------|
 | **Time Synchronization Precision** | ❌ Delayed (~10 min) | ⚠️ Varies (~12 sec) | ✅ **Instant (<1s)** |
