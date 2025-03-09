@@ -119,7 +119,7 @@ Where:
 
 ---
 
-## **5. Conclusion: The Future of Block Finality**
+## **5. The Future of Block Finality**
 NovaNet’s **Quantum-Optimized Block Finality (QOBF)** revolutionizes blockchain scalability, security, and speed by:  
 * **Achieving instant, quantum-resistant block finalization.**  
 * **Eliminating the need for multiple confirmations.**  
