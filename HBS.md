@@ -105,8 +105,8 @@ NovaNet replaces **traditional ECDSA-based signatures** with **XMSS and SPHINCS+
 
 ---
 
-## **5. Conclusion: Why XMSS & SPHINCS+ Are the Future of Blockchain Security**
-🚀 **NovaNet’s Hash-Based Signature Integration ensures:**  
+## **5. Why XMSS & SPHINCS+ Are the Future of Blockchain Security**
+**NovaNet’s Hash-Based Signature Integration ensures:**  
 * **Post-Quantum Security** – Immune to quantum computing attacks.  
 * **Scalability** – SPHINCS+ enables high-performance signature validation.  
 * **No Private Key Exposure** – Prevents cryptographic key reuse attacks.  
@@ -130,7 +130,7 @@ NovaNet’s **Post-Quantum Cryptographic Security** is **open-source**, and we w
 * **Improving documentation and updating cryptographic models.**  
 * **Providing research on Hash-Based Cryptographic Signatures.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
