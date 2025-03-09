@@ -7,8 +7,8 @@ Traditional fraud detection relies on static rules, making it vulnerable to soph
 
 ---
 
-## ** How AI-VFD Works**
-### ** AI-Powered Anomaly Detection**
+## **How AI-VFD Works**
+### **AI-Powered Anomaly Detection**
 AI-VFD monitors validator behavior in real time and flags unusual activity, such as:
 - **Validator collusion or bribery attempts**  
 - **Repeated missed blocks & abnormal downtime**  
@@ -19,7 +19,7 @@ It uses **machine learning models** to detect fraud patterns and prevent Sybil a
 
 ---
 
-### ** Quantum-Assisted Fraud Scoring**
+### **Quantum-Assisted Fraud Scoring**
 Quantum computing principles enhance fraud detection accuracy using a Quantum Entangled Pattern Recognition (Q-EPR) model.
 
 $$F_{score} = W_1 P_{streak} + W_2 A_{downtime} + W_3 T_{redelegation}$$
@@ -36,14 +36,14 @@ Any validator exceeding a **fraud score threshold** is **flagged for investigati
 
 ---
 
-### ** AI-Powered Validator Slashing & Reputation Management**
+### **AI-Powered Validator Slashing & Reputation Management**
 - Validators with a high **fraud risk score** receive **penalties, reputation downgrades, or slashing**.  
 - Fraudulent validators **lose their staking rewards** and **face governance-imposed sanctions**.  
 - Honest validators gain **improved AI reputational scores**, boosting their rewards.  
 
 ---
 
-## ** Security Features**
+## **Security Features**
 ✅ **Self-Learning AI Models** – Adapts fraud detection in real time.  
 ✅ **Quantum-Assisted Risk Assessment** – Provides ultra-fast fraud evaluation.  
 ✅ **Governance-Driven Transparency** – All fraud detection logs are **on-chain & auditable**.  
@@ -51,7 +51,7 @@ Any validator exceeding a **fraud score threshold** is **flagged for investigati
 
 ---
 
-## ** Integration in NovaNet**
+## **Integration in NovaNet**
 AI-VFD integrates with the **NovaNet Core & Validator Infrastructure**, specifically within:
 - **NovaNetValidator.sol** – To automatically **slash or penalize malicious validators**.  
 - **AISlashingMonitor.sol** – To maintain **fraud history & validator penalties**.  
@@ -60,7 +60,7 @@ AI-VFD integrates with the **NovaNet Core & Validator Infrastructure**, specific
 
 ---
 
-## **🔮 Future Enhancements**
+## **Future Enhancements**
 🚀 **Quantum AI for Instant Fraud Detection** – Applying **QML (Quantum Machine Learning)** to speed up fraud detection.  
 🚀 **AI-Based Dynamic Staking Adjustments** – Penalizing or boosting validator staking weights based on fraud scores.  
 🚀 **Cross-Chain Fraud Prevention** – Extending AI-VFD to detect fraud **across multiple blockchains & validator networks**.  
