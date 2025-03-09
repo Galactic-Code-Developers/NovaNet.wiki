@@ -26,8 +26,8 @@ QETS ensures that **all validators maintain the same universal timestamp** using
 | **Post-Quantum Cryptographic Time Anchoring (PQTA)** | Ensures timestamps cannot be tampered with. |
 | **Decentralized Consensus on Time (DCT)** | Prevents timestamp manipulation by malicious actors. |
 
-✔ **QETS guarantees that all validators reference the same quantum-secure timestamp.**  
-✔ **Prevents block timestamp manipulation and enables ultra-precise smart contract execution.**  
+* **QETS guarantees that all validators reference the same quantum-secure timestamp.**  
+* **Prevents block timestamp manipulation and enables ultra-precise smart contract execution.**  
 
 ---
 
@@ -42,7 +42,7 @@ Instead of relying on local system clocks, **QETS synchronizes all validators us
 Let:  
 - $$T_q$$ be the **quantum timestamp**.  
 - $$B_t$$ be the **block at time $$t$$**.  
-- $$QETS(B_t)$$* be the **quantum-secure time anchoring function**.  
+- $$QETS(B_t)$$ be the **quantum-secure time anchoring function**.  
 
 $$QETS(B_t) = H_q(T_q, B_t)$$
 
@@ -66,8 +66,8 @@ Let:
 
 $$S_{QETS} = \frac{1}{1 + e^{-\delta_t}}$$
 
-* **If \( S_{QETS} \) is high, timestamp is considered valid.**  
-* **If \( S_{QETS} \) is low, the validator is flagged for potential timestamp forgery.**  
+* **If $$S_{QETS}$$ is high, timestamp is considered valid.**  
+* **If $$S_{QETS}$$ is low, the validator is flagged for potential timestamp forgery.**  
 
 ---
 
