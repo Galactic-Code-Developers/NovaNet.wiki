@@ -1,7 +1,7 @@
 # Zero-Knowledge Time-Locking (ZKTL)
 
 ## **Overview**
-Zero-knowledge time-locking (ZKTL) is a cryptographic mechanism that enables time-delayed access to encrypted data while preserving complete privacy. It leverages zero-knowledge proofs (ZKPs) and time-lock encryption to allow verifiable computations over time** without revealing sensitive information.
+Zero-knowledge time-locking (ZKTL) is a cryptographic mechanism that enables time-delayed access to encrypted data while preserving complete privacy. It leverages zero-knowledge proofs (ZKPs) and time-lock encryption to allow verifiable computations over time without revealing sensitive information.
 
 ZKTL ensures that data, transactions, or validator actions remain securely locked for a specified duration. This prevents unauthorized access, front-running, and premature decryption while maintaining blockchain transparency and quantum security.
 
