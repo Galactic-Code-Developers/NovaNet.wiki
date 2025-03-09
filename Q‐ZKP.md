@@ -136,7 +136,7 @@ NovaNet’s Q-ZKP technology is **open-source**, and we welcome contributions! Y
 ✔ **Improving documentation and updating consensus models.**  
 ✔ **Providing research on quantum computing and blockchain integration.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
