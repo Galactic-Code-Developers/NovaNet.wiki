@@ -36,9 +36,9 @@ QLS is designed to **prevent blockchain state inconsistencies** by synchronizing
 ## **2. Quantum Entangled Time Stamping (QETS)**
 ### **2.1 Quantum-Secure Timestamping**
 NovaNet **removes reliance on traditional timestamping** by leveraging **quantum entangled clock synchronization**, ensuring:  
-✔ **Instantaneous state replication across all validators.**  
-✔ **Zero time-drift between block confirmations.**  
-✔ **Quantum randomness prevents timestamp manipulation.**  
+* **Instantaneous state replication across all validators.**  
+* **Zero time-drift between block confirmations.**  
+* **Quantum randomness prevents timestamp manipulation.**  
 
 ### **Mathematical Model for Quantum Time Consistency**
 Let:  
