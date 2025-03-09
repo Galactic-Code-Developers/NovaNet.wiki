@@ -26,7 +26,7 @@ QTLH-F provides tamper-proof, sequentially verifiable time locks that protect tr
    - Each iteration is required to advance to the next computation step, ensuring that only when the defined number of iterations is completed is the final value revealed.
 
 3. **Quantum-Resistant Time-Lock Unlocking**  
-   - Validators, smart contracts, or external verifiers can **validate the QTLH-F computation to unlock the final hash after the required time has elapsed.  
+   - Validators, smart contracts, or external verifiers can validate the QTLH-F computation to unlock the final hash after the required time has elapsed.  
    - The system prevents premature unlocking via quantum attacks by using lattice-based cryptographic delays.
 
 ---
