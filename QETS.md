@@ -71,7 +71,7 @@ $$S_{QETS} = \frac{1}{1 + e^{-\delta_t}}$$
 
 ---
 
-## ⚛ **4. Post-Quantum Cryptographic Time Anchoring (PQTA)**
+## **4. Post-Quantum Cryptographic Time Anchoring (PQTA)**
 ###  **4.1 Quantum-Secure Hashing for Time Anchors**
 Time-stamping data alone is not enough—**it must be cryptographically anchored** to prevent manipulation.
 
