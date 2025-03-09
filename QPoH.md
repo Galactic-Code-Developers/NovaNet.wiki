@@ -72,7 +72,7 @@ $$QHL_{i+1} = H_q(QHL_i, \text{transaction data})$$
 
 ---
 
-## ⚛ **4. AI-Enhanced Finality Verification**
+## **4. AI-Enhanced Finality Verification**
 NovaNet integrates **AI models trained on validator history** to dynamically assess:  
 * **Validator Accuracy & Trustworthiness.**  
 * **Time-Based Anomaly Detection.**  
