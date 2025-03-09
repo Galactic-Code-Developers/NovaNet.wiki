@@ -1,6 +1,6 @@
-# ⚛️ Quantum Unified Consensus (QUC) - NovaNet
+# Quantum Unified Consensus (QUC) - NovaNet
 
-## 📌 **Introduction**
+## **Introduction**
 Quantum Unified Consensus (**QUC**) is an advanced **AI-powered and quantum-assisted consensus protocol** designed to enhance **scalability, security, and decentralization** in **NovaNet’s Hybrid Quantum-Blockchain Infrastructure**.
 
 Unlike traditional consensus models such as **Proof-of-Work (PoW)** and **Proof-of-Stake (PoS)**, **QUC** leverages:  
@@ -11,13 +11,13 @@ Unlike traditional consensus models such as **Proof-of-Work (PoW)** and **Proof-
 
 ---
 
-## 🔄 **1. How QUC Works**
+## **1. How QUC Works**
 QUC combines multiple consensus mechanisms into a **unified quantum-governed framework**, ensuring that the network remains:  
 * **Highly Secure** (Quantum-Resistant Signatures & Hashing).  
 * **Ultra-Efficient** (AI-Accelerated Validator Rotation).  
 * **Scalable** (Supports Cross-Chain Quantum Entanglement).  
 
-### 🏗 **1.1 Components of Quantum Unified Consensus**
+### **1.1 Components of Quantum Unified Consensus**
 | **Component**        | **Description** |
 |---------------------|----------------|
 | **Quantum Random Beacon (QRB)** | Generates quantum-secure randomness for validator selection. |
@@ -29,14 +29,14 @@ QUC combines multiple consensus mechanisms into a **unified quantum-governed fra
 
 ---
 
-## ⚡ **2. Validator Selection with Quantum Randomness**
-### 🧠 **2.1 AI-Powered Validator Selection**
+## **2. Validator Selection with Quantum Randomness**
+### **2.1 AI-Powered Validator Selection**
 NovaNet’s **Quantum Unified Consensus (QUC)** dynamically selects validators using:  
 * **Quantum Random Beacons (QRB)** from quantum noise generators.  
 * **AI-Scored Reputation Metrics** (performance, uptime, governance participation).  
 * **Quantum-Resistant Staking Weights** to ensure decentralized distribution.  
 
-### 📜 **Mathematical Model for Validator Selection**
+### **Mathematical Model for Validator Selection**
 Let:  
 - $$V_s$$ be the **selected validator set**.  
 - $$Q_{rand}$$ be the **quantum random seed**.  
@@ -52,16 +52,16 @@ $$V_s=\text{argmax}\left( Q_{rand}\times AI_{score}\times S_{weight}\right)$$
 
 ---
 
-## 🔐 **3. Quantum Proof-of-History (QPoH) for Instant Finality**
+## **3. Quantum Proof-of-History (QPoH) for Instant Finality**
 Traditional blockchains require **multiple confirmations** to finalize transactions.  
 QUC integrates **Quantum Proof-of-History (QPoH)** to achieve **sub-second finality**.
 
-### 🔄 **3.1 How QPoH Works**
+### **3.1 How QPoH Works**
 * **Uses quantum timestamps to generate an immutable sequence of events.**  
 * **Validators validate based on the pre-generated quantum timechain.**  
 * **Reduces block finality time from minutes to milliseconds.**  
 
-### 📜 **Mathematical Model for Quantum Time Synchronization**
+### **Mathematical Model for Quantum Time Synchronization**
 Let:  
 - $$T_q$$ be the **quantum timestamp**.  
 - $$B_f$$ be the **finalized block**.  
@@ -74,16 +74,16 @@ $$B_f = H_q(T_q, \text{previous block hash})$$
 
 ---
 
-## 🔗 **4. Quantum-Resistant Cryptography & Security**
+## **4. Quantum-Resistant Cryptography & Security**
 QUC integrates **Quantum-Resistant Cryptography (QRC)** to protect against **quantum attacks**.
 
-### 🔑 **4.1 Security Features of QUC**
+### **4.1 Security Features of QUC**
 * **Lattice-Based Signatures (CRYSTALS-DILITHIUM, FALCON).**  
 * **Quantum Hash Ladder (QHL) for irreversible transaction finality.**  
 * **Zero-Knowledge Proofs (ZKPs) for confidential transactions.**  
 * **NVIDIA TensorRT AI-based Fraud Detection for Sybil Resistance.**  
 
-### 📜 **Mathematical Model for Quantum Hash Ladder (QHL)**
+### **Mathematical Model for Quantum Hash Ladder (QHL)**
 Let:  
 - $$QHL_i$$ be the **quantum hash at iteration $$i$$**.  
 - $$H_q$$ be the **quantum-secure hash function**.  
@@ -101,7 +101,7 @@ NovaNet leverages **NVIDIA Jetson Orin Nano AI acceleration** for:
 * **Real-Time Fraud Detection & Sybil Attack Prevention.**  
 * **TensorRT-Based Quantum Execution Layer (QEL) for QPoH Processing.**  
 
-### 📜 **Mathematical Model for AI-Based Validator Adjustment**
+### **Mathematical Model for AI-Based Validator Adjustment**
 Let:  
 - $$Q_s$$ be the **quantum selection probability**.  
 - $$AI_{risk}$$ be the **AI-analyzed validator risk score**.  
@@ -114,7 +114,7 @@ $$W_v = W_v \times (1 - AI_{risk} + Q_s)$$
 
 ---
 
-## 🚀 **6. QUC Benefits Over Traditional Consensus Models**
+## **6. QUC Benefits Over Traditional Consensus Models**
 | **Feature**                   | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QUC (NovaNet)** |
 |--------------------------------|------------------|------------------|------------------|
 | **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ **High (>1M TPS)** |
