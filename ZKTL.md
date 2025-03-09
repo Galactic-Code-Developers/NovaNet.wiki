@@ -38,7 +38,7 @@ The **ZKTL function** follows a **time-lock encryption and proof-based unlocking
 $$\text{Commitment} = H(g^x \mod p)$$
 
 Where:  
-- $$H$$** = Quantum-Resistant Hash Function (SPHINCS+, XMSS, Lattice-Based Hashing)  
+- $$H$$ = Quantum-Resistant Hash Function (SPHINCS+, XMSS, Lattice-Based Hashing)  
 - $$g^x \mod p$$ = Time-Locked Exponential Puzzle  
 - $$x$$ = Secret Key Encapsulated in Zero-Knowledge Proof  
 - $$p$$ = Large Prime Modulus for Cryptographic Security  
