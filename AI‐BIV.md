@@ -94,7 +94,7 @@ AI-AD **analyzes network behavior** to detect:
 ### **Mathematical Model for Anomaly Detection**
 Let:  
 - $$N_t$$ be the **network state at time $$t$$**.  
-- $$A(N_t)$$ be the **anomaly score assigned by AI-AD**.  
+- $$A(N_t$$ be the **anomaly score assigned by AI-AD**.  
 
 $$A(N_t) = AI_{AD}(N_t)$$
 
