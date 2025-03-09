@@ -69,7 +69,7 @@ CCS ensures that transactions are routed through the safest, lowest-risk bridges
 $$CCS_{Route} = \underset{B}{\arg\min} \left( AI_{Risk}(B) \right)$$
 
 Where:  
-- $$CCS_{Route}$$) = **AI-optimized bridge selection for security**  
+- $$CCS_{Route}$$ = **AI-optimized bridge selection for security**  
 - $$AI_{Risk}$$ = **AI-driven security risk evaluation of each bridge**  
 - $$B$$ = **Available bridge paths**  
 
