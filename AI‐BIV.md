@@ -44,7 +44,7 @@ AI-TCC **prevents transaction manipulation** by verifying:
 Let:  
 - $$T_x$$ be the **transaction set within block $$B_t$$**.  
 - $$AI_{TCC}$$ be the **AI-powered transaction consistency function**.  
-- $$I(T_x)$$ be $the **integrity score of the transaction set**.  
+- $$I(T_x)$$ be the **integrity score of the transaction set**.  
 
 $$I(T_x) = AI_{TCC}(T_x)$$
 
