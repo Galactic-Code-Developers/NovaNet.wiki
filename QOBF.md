@@ -146,7 +146,7 @@ NovaNet’s **Quantum-Optimized Block Finality** is **open-source**, and we welc
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 🚀 **QOBF is redefining blockchain scalability and security with quantum-enhanced finality.**
