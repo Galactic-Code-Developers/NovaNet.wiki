@@ -61,8 +61,8 @@ AI-AD is integrated across **multiple NovaNet smart contracts**:
 
 ---
 
-## **🔮 Future Enhancements**
-🚀 **Quantum Machine Learning (QML) for Multi-Layer Threat Detection**  
-🚀 **AI-Governed Predictive Analytics for Preemptive Fraud Prevention**  
-🚀 **AI-Based Automated On-Chain Policy Adjustments for Network Security**  
+## **Future Enhancements**
+* **Quantum Machine Learning (QML) for Multi-Layer Threat Detection**  
+* **AI-Governed Predictive Analytics for Preemptive Fraud Prevention**  
+* **AI-Based Automated On-Chain Policy Adjustments for Network Security**  
 
