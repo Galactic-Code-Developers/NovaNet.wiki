@@ -79,7 +79,7 @@ This ensures that blockchain transactions, validator rotations, and time-sensiti
 1. A validator earns rewards but cannot withdraw them until 200,000 blocks have passed**.  
 2. The rewards are time-locked using QTLH-F, preventing premature withdrawal.  
 3. The validator can only claim rewards after computing the required hash iterations**.  
-4. If a malicious validator attempts to bypass the system, the cryptographic hash chain ensures unlocking only at the predefined time**.  
+4. If a malicious validator attempts to bypass the system, the cryptographic hash chain ensures unlocking only at the predefined time.  
 
 ---
 
