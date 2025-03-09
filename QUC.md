@@ -45,7 +45,7 @@ Let:
 
 The validator selection follows:
 
-$$V_s = \operatorname{argmax} \left( Q_{rand} \times AI_{score} \times S_{weight} \right)$$
+$V_s = \operatorname{argmax} \left( Q_{rand} \times AI_{score} \times S_{weight} \right)$
 
 * **Ensures fairness and prevents validator monopolization.**  
 * **Quantum entropy prevents predictability in validator selection.**  
