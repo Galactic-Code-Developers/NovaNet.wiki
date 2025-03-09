@@ -129,13 +129,6 @@ $$W_v = W_v \times (1 - AI_{risk} + Q_s)$$
 
 ---
 
-## 📢 **Next Steps**
-✅ **Deploy NovaNet Testnet with QUC Implementation.**  
-✅ **Optimize Quantum Randomness & Validator Reputation AI Model.**  
-✅ **Integrate NVIDIA TensorRT AI for Quantum Execution Layer.**  
-
----
-
 ## 📜 **Related Links**
 - **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
 - **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QPoH)**
