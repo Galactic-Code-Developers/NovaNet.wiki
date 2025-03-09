@@ -59,7 +59,7 @@ Where:
 - $$S_i$$ = Individual validator’s stake  
 - $$T$$ = Trustworthiness metric (evaluated by AI)  
 
-✔ **Ensures decentralized validator election and prevents stake dominance**  
+* **Ensures decentralized validator election and prevents stake dominance**  
 
 ---
 
@@ -131,7 +131,7 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 ---
 
 ## **4. Conclusion: Why AIPG is the Future of Blockchain Governance**
-🚀 **NovaNet’s AI-Powered Governance redefines decentralized decision-making by:**  
+ **NovaNet’s AI-Powered Governance redefines decentralized decision-making by:**  
 * **Using AI to evaluate proposals and prevent governance manipulation**  
 * **Enhancing validator selection through AI + Quantum-Assisted algorithms**  
 * **Encouraging voter participation with AI-driven engagement rewards**  
@@ -155,7 +155,7 @@ NovaNet’s **AI-Powered Governance** is **open-source**, and we welcome contrib
 * **Improving documentation and updating governance models.**  
 * **Providing research on AI-driven decentralized governance.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
@@ -164,4 +164,4 @@ NovaNet’s **AI-Powered Governance** is **open-source**, and we welcome contrib
 📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **AI-Powered Governance is revolutionizing decentralized decision-making!**
+**AI-Powered Governance is revolutionizing decentralized decision-making!**
