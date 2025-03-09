@@ -3,7 +3,7 @@
 ## **Overview**
 **Quantum Time-Locked Hashing (QTLH)** is an advanced cryptographic mechanism that **leverages quantum-resistant time-lock puzzles and hash-based encryption** to ensure **delayed access to sensitive blockchain data**. It is designed to enhance **security, privacy, and consensus synchronization** in **Quantum-Blockchain networks like NovaNet**.
 
-By implementing **quantum-secure hashing and time-based access control**, **QTLH** provides **unforgeable, time-released cryptographic proofs** that **prevent premature decryption and unauthorized tampering**.
+By implementing quantum-secure hashing and time-based access control, QTLH provides unforgeable, time-released cryptographic proofs that prevent premature decryption and unauthorized tampering.
 
 ---
 
