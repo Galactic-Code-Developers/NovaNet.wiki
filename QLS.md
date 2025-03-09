@@ -73,7 +73,7 @@ $$QCBP(B_t) = H_q(QETS(B_t), \text{previous block hash})$$
 
 ---
 
-## ⚛ **4. AI-Powered Ledger Anomaly Detection**
+## **4. AI-Powered Ledger Anomaly Detection**
 ### **4.1 AI-Based Real-Time Network Monitoring**
 QLS integrates **AI-driven consensus scoring** to evaluate validator synchronization, preventing:  
 * **Validator desynchronization attacks.**  
