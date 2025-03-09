@@ -165,16 +165,16 @@ NovaNet is pioneering the future of **Decentralized Identity (DID)** by integrat
 ---
 
 ## **9. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Resistant Digital Signatures (PQDS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQDS)  
-🔗 [Post-Quantum Zero-Knowledge Proofs (PQ-ZKPs)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQ-ZKPs)  
-🔗 [Self-Sovereign Identity (SSI) Framework](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/SSI)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Resistant Digital Signatures (PQDS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/PQDS)  
+🔗 [Post-Quantum Zero-Knowledge Proofs (PQ-ZKPs)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/PQ-ZKPs)  
+🔗 [Self-Sovereign Identity (SSI) Framework](https://github.com/Galactic-Code-Developers/NovaNet/wiki/SSI)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 🌍 **DID is the future of decentralized identity—secure, private, and quantum-resistant!**
