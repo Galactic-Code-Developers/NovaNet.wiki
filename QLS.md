@@ -43,7 +43,7 @@ NovaNet **removes reliance on traditional timestamping** by leveraging **quantum
 ### **Mathematical Model for Quantum Time Consistency**
 Let:  
 - $$T_q$$ be the **quantum timestamp**.  
-- $$B_t$$ be the **block at time $$t4$.  
+- $$B_t$$ be the **block at time $$t$$**.  
 - $$QETS(B_t)$$ be the **quantum-secure entangled timestamp function**.  
 
 $$QETS(B_t) = H_q(T_q, B_t)$$
