@@ -38,12 +38,12 @@ NovaNet’s **Quantum Unified Consensus (QUC)** dynamically selects validators u
 
 ### 📜 **Mathematical Model for Validator Selection**
 Let:  
-- $$V_s$$* be the **selected validator set**.  
+- $$V_s$$ be the **selected validator set**.  
 - $$Q_{rand}$$ be the **quantum random seed**.  
 - $$AI_{score}$$ be the **AI-ranked reputation score**.  
 - $$S_{weight}$$ be the **stake weight of the validator**.  
 
-The validator selection follows:
+### The validator selection follows:
 
 $$V_s=\operatorname{argmax}\left( Q_{rand}\times AI_{score}\times S_{weight}\right)$$
 
