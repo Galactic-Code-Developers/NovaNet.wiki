@@ -9,7 +9,7 @@ By implementing quantum-secure hashing and time-based access control, QTLH provi
 
 ## **Key Features of Quantum Time-Locked Hashing**
 * **Quantum-Resistant Time-Locked Encryption** – Prevents **early access to hashed data using post-quantum security models**.  
-* **Time-Delayed Smart Contract Execution** – Enables scheduled blockchain actions** (e.g., **locked fund releases, delayed consensus decisions).  
+* **Time-Delayed Smart Contract Execution** – Enables scheduled blockchain actions (e.g., **locked fund releases, delayed consensus decisions).  
 * **Quantum-Secure Hash Laddering** – Ensures **hash-based time dependency using quantum-secure cryptographic proofs**.  
 * **Anti-Sybil & Spam Resistance** – Prevents **manipulative validator behaviors by enforcing time-released authentication**.  
 * **Zero-Knowledge Time-Locking (ZKTL)** – **Verifies hash validity without revealing sensitive time-locked secrets**.  
