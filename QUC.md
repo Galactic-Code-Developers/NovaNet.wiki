@@ -85,7 +85,7 @@ QUC integrates **Quantum-Resistant Cryptography (QRC)** to protect against **qua
 
 ### 📜 **Mathematical Model for Quantum Hash Ladder (QHL)**
 Let:  
-- $$QHL_i$$* be the **quantum hash at iteration \( i \)**.  
+- $$QHL_i$$ be the **quantum hash at iteration $$i$$**.  
 - $$H_q$$ be the **quantum-secure hash function**.  
 
 $$QHL_{i+1} = H_q(QHL_i, \text{transaction data})$$
