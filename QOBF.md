@@ -110,10 +110,10 @@ Where:
 ---
 
 ## **4. Use Cases for QOBF**
-🚀 **High-Frequency Trading** – Ultra-fast finality enables decentralized trading at near-instant speeds.  
-🔒 **Quantum-Secure Digital Identity** – Ensures immutable identity records on-chain.  
-💰 **DeFi & Smart Contracts** – Finalizes smart contract transactions without risk of double-spending.  
-🏛 **AI-Governed Consensus Mechanisms** – AI-optimized validator selection prevents manipulation.  
+* **High-Frequency Trading** – Ultra-fast finality enables decentralized trading at near-instant speeds.  
+* **Quantum-Secure Digital Identity** – Ensures immutable identity records on-chain.  
+* **DeFi & Smart Contracts** – Finalizes smart contract transactions without risk of double-spending.  
+* **AI-Governed Consensus Mechanisms** – AI-optimized validator selection prevents manipulation.  
 
 * **QOBF is designed for high-performance blockchain applications.**  
 
@@ -121,12 +121,12 @@ Where:
 
 ## **5. Conclusion: The Future of Block Finality**
 NovaNet’s **Quantum-Optimized Block Finality (QOBF)** revolutionizes blockchain scalability, security, and speed by:  
-✔ **Achieving instant, quantum-resistant block finalization.**  
-✔ **Eliminating the need for multiple confirmations.**  
-✔ **Ensuring cryptographic security against future quantum threats.**  
-✔ **Leveraging AI-driven optimization for fairness and efficiency.**  
+* **Achieving instant, quantum-resistant block finalization.**  
+* **Eliminating the need for multiple confirmations.**  
+* **Ensuring cryptographic security against future quantum threats.**  
+* **Leveraging AI-driven optimization for fairness and efficiency.**  
 
-🌍 **QOBF is the future of blockchain consensus, ensuring instant, secure, and immutable finality.**  
+* **QOBF is the future of blockchain consensus, ensuring instant, secure, and immutable finality.**  
 
 ---
 
@@ -140,9 +140,9 @@ NovaNet’s **Quantum-Optimized Block Finality (QOBF)** revolutionizes blockchai
 
 ## **7. How to Contribute**
 NovaNet’s **Quantum-Optimized Block Finality** is **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and finality models.**  
-✔ **Providing research on quantum-secure block finalization.**  
+* **Forking the repository and submitting pull requests.**  
+* **Improving documentation and finality models.**  
+* **Providing research on quantum-secure block finalization.**  
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
