@@ -144,7 +144,7 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 ## **5. Related Links**
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
 🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
 🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEVP)  
 
 ---
@@ -161,7 +161,7 @@ NovaNet’s **AI-Powered Governance** is **open-source**, and we welcome contrib
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 **AI-Powered Governance is revolutionizing decentralized decision-making!**
