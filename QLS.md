@@ -107,7 +107,7 @@ $$S_{QLS} = QTS_v \times AI_{sync}$$
 
 ---
 
-## 📜 **Related Links**
+## **Related Links**
 - **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
 - **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
 - **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
