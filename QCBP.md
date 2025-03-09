@@ -137,4 +137,4 @@ $$P(B_t) = AI_{BP}(B_t)$$
 - **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
 - **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
 - **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
-- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA /wiki/QLS)**
+- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QLS)**
