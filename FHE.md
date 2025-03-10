@@ -30,7 +30,7 @@ By integrating **FHE** into NovaNet, we achieve:
 ### **Mathematical Model of FHE**
 Let:  
 - $$Enc(m)$$ represent **an encryption function** applied to message $$m$$.  
-- $$FHE\_text{Computer}$$ be the function that enables computations on encrypted data.
+- $$FHE_text{Computer}$$ be the function that enables computations on encrypted data.
 
 #### **Addition on Encrypted Data**
 
