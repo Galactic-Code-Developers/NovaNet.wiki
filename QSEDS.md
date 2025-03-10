@@ -1,22 +1,22 @@
 # Quantum Secure Entangled Data Storage (QSEDS)
 
 ## **Overview**
-Quantum Secure Entangled Data Storage (**QSEDS**) is a quantum-enhanced decentralized storage architectur designed for NovaNet Chain. QSEDS integrates quantum entanglement principles with post-quantum cryptographic encryption, ensuring secure, tamper-proof, and quantum-resistant decentralized data storage.
+Quantum Secure Entangled Data Storage (**QSEDS**) is a quantum-enhanced decentralized storage architecture designed for NovaNet Chain. QSEDS integrates quantum entanglement principles with post-quantum cryptographic encryption, ensuring secure, tamper-proof, and quantum-resistant decentralized data storage.
 
 NovaNet Chain integrates **QSEDS** to:
-- **Enable quantum entanglement for decentralized data synchronization**.
-- **Ensure quantum-resistant encryption and storage integrity**.
-- **Prevent data manipulation and unauthorized access using quantum-secured authentication**.
-- **Enhance data redundancy, fault tolerance, and quantum-assisted immutability**.
+- Enable quantum entanglement for decentralized data synchronization.
+- Ensure quantum-resistant encryption and storage integrity.
+- Prevent data manipulation and unauthorized access using quantum-secured authentication.
+- Enhance data redundancy, fault tolerance, and quantum-assisted immutability.
 
 ---
 
 ## **1. Why Traditional Data Storage is Vulnerable**
 Traditional blockchain-based storage models suffer from several **critical issues**:
-- **Storage Redundancy Inefficiencies** – Data duplication across nodes **increases storage costs**.
-- **Tamper Risks** – Classical encryption methods **can be broken by quantum computing**.
-- **Data Synchronization Challenges** – Replication mechanisms are **slow and prone to inconsistencies**.
-- **Centralized Failure Risks** – Some storage networks **rely on trusted nodes**, leading to **single points of failure**.
+- **Storage Redundancy Inefficiencies** – Data duplication across nodes increases storage costs.
+- **Tamper Risks** – Classical encryption methods can be broken by quantum computing.
+- **Data Synchronization Challenges** – Replication mechanisms are slow and prone to inconsistencies.
+- **Centralized Failure Risks** – Some storage networks rely on trusted nodes, leading to single points of failure.
 
 | **Feature**                    | **Traditional Decentralized Storage** | **Quantum Secure Entangled Data Storage (QSEDS)** |
 |--------------------------------|--------------------------------|--------------------------------|
@@ -31,7 +31,7 @@ QSEDS solves these issues by integrating Quantum Key Distribution (QKD), Quantum
 
 ## **2. How QSEDS Works**
 ### **2.1 Quantum-Assisted Entangled Data Synchronization**
-QSEDS ensures that **stored data is entangled across multiple storage nodes**, meaning that **modifications, retrievals, and verifications remain synchronized** across the NovaNet blockchain.
+QSEDS ensures that **stored data is entangled across multiple storage nodes**, meaning that modifications, retrievals, and verifications remain synchronized across the NovaNet blockchain.
 
 #### **Mathematical Model for Quantum Entangled Data Storage**
 Data nodes $$D_i$$ and $$D_j$$ share an **entangled data state**, where:
@@ -39,11 +39,11 @@ Data nodes $$D_i$$ and $$D_j$$ share an **entangled data state**, where:
 $$\Psi_{QSEDS} = \frac{1}{\sqrt{2}} (|D_i, 1\rangle |D_j, 1\rangle + |D_i, 0\rangle |D_j, 0\rangle)$$
 
 Where:
-- $$D_i$$ and $$D_j$$ are **data storage nodes** entangled via **quantum-secured communication channels**.
-- The storage state is **synchronized instantaneously**, ensuring data integrity and immutability.
+- $$D_i$$ and $$D_j$$ are data storage nodes** entangled via quantum-secured communication channels.
+- The storage state is synchronized instantaneously**, ensuring data integrity and immutability.
 
 ### **2.2 Quantum-Protected Storage Encryption**
-QSEDS **utilizes post-quantum cryptographic encryption methods**, ensuring that stored data remains secure even against **Shor’s Algorithm-based quantum decryption attempts**.
+QSEDS utilizes post-quantum cryptographic encryption methods, ensuring that stored data remains secure even against Shor’s Algorithm-based quantum decryption attempts.
 
 #### **Lattice-Based Encryption Model**
 Data $$M$$ stored on the NovaNet blockchain is encrypted using **lattice-based cryptography**:
