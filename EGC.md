@@ -1,7 +1,7 @@
 # Entangled Governance Coordination (EGC)
 
 ## **Overview**
-Entangled Governance Coordination (**EGC**) is a **quantum-enhanced decentralized governance model** designed for **NovaNet Chain**. EGC integrates **quantum entanglement principles** with **decentralized decision-making**, ensuring **synchronization, fairness, and tamper-proof governance execution** in the **Quantum Delegated Proof-of-Stake (Q-DPoS)** framework.
+Entangled Governance Coordination (**EGC**) is a quantum-enhanced decentralized governance model designed for NovaNet Chain. It integrates quantum entanglement principles with decentralized decision-making, ensuring synchronization, fairness, and tamper-proof governance execution in the Quantum Delegated Proof-of-Stake (Q-DPoS) framework.
 
 NovaNet Chain integrates **EGC** to:
 - **Enable entangled decision synchronization** across validator and governance nodes.
@@ -91,7 +91,7 @@ EGC is implemented within the **NovaNet’s Quantum Delegated Proof-of-Stake (Q-
 - Ensures **no validator or governance node maintains indefinite decision power**.
 
 ### **Mathematical Model for Governance Decision Reallocation**
-Governance decisions are periodically **reallocated** every **epoch \( E \)** using:
+Governance decisions are periodically **reallocated** every **epoch $$E$$)** using:
 
 $$R(V_x, E) = Q_{rand}(E) \times P_{EGC}(V_x)$$
 
@@ -118,6 +118,6 @@ Where:
 EGC is a breakthrough in decentralized governance, ensuring quantum-secured, fair, and synchronized decision-making in NovaNet’s blockchain ecosystem.
 
 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 📖
-- [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS) 🔐
-- [Quantum Cryptographic Proofs](https://pq-crystals.org/) 🏛️
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki)
+- [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)
+- [Quantum Cryptographic Proofs](https://pq-crystals.org/)
