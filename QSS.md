@@ -36,7 +36,7 @@ The validator **shard assignment probability** in QSS follows a quantum entropy-
 $$P_{QSS}(v_i) = \frac{S(v_i) \times Q(v_i)}{\sum_{j=1}^{N} S(v_j) \times Q(v_j)}$$
 
 Where:
-- $$S(v_i)$$) is the stake or reputation weight of validator $$v_i \)$$.
+- $$S(v_i)$$ is the stake or reputation weight of validator $$v_i$$.
 - $$Q(v_i)$$ is the **quantum-randomized entropy factor**, ensuring **non-deterministic shard placement**.
 - $$N$$ is the total number of validators in the system.
 
