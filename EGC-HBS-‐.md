@@ -4,9 +4,9 @@
 Entangled Geometric Cryptography Hash-Based Signatures (**EGC HBS**) is a post-quantum cryptographic signature scheme designed to provide **secure, tamper-proof authentication for blockchain transactions, validator authentication, and smart contract execution in NovaNet Chain**. By integrating entangled geometric cryptographic structures with hash-based digital signatures, EGC HBS ensures quantum-resistant and collision-free digital identity verification.
 
 NovaNet Chain integrates **EGC HBS** to:
-- Provide post-quantum secure digital signatures using entangled geometric cryptography**.
-- Prevent quantum-enabled attacks on validator authentication and blockchain transactions**.
-- Enable efficient, lightweight cryptographic verification for high-speed blockchain execution**.
+- Provide post-quantum secure digital signatures using entangled geometric cryptography.
+- Prevent quantum-enabled attacks on validator authentication and blockchain transactions.
+- Enable efficient, lightweight cryptographic verification for high-speed blockchain execution.
 - Enhance Zero-Knowledge Proofs (QZKPs) with quantum-resistant signature commitments.
 
 ---
