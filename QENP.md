@@ -1,6 +1,6 @@
 # Quantum-Assisted Entangled Network Propagation (QENP) - NovaNet
 
-## 📌 **Introduction**
+## **Introduction**
 Quantum-Assisted Entangled Network Propagation (**QENP**) is a next-generation blockchain transmission protocol designed for **instantaneous, quantum-resilient data propagation** across distributed nodes in NovaNet.
 
 Traditional network propagation suffers from:  
@@ -9,9 +9,9 @@ Traditional network propagation suffers from:
 ❌ **Packet loss in high-throughput environments.**  
 
 **NovaNet’s QENP solves these issues by:**  
-✔ **Leveraging quantum entanglement for near-instant data synchronization.**  
-✔ **Using AI-driven adaptive relay systems to prevent network congestion.**  
-✔ **Securing propagation with post-quantum cryptographic overlays.**  
+* **Leveraging quantum entanglement for near-instant data synchronization.**  
+* **Using AI-driven adaptive relay systems to prevent network congestion.**  
+* **Securing propagation with post-quantum cryptographic overlays.**  
 
 ---
 
@@ -34,7 +34,7 @@ QENP combines **quantum entanglement** and **AI-driven network topology optimiza
 ## **2. Quantum Entangled Relay Nodes (QERNs)**
 Quantum Entangled Relay Nodes (**QERNs**) establish **instantaneous communication channels** using quantum entanglement.
 
-### 📜 **Mathematical Model for QERN Synchronization**
+### **Mathematical Model for QERN Synchronization**
 Let:  
 - $$Q_s$$ be the **quantum-entangled state** between validator nodes.  
 - $$H_Q(B_t)$$ be the **quantum-secure hash of a propagated block $$B_t$$**.  
@@ -90,10 +90,10 @@ $$P_Q = H_Q(B_t) \oplus R_{opt}$$
 ## **6. Benefits of Quantum-Assisted Entangled Network Propagation (QENP)**
 | **Feature**                    | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QENP (NovaNet)** |
 |--------------------------------|------------------|------------------|------------------|
-| **Block Propagation Speed**    | ⚠️ Slow (10 min) | ⚠️ Medium (~12 sec) | ✅ **Instant AI & Quantum Sync** |
-| **Security Against Attacks**   | ⚠️ Moderate | ⚠️ Moderate | ✅ **Quantum-Resistant** |
-| **Network Latency Prevention** | ❌ No AI Routing | ❌ No AI Routing | ✅ **AI-Adaptive Routing** |
-| **Post-Quantum Encryption**    | ❌ Vulnerable | ⚠️ Partial | ✅ **Fully Secure** |
+| **Block Propagation Speed**    | ⚠️ Slow (10 min) | ⚠️ Medium (~12 sec) | ✅ Instant AI & Quantum Sync |
+| **Security Against Attacks**   | ⚠️ Moderate | ⚠️ Moderate | ✅ Quantum-Resistant |
+| **Network Latency Prevention** | ❌ No AI Routing | ❌ No AI Routing | ✅ AI-Adaptive Routing |
+| **Post-Quantum Encryption**    | ❌ Vulnerable | ⚠️ Partial | ✅ Fully Secure |
 
 * **Ensures ultra-fast block propagation across the NovaNet ecosystem.**  
 * **Prevents validator collusion and selfish mining exploits.**  
