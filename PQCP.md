@@ -140,10 +140,10 @@ Post-Quantum Cryptographic Protection (PQCP) is fully integrated into **NovaNet�
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Assisted ZK-Proofs (PQ-ZKPs)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQ-ZKP)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
-🔗 [Quantum Entangled Ledger (QEL)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEL)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Assisted ZK-Proofs (PQ-ZKPs)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/PQ-ZKP)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)  
+🔗 [Quantum Entangled Ledger (QEL)](https://github.com/Galactic-Code-Developers/NovaNet-NOVA/wiki/QEL)  
 
 ---
 
@@ -153,13 +153,13 @@ PQCP is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on Post-Quantum Cryptography (PQC).**  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 **PQCP is redefining blockchain security in the quantum age!**
