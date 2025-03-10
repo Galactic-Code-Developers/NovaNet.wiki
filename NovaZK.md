@@ -74,15 +74,15 @@ $$H_q = H_m \\times QR_h$$
 
 ## **3. Security & Privacy Advantages**
 
-### **🔹 Quantum-Secured Zero-Knowledge Proofs**
+### **Quantum-Secured Zero-Knowledge Proofs**
 * **Ensures transaction data remains private**  
 * **Eliminates the need for raw data disclosure while proving validity**  
 
-### **🔹 AI-Optimized Fraud Detection**
+### **AI-Optimized Fraud Detection**
 * **Identifies malicious activity in ZK-Rollup batches**  
 * **Ensures transactions are cryptographically sound**  
 
-### **🔹 Post-Quantum Encryption**
+### **Post-Quantum Encryption**
 * **Prevents future decryption attacks from quantum computers**  
 * **Guarantees blockchain integrity over long-term adoption**  
 
@@ -92,9 +92,9 @@ $$H_q = H_m \\times QR_h$$
 
 NovaZK is designed as an **integral Layer-2 solution** for **NovaNet’s Quantum Blockchain Infrastructure**:
 
-🔹 **Integrated with NovaNet Layer-1 (Quantum-Secured DPoS Core)**  
-🔹 **Scales smart contracts and privacy transactions**  
-🔹 **Optimized for DeFi, KYC, and cross-chain interoperability**  
+* **Integrated with NovaNet Layer-1 (Quantum-Secured DPoS Core)**  
+* **Scales smart contracts and privacy transactions**  
+* **Optimized for DeFi, KYC, and cross-chain interoperability**  
 
 * **All smart contracts, transactions, and rollups are quantum-enhanced.**  
 
@@ -113,9 +113,9 @@ NovaZK is designed as an **integral Layer-2 solution** for **NovaNet’s Quantum
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-ZKP)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-ZKP)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
 
 ---
 
@@ -125,13 +125,13 @@ NovaZK is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating consensus models.**  
 * **Providing research on quantum computing and blockchain integration.**  
 
- **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+ **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
  **NovaZK is leading the future of Quantum-Assisted Blockchain Scaling!**
