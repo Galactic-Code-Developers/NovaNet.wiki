@@ -96,11 +96,11 @@ Where:
 ---
 
 ## **4. Implementation in NovaNet’s Governance & Validator Auditing**
-QHBA is integrated within **NovaNet’s Quantum Secure Governance framework**, ensuring **validator integrity and blockchain audit transparency**.
+QHBA is integrated within NovaNet’s Quantum Secure Governance framework, ensuring **validator integrity and blockchain audit transparency**.
 
 | **NovaNet Component**            | **QHBA Implementation** |
 |----------------------------------|--------------------------------|
-| **Quantum Random Number Generation (QRNG)** | Provides **entropy for audit hash security. |
+| **Quantum Random Number Generation (QRNG)** | Provides entropy for audit hash security. |
 | **Quantum Key Distribution (QKD)** | Ensures tamper-proof validator authentication. |
 | **Quantum-ZK Proofs (QZKPs)** | Protects audit data integrity and compliance verification. |
 | **Validator Hash-Based Accountability** | Prevents stake manipulation and governance fraud. |
