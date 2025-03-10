@@ -84,10 +84,10 @@ This ensures that the data or transaction can be decrypted only after the necess
 ---
 
 ## **Future Research & Enhancements**
-🔹 **Quantum-Secure Multi-Party Computation (MPC) for ZKTL**  
-🔹 **AI-Optimized Dynamic Time-Lock Adjustments for Governance & Validator Security**  
-🔹 **Integration with AI-Driven Blockchain Threat Detection Systems**  
-🔹 **Cross-Chain ZKTL for Secure Multi-Blockchain Transactions**  
+* **Quantum-Secure Multi-Party Computation (MPC) for ZKTL**  
+* **AI-Optimized Dynamic Time-Lock Adjustments for Governance & Validator Security**  
+* **Integration with AI-Driven Blockchain Threat Detection Systems**  
+* **Cross-Chain ZKTL for Secure Multi-Blockchain Transactions**  
 
 ---
 
