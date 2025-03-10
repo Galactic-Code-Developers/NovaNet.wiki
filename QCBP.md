@@ -122,10 +122,10 @@ $$P(B_t) = AI_{BP}(B_t)$$
 ## **6. Benefits of QCBP Over Traditional Block Propagation**
 | **Feature**                      | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QCBP (NovaNet)** |
 |----------------------------------|------------------|------------------|------------------|
-| **Block Propagation Time**       | ❌ 10+ seconds  | ⚠️ 3-12 seconds | ✅ **Instant (<1s)** |
-| **Resistance to Block Delay Attacks** | ❌ Weak | ⚠️ Moderate | ✅ **Quantum-Secure** |
-| **Block Tampering Prevention**   | ❌ No AI | ❌ No AI | ✅ **AI-Verified** |
-| **Fork Prevention**              | ❌ Prone to Forking | ⚠️ Medium Risk | ✅ **Zero Forking Risk** |
+| **Block Propagation Time**       | ❌ 10+ seconds  | ⚠️ 3-12 seconds | ✅ Instant (<1s) |
+| **Resistance to Block Delay Attacks** | ❌ Weak | ⚠️ Moderate | ✅ Quantum-Secure |
+| **Block Tampering Prevention**   | ❌ No AI | ❌ No AI | ✅ AI-Verified |
+| **Fork Prevention**              | ❌ Prone to Forking | ⚠️ Medium Risk | ✅ Zero Forking Risk |
 
 * **Validators cannot withhold or delay block propagation.**  
 * **Quantum-verified transactions ensure network consistency.**  
@@ -133,8 +133,8 @@ $$P(B_t) = AI_{BP}(B_t)$$
 
 ---
 
-## 📜 **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
-- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
-- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
-- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QLS)**
+## **Related Links**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
+- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QPoH)**
+- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QUC)**
+- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/BNovaNet/wiki/QLS)**
