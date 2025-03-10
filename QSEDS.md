@@ -1,7 +1,7 @@
 # Quantum Secure Entangled Data Storage (QSEDS)
 
 ## **Overview**
-Quantum Secure Entangled Data Storage (**QSEDS**) is a quantum-enhanced decentralized storage architecture** designed for NovaNet Chain. QSEDS integrates quantum entanglement principles with post-quantum cryptographic encryption, ensuring secure, tamper-proof, and quantum-resistant decentralized data storage.
+Quantum Secure Entangled Data Storage (**QSEDS**) is a quantum-enhanced decentralized storage architectur designed for NovaNet Chain. QSEDS integrates quantum entanglement principles with post-quantum cryptographic encryption, ensuring secure, tamper-proof, and quantum-resistant decentralized data storage.
 
 NovaNet Chain integrates **QSEDS** to:
 - **Enable quantum entanglement for decentralized data synchronization**.
