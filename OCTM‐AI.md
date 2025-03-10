@@ -1,9 +1,9 @@
 # On-Chain Treasury Management with AI
 
 ## **Introduction**
-On-Chain Treasury Management is a decentralized financial framework that leverages **blockchain smart contracts, AI-driven analytics, and automated governance** to manage and allocate treasury funds efficiently. This system ensures **transparency, security, and optimal capital efficiency** for decentralized organizations (DAOs), blockchain protocols, and enterprise treasury management.
+On-chain Treasury Management is a decentralized financial framework that leverages blockchain smart contracts, AI-driven analytics, and automated governance to manage and allocate treasury funds efficiently. This system ensures transparency, security, and optimal capital efficiency for decentralized organizations (DAOs), blockchain protocols, and enterprise treasury management.
 
-NovaNet integrates **AI-powered treasury optimization**, allowing real-time **fund distribution, risk assessment, and algorithmic treasury growth strategies**. By using **quantum-resistant cryptography (PQC) and AI-enhanced decision-making**, NovaNet ensures **secure, fair, and automated treasury governance**.
+NovaNet integrates AI-powered treasury optimization, allowing real-time fund distribution, risk assessment, and algorithmic treasury growth strategies. By using quantum-resistant cryptography (PQC) and AI-enhanced decision-making, NovaNet ensures secure, fair, and automated treasury governance.
 
 ---
 
@@ -103,7 +103,7 @@ Where:
 - $$S$$ = Initial staking amount  
 - $$Y_{AI}$$ = AI-enhanced yield factor  
 
-✔ **Ensures sustainable treasury growth with minimal risk.**  
+* **Ensures sustainable treasury growth with minimal risk.**  
 
 ---
 
@@ -146,7 +146,7 @@ NovaNet’s **AI-powered on-chain treasury** ensures:
 * **Fraud-resistant, quantum-secure financial transactions.**  
 * **Sustainable treasury growth through AI-driven DeFi and staking strategies.**  
 
-🔹 **NovaNet is revolutionizing decentralized treasury management with AI-driven governance and quantum-resistant security.**  
+* **NovaNet is revolutionizing decentralized treasury management with AI-driven governance and quantum-resistant security.**  
 
 ---
 
