@@ -133,7 +133,7 @@ QEL is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on quantum entanglement applications in blockchain.**  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
@@ -142,4 +142,4 @@ QEL is **open-source**, and we welcome contributions! You can help by:
 📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **QEL is redefining the security and scalability of decentralized blockchains!**
+**QEL is redefining the security and scalability of decentralized blockchains!**
