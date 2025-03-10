@@ -46,7 +46,7 @@ Where:
 QSEDS **utilizes post-quantum cryptographic encryption methods**, ensuring that stored data remains secure even against **Shor’s Algorithm-based quantum decryption attempts**.
 
 #### **Lattice-Based Encryption Model**
-Data $$M$$) stored on the NovaNet blockchain is encrypted using **lattice-based cryptography**:
+Data $$M$$ stored on the NovaNet blockchain is encrypted using **lattice-based cryptography**:
 
 $$E_{QSEDS}(M) = A \cdot M + e \mod q$$
 
