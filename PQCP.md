@@ -53,8 +53,7 @@ Where:
 ---
 
 ### **Step 2: Hash-Based Digital Signatures for Smart Contracts**
-NovaNet **eliminates ECDSA-based signatures**, replacing them with **Quantum-Secured Hash-Based Signatures (XMSS, SPHINCS+).**  
-These signature schemes ensure **long-term transaction security**.
+NovaNet eliminates ECDSA-based signatures, replacing them with Quantum-Secured Hash-Based Signatures (XMSS, SPHINCS+). These signature schemes ensure long-term transaction security.
 
 #### **Mathematical Model for Hash-Based Signatures:**
 A private key **$$sk$$** generates a **Merkle Tree**:
