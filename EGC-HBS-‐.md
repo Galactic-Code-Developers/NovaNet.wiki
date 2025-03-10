@@ -21,13 +21,14 @@ Current digital signature schemes, such as ECDSA and RSA, are at risk of being b
 | **Randomness Source** | Pseudo-random (software-based RNG) | Quantum-randomized entropy using QRNG |
 | **Resistance to Key Recovery Attacks** | Vulnerable to key reconstruction | Tamper-proof against quantum decryption |
 
-* **EGC HBS eliminates these risks** by leveraging geometric cryptographic structures and entangled hash-based signing.
+* EGC HBS eliminates these risks by leveraging geometric cryptographic structures and entangled hash-based signing.
 
 ---
 
 ## **2. How EGC HBS Works**
 ### **2.1 Quantum-Secured Hash-Based Signature Construction**
-EGC HBS signatures are based on **geometrically entangled cryptographic structures**, ensuring resistance to quantum decryption attacks.
+
+EGC HBS signatures are based on geometrically entangled cryptographic structures, ensuring resistance to quantum decryption attacks.
 
 #### **Mathematical Model for EGC HBS Signature Generation**
 A digital signature $$S$$ is generated as:
@@ -37,9 +38,9 @@ $$S_{EGC HBS} = H_{geo}(M) \times S_{priv} + e$$
 Where:
 - $$H_{geo}(M)$$ is the **entangled geometric hash of the message**.
 - $$S_{priv}$$ is the **private signing key**.
-- $$e$$ is a **geometric noise vector ensuring post-quantum resistance**.
+- $$e$$ is a geometric noise vector ensuring post-quantum resistance.
 
-* **Ensures collision resistance and tamper-proof identity verification**.
+* Ensures collision resistance and tamper-proof identity verification.
 
 ---
 
@@ -55,8 +56,8 @@ Where:
 - $$H(X)$$ is the original cryptographic hash.
 - $$Q_{rand}(X)$$ is quantum-randomized entropy from QRNG.
 
-* **Prevents quantum-enabled collision attacks**.  
-* **Enhances blockchain transaction security by ensuring unique digital signatures**.
+* Prevents quantum-enabled collision attacks.  
+* Enhances blockchain transaction security by ensuring unique digital signatures.
 
 ---
 
@@ -64,6 +65,7 @@ Where:
 EGC HBS is designed for high-speed blockchain execution, enabling efficient signature verification.
 
 #### **Mathematical Model for Signature Verification**
+
 A transaction signature is verified as:
 
 $$V_{EGC HBS}(S, M) = H_{geo}(M) \times P_{pub}$$
@@ -84,8 +86,8 @@ Where:
 - Entangled cryptographic structures ensure signature uniqueness.
 
 ### **3.2 Resistance to Replay Attacks**
-- **Each signature is unique due to QRNG-based entropy**.
-- **Signatures cannot be reused or duplicated**.
+- Each signature is unique due to QRNG-based entropy.
+- Signatures cannot be reused or duplicated.
 
 ### **3.3 Quantum-ZK Proof Enhancements**
 - Zero-Knowledge Proofs (QZKPs) integrate with EGC HBS for post-quantum identity verification.
@@ -103,7 +105,7 @@ EGC HBS is integrated within NovaNet’s post-quantum cryptographic framework, e
 | **Entangled Hash-Based Cryptography** | Protects transactions from quantum-enabled signature forgery. |
 | **Quantum-ZK Proofs (QZKPs)** | Enhances privacy-preserving authentication for validator identity verification. |
 
-* **Prevents digital signature tampering, quantum-enabled forgery, and replay attacks.
+* Prevents digital signature tampering, quantum-enabled forgery, and replay attacks.
 
 ---
 
