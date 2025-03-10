@@ -83,15 +83,15 @@ Where:
 ---
 
 ## **3. Key Advantages of QEVP**
-### **🔹 Prevents Validator Monopolization**
+### **Prevents Validator Monopolization**
 * **Quantum randomness ensures validators cannot dominate elections**  
 * **Validators rotate dynamically, ensuring equal participation**  
 
-### **🔹 Eliminates Validator Collusion**
+### **Eliminates Validator Collusion**
 * **Quantum entanglement prevents validators from coordinating malicious actions**  
 * **AI fraud detection ensures no validator manipulates governance**  
 
-### **🔹 Enhances Security Against 51% Attacks**
+### **Enhances Security Against 51% Attacks**
 * **Quantum-secured validator selection eliminates centralization risks**  
 * **Post-Quantum Cryptography (PQC) prevents future blockchain attacks**  
 
@@ -99,22 +99,22 @@ Where:
 
 ## **4. Implementation in NovaNet**
 NovaNet’s **Quantum Entangled Validator Pools (QEVP) are fully integrated into:**  
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
 
 * **Validators, smart contracts, and network security all benefit from QEVP’s quantum-enhanced selection process.**  
 
 ---
 
 ## **5. Conclusion: Why QEVP is the Future of Validator Networks**
-🚀 **NovaNet’s QEVP revolutionizes validator selection by:**  
+**NovaNet’s QEVP revolutionizes validator selection by:**  
 
 * **Ensuring completely unbiased validator selection using quantum entanglement**  
 * **Preventing validator collusion and monopolization**  
 * **Enabling secure validator rotation using QRNGs**  
 * **Integrating AI-based fairness scaling to ensure true decentralization**  
 
-🌍 **QEVP is setting the new standard for blockchain validator security and fairness!**  
+**QEVP is setting the new standard for blockchain validator security and fairness!**  
 
 ---
 
@@ -131,7 +131,7 @@ NovaNet’s QEVP technology is **open-source**, and we welcome contributions! Yo
 * **Improving documentation and updating validator selection mechanisms.**  
 * **Providing research on quantum computing and blockchain integration.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
