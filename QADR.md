@@ -1,7 +1,7 @@
 # Quantum-Assisted Delegation Rotation (QADR)
 
 ## **Overview**
-Quantum-Assisted Delegation Rotation (**QADR**) is a quantum-secured delegation mechanism that ensures tamper-proof, randomized validator-delegator assignments in NovaNet’s **Quantum Delegated Proof-of-Stake (Q-DPoS) consensus system. By integrating Quantum Random Number Generation (QRNG) and Quantum Key Distribution (QKD), QADR prevents stake monopolization, delegation manipulation, and validator collusion.
+Quantum-Assisted Delegation Rotation (**QADR**) is a quantum-secured delegation mechanism that ensures tamper-proof, randomized validator-delegator assignments in NovaNet’s Quantum Delegated Proof-of-Stake (Q-DPoS) consensus system. By integrating Quantum Random Number Generation (QRNG) and Quantum Key Distribution (QKD), QADR prevents stake monopolization, delegation manipulation, and validator collusion.
 
 NovaNet Chain integrates **QADR** to:
 - **Ensure unbiased, quantum-randomized delegator rotation** across validators.
