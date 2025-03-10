@@ -120,21 +120,21 @@ Quantum-Secure Smart Contracts are fully integrated into **NovaNet’s Quantum B
 ---
 
 ## **4. Conclusion: Why QSSC is the Future of Smart Contracts**
-🚀 **NovaNet’s Quantum-Secure Smart Contracts revolutionize blockchain computing by:**  
+#### **NovaNet’s Quantum-Secure Smart Contracts revolutionize blockchain computing by:**  
 * **Providing Post-Quantum Security** – Resistant to future quantum decryption.  
 * **Optimizing Execution Speed** – Using quantum-enhanced parallelism.  
 * **Reducing Gas Costs** – AI-driven transaction batching minimizes fees.  
 * **Enhancing Privacy** – PQ-ZKPs protect sensitive contract data.  
 
-🌍 **QSSC is the foundation for secure, scalable, and quantum-resistant smart contracts!**  
+**QSSC is the foundation for secure, scalable, and quantum-resistant smart contracts!**  
 
 ---
 
 ## **5. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
-🔗 [Quantum Entangled Ledger (QEL)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEL)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QAVM)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
+🔗 [Quantum Entangled Ledger (QEL)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QEL)  
 
 ---
 
@@ -144,13 +144,13 @@ NovaNet’s **Quantum-Secure Smart Contracts** are **open-source**, and we welco
 * **Improving documentation and updating execution models.**  
 * **Providing research on Post-Quantum Smart Contract Security.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **QSSC is redefining decentralized computing with quantum-enhanced performance!**
+**QSSC is redefining decentralized computing with quantum-enhanced performance!**
