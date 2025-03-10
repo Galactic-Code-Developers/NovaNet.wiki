@@ -20,10 +20,10 @@ Classical **Delegated Proof-of-Stake (DPoS) delegation** introduces several **se
 
 | **Feature**                    | **Traditional DPoS Delegation** | **Quantum Secure Delegation (QSD)** |
 |--------------------------------|--------------------------------|--------------------------------|
-| **Delegation Fairness**        | Biased towards high-stake validators | **Quantum-randomized validator selection** |
-| **Security Against Sybil Attacks** | Prone to manipulation | **Tamper-proof quantum delegation entropy** |
-| **Randomness Source**          | Pseudo-random (software-based) | **True QRNG entropy-based delegation** |
-| **Resistance to Validator Collusion** | Can be influenced by large staking pools | **Prevents deterministic validator selection** |
+| **Delegation Fairness**        | Biased towards high-stake validators | Quantum-randomized validator selection |
+| **Security Against Sybil Attacks** | Prone to manipulation | Tamper-proof quantum delegation entropy |
+| **Randomness Source**          | Pseudo-random (software-based) | True QRNG entropy-based delegation |
+| **Resistance to Validator Collusion** | Can be influenced by large staking pools | Prevents deterministic validator selection |
 
 QSD addresses these challenges by utilizing **Quantum Random Number Generation (QRNG)** to **randomize and secure the delegation process**.
 
@@ -58,8 +58,8 @@ Delegators are **rotated across validators** every **epoch $$E$$** using:
 $$R(d_i, E) = Q_{rand}(E) \times P_{QSD}(d_i, v_j)$$
 
 Where:
-- \( Q_{rand}(E) \) is the **QRNG-based epoch randomness function**.
-- \( P_{QSD}(d_i, v_j) \) is the **delegator’s original quantum-weighted probability**.
+- $$Q_{rand}(E)$$ is the **QRNG-based epoch randomness function**.
+- $$P_{QSD}(d_i, v_j)$$ is the **delegator’s original quantum-weighted probability**.
 
 **This ensures long-term delegation fairness** by **randomly redistributing stakes among validators**.
 
