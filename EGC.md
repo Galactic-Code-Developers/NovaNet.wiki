@@ -91,7 +91,7 @@ EGC is implemented within the **NovaNet’s Quantum Delegated Proof-of-Stake (Q-
 - Ensures **no validator or governance node maintains indefinite decision power**.
 
 ### **Mathematical Model for Governance Decision Reallocation**
-Governance decisions are periodically **reallocated** every **epoch $$E$$)** using:
+Governance decisions are periodically **reallocated** every **epoch $$E$$** using:
 
 $$R(V_x, E) = Q_{rand}(E) \times P_{EGC}(V_x)$$
 
