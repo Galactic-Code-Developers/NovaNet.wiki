@@ -125,21 +125,13 @@ This method **prevents quantum adversaries from reconstructing private keys**.
 
 ---
 
-## **7. Conclusion**
-Quantum Random Number Generation (QRNG) is a **critical security enhancement** for **NovaNet’s hybrid quantum-blockchain infrastructure**. By utilizing **true quantum entropy**, QRNG ensures:
-- **Unbreakable cryptographic security**.
-- **Tamper-proof validator selection** in **Q-DPoS**.
-- **Quantum-resistant key generation** for blockchain transactions.
-
-QRNG’s integration into NovaNet Chain represents the future of blockchain security, providing an unpredictable, quantum-secure foundation for cryptographic and consensus mechanisms.
-
-## **8. Hardware-Based QRNG Implementation in NovaNet (NVIDIA Orin)**
-### **8.1 Why Use Hardware-Based QRNG?**
+## **7. Hardware-Based QRNG Implementation in NovaNet (NVIDIA Orin)**
+### **7.1 Why Use Hardware-Based QRNG?**
 While software-based quantum randomness simulations can generate entropy, true QRNG implementations require specialized quantum hardware. NovaNet integrates hardware QRNGs using NVIDIA Jetson Orin, leveraging its high-performance AI cores for real-time quantum entropy processing and blockchain security.
 
 ---
 
-### **8.2 NVIDIA Orin as a Quantum Entropy Processor**
+### **7.2 NVIDIA Orin as a Quantum Entropy Processor**
 #### **Overview**
 The **NVIDIA Jetson Orin** platform includes:
 - **Tensor and CUDA cores** capable of high-speed cryptographic operations.
@@ -153,7 +145,7 @@ NovaNet nodes utilize **Orin’s AI cores** to process real-time **QRNG-generate
 
 ---
 
-### **8.3 How QRNG Works on NovaNet Nodes (Orin-Based Implementation)**
+### **7.3 How QRNG Works on NovaNet Nodes (Orin-Based Implementation)**
 Each **NovaNet validator node** is equipped with an **NVIDIA Jetson Orin module**, interfacing with an **external Quantum Entropy Source (QES)** via **PCIe or USB**.
 
 #### **System Architecture**
@@ -167,7 +159,7 @@ Each **NovaNet validator node** is equipped with an **NVIDIA Jetson Orin module*
 
 ---
 
-### **8.4 Mathematical Model for QRNG on NVIDIA Orin**
+### **7.4 Mathematical Model for QRNG on NVIDIA Orin**
 To ensure **true quantum entropy**, NovaNet nodes process QRNG outputs using an **entropy amplification function**:
 
 $$H(Q_{rand}) = \sum_{i=1}^{N} \left( -P_i \log_2 P_i \right)$$
@@ -181,7 +173,7 @@ If **$$H(Q_{rand})$$ deviates below a threshold**, the **Orin AI cores reject th
 
 ---
 
-### **8.5 QRNG Integration for Validator Selection Using Orin AI**
+### **7.5 QRNG Integration for Validator Selection Using Orin AI**
 NovaNet’s **Quantum Delegated Proof-of-Stake (Q-DPoS)** system ensures validator fairness using **QRNG-powered entropy**:
 
 1. **QRNG-generated entropy $$Q_{rand}$$** is fed into Orin for validation.
@@ -199,7 +191,7 @@ $$P_{Q-DPoS}(v_i) = \frac{S(v_i) \times QFF(v_i)}{\sum_{j=1}^{N} S(v_j) \times Q
 
 ---
 
-### **8.6 Security Enhancements with Orin-Based QRNG**
+### **7.6 Security Enhancements with Orin-Based QRNG**
 NovaNet prevents **entropy bias and tampering** using **NVIDIA Orin’s AI-driven security**:
 - **Tamper-Resistant Entropy**: Secure boot & **TrustZone hardware** ensure only **verified entropy** is processed.
 - **Real-Time Entropy Validation**: Orin continuously analyzes randomness **against quantum entropy benchmarks**.
@@ -207,7 +199,7 @@ NovaNet prevents **entropy bias and tampering** using **NVIDIA Orin’s AI-drive
 
 ---
 
-### **8.7 Future QRNG Research for NovaNet Nodes**
+### **7.7 Future QRNG Research for NovaNet Nodes**
 - **Quantum-Lattice Hybrid Security** – Combining **lattice cryptography** with **hardware QRNG entropy**.
 - **AI-Optimized Quantum Randomness** – Enhancing **entropy amplification using deep learning**.
 - **Decentralized Hardware QRNG Networks** – Distributed QRNG sources **prevent centralization risks**.
@@ -219,6 +211,13 @@ By integrating **hardware QRNG via NVIDIA Orin**, NovaNet ensures:
 - **Post-Quantum Cryptographic Security**
 - **Tamper-Proof Blockchain Entropy**
 - **AI-Enhanced Quantum Randomness Validation**
+
+Quantum Random Number Generation (QRNG) is a **critical security enhancement** for **NovaNet’s hybrid quantum-blockchain infrastructure**. By utilizing **true quantum entropy**, QRNG ensures:
+- **Unbreakable cryptographic security**.
+- **Tamper-proof validator selection** in **Q-DPoS**.
+- **Quantum-resistant key generation** for blockchain transactions.
+
+QRNG’s integration into NovaNet Chain represents the future of blockchain security, providing an unpredictable, quantum-secure foundation for cryptographic and consensus mechanisms.
 
 NVIDIA Orin’s **real-time quantum entropy processing** is **critical for securing NovaNet’s hybrid quantum-blockchain infrastructure**.
 
