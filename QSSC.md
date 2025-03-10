@@ -144,7 +144,7 @@ NovaNet’s **Quantum-Secure Smart Contracts** are **open-source**, and we welco
 * **Improving documentation and updating execution models.**  
 * **Providing research on Post-Quantum Smart Contract Security.**  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
