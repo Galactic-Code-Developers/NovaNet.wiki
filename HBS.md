@@ -117,10 +117,10 @@ NovaNet replaces **traditional ECDSA-based signatures** with **XMSS and SPHINCS+
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQCP)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
-🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/PQCP)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/NovaNet-/wiki/QAVM)  
 
 ---
 
@@ -130,13 +130,13 @@ NovaNet’s **Post-Quantum Cryptographic Security** is **open-source**, and we w
 * **Improving documentation and updating cryptographic models.**  
 * **Providing research on Hash-Based Cryptographic Signatures.**  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 **XMSS & SPHINCS+ are redefining blockchain security in a post-quantum world!**
