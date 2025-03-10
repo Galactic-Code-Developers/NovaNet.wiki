@@ -54,7 +54,8 @@ Validators in **Quantum Delegated Proof-of-Stake (Q-DPoS)** are selected using *
 $$V_{selected} = \\frac{H_q(S, T)}{\\sum_{i=1}^{n} H_q(S_i, T)}$$
 
 Where:  
-- $$V_{selecte}$$ = Probability of validator selection  
+- $$V_{selected}$$ = Probability of validator selection
+  
 - $$H_q(S, T)$$ = Quantum-entropy hash function based on stake and trust score  
 - $$S_i$$ = Individual validator’s stake  
 - $$T$$ = Trustworthiness metric (evaluated by AI)  
