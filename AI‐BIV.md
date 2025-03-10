@@ -105,10 +105,10 @@ $$A(N_t) = AI_{AD}(N_t)$$
 ## **6. Benefits of AI-Based Block Integrity Verification (AI-BIV)**
 | **Feature**                      | **PoW (Bitcoin)** | **PoS (Ethereum)** | **AI-BIV (NovaNet)** |
 |----------------------------------|------------------|------------------|------------------|
-| **Fraud Detection**              | ❌ Manual Review | ⚠️ Limited AI | ✅ **AI-Driven** |
-| **Double-Spending Prevention**   | ⚠️ Slow | ⚠️ Medium | ✅ **Instant AI Detection** |
-| **Validator Integrity Checks**   | ❌ No AI | ⚠️ Partial | ✅ **Continuous AI Monitoring** |
-| **Quantum Attack Resistance**    | ❌ Weak | ⚠️ Moderate | ✅ **Post-Quantum Secure** |
+| **Fraud Detection**              | ❌ Manual Review | ⚠️ Limited AI | ✅ AI-Driven |
+| **Double-Spending Prevention**   | ⚠️ Slow | ⚠️ Medium | ✅ Instant AI Detection |
+| **Validator Integrity Checks**   | ❌ No AI | ⚠️ Partial | ✅ Continuous AI Monitoring |
+| **Quantum Attack Resistance**    | ❌ Weak | ⚠️ Moderate | ✅ Post-Quantum Secure |
 
 * **Ensures block integrity with AI-driven verification.**  
 * **Prevents fraudulent validator activity.**  
@@ -116,7 +116,7 @@ $$A(N_t) = AI_{AD}(N_t)$$
 
 ---
 
-## 📜 **Related Links**
+## **Related Links**
 - **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
 - **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QUC)**
 - **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QLS)**
