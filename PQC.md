@@ -1,154 +1,156 @@
 # Post-Quantum Cryptography (PQC)
 
-## **Introduction**
-Post-quantum cryptography (**PQC**) refers to cryptographic algorithms designed to be secure against attacks from quantum computers.  
-Traditional cryptographic systems, such as RSA, ECC, and SHA-based encryption, will become obsolete as quantum computers can efficiently break them using algorithms like Shor’s and Grover’s.
+## **Overview**
+Post-quantum cryptography (**PQC**) is a next-generation cryptographic framework designed to be secure against quantum computing attacks. As quantum computers continue to advance, classical cryptographic algorithms—such as RSA, ECC, and Diffie-Hellman**—are at risk of being broken by Shor’s Algorithm and Grover’s Algorithm. By integrating quantum-resistant cryptographic primitives, PQC ensures long-term security for blockchain transactions, validator authentication, and decentralized identities.
 
-NovaNet integrates **Post-Quantum Cryptography (PQC)** to:  
-* **Protect blockchain transactions, wallets, and smart contracts from quantum attacks**  
-* **Enable long-term cryptographic security using quantum-resistant algorithms**  
-* **Secure validator authentication, identity verification, and multi-signature transactions**  
-* **Ensure privacy-preserving cryptographic mechanisms for zero-knowledge proofs (Q-ZKPs)**  
-
----
-
-## **1. Why Traditional Cryptography Is Not Quantum-Safe**
-Classical cryptographic security relies on mathematical problems that are **hard for classical computers to solve** but **can be solved efficiently by quantum computers**.  
-Key vulnerabilities in traditional cryptography:
-
-| **Algorithm** | **Security Against Classical Computers** | **Vulnerability to Quantum Attacks** |
-|-------------|--------------------------------|--------------------------------|
-| **RSA-2048** | Secure | **Broken by Shor’s Algorithm** |
-| **ECC-256** | Secure | **Easily cracked by quantum computers** |
-| **SHA-256 Hashing** | Secure | **Weakened by Grover’s Algorithm** |
-
-* **Quantum computers can break RSA and ECC within decades**  
-* **Blockchain security must transition to Post-Quantum Cryptography (PQC) today**  
+NovaNet Chain integrates **PQC** to:
+- **Ensure post-quantum security for all cryptographic operations**.
+- **Replace vulnerable classical cryptography (RSA, ECC) with lattice-based encryption**.
+- **Prevent quantum attacks on validator authentication and private key security**.
+- **Secure blockchain communications using quantum-safe key exchange protocols**.
 
 ---
 
-## **2. How NovaNet Implements Post-Quantum Cryptography**
-NovaNet replaces vulnerable cryptographic methods with **quantum-resistant algorithms** to **ensure future-proof security**.
+## **1. Why Classical Cryptography is Vulnerable**
+Traditional cryptographic frameworks rely on **mathematical complexity**, which quantum computers can break efficiently.
 
-### **Step 1: Lattice-Based Cryptography for Key Exchange**
-Traditional key exchange protocols like **RSA and ECC** are vulnerable to **quantum attacks**.  
-NovaNet utilizes **Lattice-Based Encryption** for secure key exchange.
+| **Feature**                    | **Traditional Cryptography (RSA, ECC, DH)** | **Post-Quantum Cryptography (PQC)** |
+|--------------------------------|--------------------------------|--------------------------------|
+| **Security Against Quantum Attacks** | Vulnerable to Shor’s Algorithm | **Quantum-resistant encryption using lattice-based cryptography** |
+| **Key Exchange** | Based on computational hardness | **Tamper-proof with quantum-resistant key exchange** |
+| **Signature Schemes** | ECDSA, RSA | **Lattice-based signatures (Dilithium, Falcon)** |
+| **Randomness Source** | Pseudo-random (deterministic software RNG) | **Quantum-randomized entropy (QRNG)** |
 
-#### **Mathematical Model for Lattice-Based Encryption:**
-A secret key $$S$$ and public key $$P$$ are generated as:
-
-$$P = S \\cdot A + e$$
-
-Where:  
-- $$S$$ is the **private key**  
-- $$A$$ is a **random lattice matrix**  
-- $$e$$ is a **small noise term**  
-
-* **Impossible for quantum computers to reverse-engineer**  
-* **Provides long-term security for wallets and validator nodes**  
+PQC **solves these vulnerabilities** by utilizing **lattice-based, hash-based, and multivariate polynomial cryptographic schemes**.
 
 ---
 
-### **Step 2: Hash-Based Digital Signatures for Smart Contracts**
-NovaNet replaces **ECDSA-based signatures** with **Quantum-Secured Hash-Based Signatures (XMSS, SPHINCS+)**.
+## **2. How PQC Works**
+### **2.1 Quantum-Secure Cryptographic Algorithms**
+PQC in NovaNet replaces classical cryptographic methods with **quantum-resistant alternatives**.
 
-#### **Mathematical Model for Hash-Based Signatures:**
-A private key $$sk$$ generates a Merkle Tree:
+| **Classical Algorithm** | **Post-Quantum Cryptographic Replacement** |
+|------------------------|--------------------------------------------|
+| **RSA-2048** | NTRUEncrypt (Lattice-Based Cryptography) |
+| **ECC-256 (ECDSA)** | Falcon, Dilithium Signatures** |
+| **Diffie-Hellman Key Exchange** | Kyber, FrodoKEM Key Encapsulation Mechanisms (KEMs) |
+| **SHA-256 Hashing** | Quantum-Resistant Hashing (SPHINCS+, Picnic) |
 
-$$H_{root} = H(H_{L_1}, H_{L_2}, ..., H_{L_n})$$
+#### **Mathematical Model for Lattice-Based Cryptography**
 
-Where:  
-- $$H_{root}$$ is the **public key (Merkle root hash)**  
-- $$H_{L_n}$$ are **leaf nodes representing individual signatures**  
+Lattice-based encryption relies on the **Learning With Errors (LWE)** problem:
 
-* **Quantum-secure authentication for smart contracts and validator nodes**  
-* **Prevents replay attacks and key reuse vulnerabilities**  
+$$E_{PQC}(M) = A \cdot M + e \mod q$$
 
----
+Where:
+- $$A$$ is a **random lattice matrix**.
+- $$M$$ is the **message**.
+- $$e$$ is a **small error term ensuring quantum resistance**.
 
-### **Step 3: Code-Based Cryptography for Secure Transactions**
-NovaNet implements **McEliece Cryptosystem**, which is resistant to quantum decryption attacks.
-
-#### **Mathematical Model for Code-Based Encryption:**
-A plaintext message $$M$$ is encrypted as:
-
-$$C = M \\cdot G + E$$
-
-Where:  
-- $$G$$ is a **generator matrix**  
-- $$E$$ is an **error vector** that introduces security  
-
-* **Used for secure peer-to-peer transactions and encrypted messaging**  
-* **Quantum-safe encryption model for decentralized applications**  
+This ensures **data encryption remains unbreakable even with large-scale quantum computing**.
 
 ---
 
-### **Step 4: Quantum-Resistant Zero-Knowledge Proofs (Q-ZKPs)**
-NovaNet’s **Q-ZKPs** ensure privacy while remaining secure against quantum attacks.
+### **2.2 Quantum-Resistant Digital Signatures**
+NovaNet integrates **lattice-based digital signatures** to replace **ECDSA and RSA**.
 
-#### **Mathematical Model for Q-ZKPs:**
+#### **Dilithium & Falcon Digital Signature Algorithm**
+A digital signature $$S$$ is generated as:
 
-$$ZK_{proof} = H_q(T_1, T_2, ..., T_n)$$
+$$S_{PQC} = H(M) \cdot S_{priv} + e$$
 
-Where:  
-- $$H_q$$ is the **Quantum Hashing Function**  
-- $$T_1, T_2, ..., T_n$$ are transactions being validated  
+Where:
+- $$H(M)$$ is the **hash of the message**.
+- $$S_{priv}$$ is the **private signing key**.
+- $$e$$ is an **error factor ensuring post-quantum resistance**.
 
-* **Quantum-secured privacy for DeFi, identity verification, and confidential transactions**  
-* **Prevents future quantum attacks on zk-SNARKs and zk-STARKs**  
-
----
-
-## **3. Key Features of Post-Quantum Cryptography in NovaNet**
-
-| **Feature** | **Traditional Cryptography** | **Post-Quantum Cryptography (PQC)** |
-|------------|--------------------------|--------------------------------|
-| **Key Exchange** | RSA, ECC | **Lattice-Based Cryptography** |
-| **Digital Signatures** | ECDSA | **Hash-Based Signatures (XMSS, SPHINCS+)** |
-| **Encryption Strength** | Vulnerable to quantum computers | **Post-Quantum Secure (PQC)** |
-| **Blockchain Security** | Moderate | **Quantum-Secured Transactions & Smart Contracts** |
-| **Zero-Knowledge Proofs** | Classical zk-SNARKs | **Quantum-Resistant zk-Proofs (Q-ZKPs)** |
-
-* **NovaNet ensures long-term security against quantum threats**  
+These **lattice-based signatures** are immune to **quantum key recovery attacks**.
 
 ---
 
-## **4. Implementation of PQC in NovaNet**
-Post-Quantum Cryptography (PQC) is fully integrated into NovaNet’s infrastructure:
+## **3. Security Enhancements of PQC**
+### **3.1 Quantum-Resistant Key Exchange**
+PQC integrates **Kyber and FrodoKEM** key exchange mechanisms, ensuring **tamper-proof key negotiations**.
 
-* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Private Transactions)**  
-* **Validator Authentication: Lattice-Based Cryptography for Secure Staking**  
-* **Smart Contracts: XMSS & SPHINCS+ Signatures for Post-Quantum Security**  
+#### **Mathematical Model for Kyber Key Exchange**
+A secure session key $$K_{PQC}$$ is generated as:
 
-* **NovaNet provides the most advanced quantum-resistant blockchain security model**  
+$$K_{PQC} = H(S_{priv} \cdot P_{pub} + e)$$
 
----
+Where:
+- $$S_{priv}$$ is the **private lattice key**.
+- $$P_{pub}$$ is the **public key of the recipient**.
+- $$e$$ is an **error term ensuring unpredictability**.
 
-## **5. Conclusion: Why Post-Quantum Cryptography is Essential**
-**NovaNet’s Post-Quantum Cryptography ensures:**  
-* **Protection against quantum attacks on blockchain networks**  
-* **Secure key exchange and smart contract signing with lattice-based cryptography**  
-* **Quantum-Resistant Zero-Knowledge Proofs for privacy and scalability**  
-* **Long-term security for transactions, identities, and decentralized applications (dApps)**  
-
-**PQC is the foundation for quantum-secured blockchains!**  
+This prevents **quantum-enabled man-in-the-middle (MITM) attacks**.
 
 ---
 
-## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
-🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-ZKPs)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
-🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QEVP)  
+### **3.2 Post-Quantum Blockchain Privacy Protection**
+PQC ensures **private transactions remain quantum-safe** by integrating **Zero-Knowledge Proofs (ZKPs)**.
+
+| **Feature**                    | **Classical Privacy (ZCash, Monero)** | **Quantum-Resistant Privacy (PQC-ZKP)** |
+|--------------------------------|--------------------------------|--------------------------------|
+| **Confidential Transactions** | Uses ECC-based ZKPs | Lattice-based zero-knowledge proofs (QZKP) |
+| **Shielded Addresses** | Can be decrypted by quantum computers | Quantum-randomized commitments |
+| **Scalability** | High computational cost | Optimized using PQC-friendly cryptographic proofs |
+
+These enhancements ensure **long-term privacy protection**.
 
 ---
+
+## **4. Implementation in NovaNet’s Blockchain Security**
+PQC is integrated within **NovaNet’s quantum-secure cryptographic infrastructure**, ensuring **tamper-proof transactions, validator authentication, and post-quantum key exchange**.
+
+| **NovaNet Component**            | **PQC Implementation** |
+|----------------------------------|--------------------------------|
+| **Quantum Random Number Generation (QRNG)** | Generates **quantum entropy for post-quantum key generation**. |
+| **Quantum Key Distribution (QKD)** | Ensures tamper-proof validator communication and authentication. |
+| **Lattice-Based Cryptographic Signatures** | Protects transaction authenticity using Falcon/Dilithium. |
+| **Post-Quantum Zero-Knowledge Proofs (QZKPs)** | Enables private transactions resistant to quantum decryption. |
+
+---
+
+## **5. Quantum-Optimized Secure Smart Contracts**
+- PQC ensures **smart contract execution integrity using post-quantum cryptographic authentication**.
+- **Private transactions leverage lattice-based ZKPs for quantum-proof confidentiality**.
+
+#### **Mathematical Model for PQC-Secured Smart Contract Execution**
+A smart contract transaction $$TX$$ is validated using:
+
+$$H(TX) = H(E_{PQC}(TX)) \times Q_{rand}(TX)$$
+
+Where:
+- $$H(E_{PQC}(TX))$$ is the **quantum-hashed encrypted contract state**.
+- $$Q_{rand}(TX)$$ ensures **tamper-proof execution validation**.
+- **If the hash verification fails, the contract execution is rejected**.
+
+---
+
+## **6. Future Research & Enhancements**
+- **Quantum-Resistant Cross-Chain Transactions** – Implementing **PQC-secured bridges for blockchain interoperability**.
+- **AI-Assisted Key Management** – Using **machine learning to optimize lattice-based cryptographic key distribution**.
+- **Post-Quantum Privacy Enhancements** – Improving **Zero-Knowledge Proofs with lattice-based commitments**.
+
+---
+
+PQC is "the future of blockchain cryptographic security," ensuring "unbreakable encryption, privacy, and consensus integrity in the NovaNet ecosystem."
+
+**For full implementation details**, refer to:
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 
+- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 
+- [Post-Quantum Cryptographic Standards](https://pq-crystals.org/) 
 
 ## **7. How to Contribute**
 PQC is **open-source**, and we welcome contributions! You can help by:  
 * **Forking the repository and submitting pull requests.**  
 * **Improving documentation and updating security models.**  
 * **Providing research on Post-Quantum Cryptography (PQC).**  
+
+**Post-Quantum Cryptography (PQC) ensures:**
+- **Long-term security against quantum computing attacks**.
+- **Tamper-proof validator authentication and blockchain communication**.
+- **Quantum-resistant private transactions using lattice-based ZKPs**.
 
 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
