@@ -1,7 +1,7 @@
 # Fully Homomorphic Encryption (FHE)
 
 ## **Overview**
-**Fully Homomorphic Encryption (FHE)** is a revolutionary cryptographic technique that allows computations to be performed **directly on encrypted data without needing decryption**. 
+**Fully Homomorphic Encryption (FHE)** is a revolutionary cryptographic technique that allows computations to be performed directly on encrypted data without needing decryption. 
 
 This breakthrough enables **secure multi-party computation, privacy-preserving smart contracts, and AI-driven analytics on encrypted blockchain data**.
 
@@ -40,11 +40,9 @@ $$Enc(m_1) + Enc(m_2) = Enc(m_1 + m_2)$$
 
 $$Enc(m_1) \times Enc(m_2) = Enc(m_1 \times m_2)$$
 
-
 **Final Decryption Process**:
 
 $$Dec(Enc(m_1) + Enc(m_2)) = m_1 + m_2$$
-
 
 ---
 
@@ -90,10 +88,10 @@ NovaNet integrates **FHE-based secure computation** for AI-powered blockchain op
 ---
 
 ## **Future Research & Enhancements**
-🔹 **Lattice-Based Cryptography Enhancements for FHE Performance**  
-🔹 **AI-Optimized Fully Homomorphic Encryption**  
-🔹 **Quantum-Resistant zk-SNARKs Using FHE for DeFi Transactions**  
-🔹 **Privacy-Preserving Machine Learning on Blockchain Using FHE**  
+* **Lattice-Based Cryptography Enhancements for FHE Performance**  
+* **AI-Optimized Fully Homomorphic Encryption**  
+* **Quantum-Resistant zk-SNARKs Using FHE for DeFi Transactions**  
+* **Privacy-Preserving Machine Learning on Blockchain Using FHE**  
 
 ---
 
