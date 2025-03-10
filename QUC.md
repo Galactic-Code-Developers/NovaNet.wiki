@@ -117,11 +117,11 @@ $$W_v = W_v \times (1 - AI_{risk} + Q_s)$$
 ## **6. QUC Benefits Over Traditional Consensus Models**
 | **Feature**                   | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QUC (NovaNet)** |
 |--------------------------------|------------------|------------------|------------------|
-| **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ **High (>1M TPS)** |
-| **Energy Efficiency**          | ❌ High Power Use | ⚠️ Medium | ✅ **Ultra-Low (Quantum+AI Optimized)** |
-| **Finality Speed**             | ❌ 10-60 Minutes | ⚠️ 12 Seconds | ✅ **Sub-Second QPoH Finality** |
-| **Quantum Resistance**         | ❌ None | ⚠️ Basic | ✅ **Fully Quantum-Secure** |
-| **AI & Quantum Optimization**  | ❌ No AI | ❌ No AI | ✅ **Yes (AI + QRB + QPoH)** |
+| **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ High (>1M TPS) |
+| **Energy Efficiency**          | ❌ High Power Use | ⚠️ Medium | ✅ Ultra-Low (Quantum+AI Optimized) |
+| **Finality Speed**             | ❌ 10-60 Minutes | ⚠️ 12 Seconds | ✅ Sub-Second QPoH Finality |
+| **Quantum Resistance**         | ❌ None | ⚠️ Basic | ✅ Fully Quantum-Secure |
+| **AI & Quantum Optimization**  | ❌ No AI | ❌ No AI | ✅ Yes (AI + QRB + QPoH) |
 
 * **Quantum-Powered Validator Selection** eliminates stake monopolization.  
 * **AI-Based Governance & Slashing** prevents validator manipulation.  
@@ -130,8 +130,8 @@ $$W_v = W_v \times (1 - AI_{risk} + Q_s)$$
 ---
 
 ## **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
-- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
-- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QRC)**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
+- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QPoH)**
+- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QRC)**
 
 ---
