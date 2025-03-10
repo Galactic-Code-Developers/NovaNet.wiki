@@ -42,8 +42,8 @@ By integrating **AI-powered scoring, fraud detection, and decentralized trust mo
 | **Security Score**      | 30% | Fraud detection, slashing history, Sybil resistance. |
 | **Governance Score**    | 20% | Participation in governance, voting, and delegation honesty. |
 
-🔹 **Higher AI-Reputation Scores unlock increased staking rewards.**  
-🔹 **Validators with low scores face potential slashing and governance restrictions.**  
+* **Higher AI-Reputation Scores unlock increased staking rewards.**  
+* **Validators with low scores face potential slashing and governance restrictions.**  
 
 ---
 
