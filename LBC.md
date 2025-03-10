@@ -111,31 +111,31 @@ Where:
 ## **4. Implementation in NovaNet**
 NovaNet integrates **Lattice-Based Cryptography (LBC)** across multiple layers:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Secure Transactions)**  
-🔹 **Validator Authentication: LBC ensures validator key security**  
-🔹 **Cross-Chain Messaging: NTRU encryption secures interoperability**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Secure Transactions)**  
+* **Validator Authentication: LBC ensures validator key security**  
+* **Cross-Chain Messaging: NTRU encryption secures interoperability**  
 
 * **Provides a fully quantum-resistant blockchain infrastructure**  
 
 ---
 
 ## **5. Conclusion: Why LBC is the Future of Blockchain Security**
-🚀 **NovaNet’s Lattice-Based Cryptography ensures:**  
+**NovaNet’s Lattice-Based Cryptography ensures:**  
 * **Post-Quantum Security** – Prevents attacks from future quantum computers.  
 * **Efficient Key Exchange** – LWE-based cryptography ensures ultra-fast encryption.  
 * **Scalability & Performance** – NTRU encryption provides rapid transaction validation.  
 * **Enhanced Privacy** – Quantum-resistant cryptographic hashes prevent unauthorized decryption.  
 
-🌍 **LBC is the foundation of a secure, quantum-proof blockchain ecosystem!**  
+**LBC is the foundation of a secure, quantum-proof blockchain ecosystem!**  
 
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/PQCP)  
-🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Post-Quantum Cryptographic Protection (PQCP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/PQCP)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QAVM)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
 
 ---
 
@@ -145,13 +145,13 @@ NovaNet’s **Lattice-Based Cryptographic Security** is **open-source**, and we 
 * **Improving documentation and updating cryptographic models.**  
 * **Providing research on Lattice-Based Cryptography applications.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **Lattice-Based Cryptography is redefining blockchain security in a post-quantum world!**
+**Lattice-Based Cryptography is redefining blockchain security in a post-quantum world!**
