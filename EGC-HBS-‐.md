@@ -52,8 +52,8 @@ A geometric cryptographic hash function is defined as:
 $$H_{geo}(X) = H(X) \times Q_{rand}(X)$$
 
 Where:
-- $$H(X)$$ is the **original cryptographic hash**.
-- $$Q_{rand}(X)$$ is **quantum-randomized entropy from QRNG**.
+- $$H(X)$$ is the original cryptographic hash.
+- $$Q_{rand}(X)$$ is quantum-randomized entropy from QRNG.
 
 * **Prevents quantum-enabled collision attacks**.  
 * **Enhances blockchain transaction security by ensuring unique digital signatures**.
@@ -61,7 +61,7 @@ Where:
 ---
 
 ### **2.3 Efficient Signature Verification for Blockchain Transactions**
-EGC HBS is designed for **high-speed blockchain execution**, enabling efficient signature verification.
+EGC HBS is designed for high-speed blockchain execution, enabling efficient signature verification.
 
 #### **Mathematical Model for Signature Verification**
 A transaction signature is verified as:
