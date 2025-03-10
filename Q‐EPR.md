@@ -64,7 +64,7 @@ Q-EPR integrates with **AI-based security layers** to **detect fraudulent transa
 
 ### **5.1 Quantum-AI Threat Detection Model**
 Let:  
-- $$T_{\text{blockchain}}$ be the **current blockchain transaction pool**.  
+- $$T_{\text{blockchain}}$$ be the **current blockchain transaction pool**.  
 - $$Q_{\text{entangled}}$$ be the **quantum-assisted fraud detection function**.  
 - $$R_{\text{risk}}$$ be the **risk probability output**.
 
