@@ -35,7 +35,7 @@ QKD operates using quantum states $$|\psi\rangle$$ such that:
 $$|\psi\rangle = \alpha |0\rangle + \beta |1\rangle$$
 
 Where:
-- $$|0\rangle \) and \( |1\rangle$$ are **quantum basis states**.
+- $$|0\rangle$$ and $$|1\rangle$$ are **quantum basis states**.
 - $$\alpha, \beta$$ are **complex probability amplitudes** satisfying $$|\alpha|^2 + |\beta|^2 = 1$$.
 
 The exchange follows these steps:
