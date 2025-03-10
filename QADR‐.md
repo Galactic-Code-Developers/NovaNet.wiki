@@ -150,7 +150,7 @@ Where:
 
 QADR is **a breakthrough in decentralized delegation governance**, ensuring **scalable, quantum-resistant delegation security in NovaNet’s Q-DPoS ecosystem**.
 
-📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 📖
-- [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 🔐
-- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 🏛️
+**For full implementation details**, refer to:
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 
+- [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 
+- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 
