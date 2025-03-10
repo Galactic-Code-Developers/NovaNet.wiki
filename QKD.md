@@ -1,7 +1,7 @@
 # Quantum Key Distribution (QKD)
 
 ## **Overview**
-Quantum Key Distribution (**QKD**) is a **quantum-enhanced cryptographic protocol** that enables **secure key exchange** resistant to both classical and quantum attacks. Unlike traditional cryptographic key exchange methods (e.g., RSA, ECC, Diffie-Hellman), QKD utilizes **quantum mechanics** to distribute encryption keys in a way that is **provably secure under quantum eavesdropping attempts**.
+Quantum Key Distribution (**QKD**) is a quantum-enhanced cryptographic protocol that enables secure key exchange that is resistant to both classical and quantum attacks. Unlike traditional cryptographic key exchange methods (e.g., RSA, ECC, Diffie-Hellman), QKD utilizes quantum mechanics** to distribute encryption keys in a way that is provably secure under quantum eavesdropping attempts.
 
 NovaNet Chain integrates **QKD** to:
 - **Enable tamper-proof cryptographic key exchange across decentralized nodes**.
@@ -16,12 +16,12 @@ Classical key exchange mechanisms rely on **mathematical complexity**, which is 
 
 | **Feature**                    | **Traditional Key Exchange (RSA, ECC, DH)** | **Quantum Key Distribution (QKD)** |
 |--------------------------------|--------------------------------|--------------------------------|
-| **Security Against Quantum Attacks** | Vulnerable (Shor’s Algorithm breaks RSA, ECC) | **Quantum-resistant and information-theoretically secure** |
-| **Key Distribution Integrity** | Susceptible to MITM attacks | **Tamper-proof via quantum entanglement** |
-| **Randomness Source** | Pseudo-random (deterministic software RNG) | **Quantum-randomized entropy via QRNG** |
-| **Attack Resistance** | Vulnerable to classical and quantum adversaries | **Provably secure under quantum measurement** |
+| **Security Against Quantum Attacks** | Vulnerable (Shor’s Algorithm breaks RSA, ECC) | Quantum-resistant and information-theoretically secure |
+| **Key Distribution Integrity** | Susceptible to MITM attacks | Tamper-proof via quantum entanglement |
+| **Randomness Source** | Pseudo-random (deterministic software RNG) | Quantum-randomized entropy via QRNG** |
+| **Attack Resistance** | Vulnerable to classical and quantum adversaries | Provably secure under quantum measurement |
 
-QKD **solves these issues** by using **quantum randomness and the principles of quantum superposition and entanglement** to **prevent unauthorized key access**.
+QKD solves these issues by using quantum randomness and the principles of quantum superposition and entanglement to prevent unauthorized key access.
 
 ---
 
@@ -30,18 +30,16 @@ QKD **solves these issues** by using **quantum randomness and the principles of 
 QKD ensures that **keys are exchanged between two parties without risk of eavesdropping**, as any measurement attempt collapses the quantum state, making interception detectable.
 
 #### **Mathematical Model for QKD-Based Key Exchange**
-QKD operates using quantum states \( |\psi\rangle \) such that:
+QKD operates using quantum states $$|\psi\rangle$$ such that:
 
-$$
-|\psi\rangle = \alpha |0\rangle + \beta |1\rangle
-$$
+$$|\psi\rangle = \alpha |0\rangle + \beta |1\rangle$$
 
 Where:
-- \( |0\rangle \) and \( |1\rangle \) are **quantum basis states**.
-- \( \alpha, \beta \) are **complex probability amplitudes** satisfying \( |\alpha|^2 + |\beta|^2 = 1 \).
+- $$|0\rangle \) and \( |1\rangle$$ are **quantum basis states**.
+- $$\alpha, \beta$$ are **complex probability amplitudes** satisfying $$|\alpha|^2 + |\beta|^2 = 1$$.
 
 The exchange follows these steps:
-1. A sender **(Alice)** generates a quantum state **\( |\psi\rangle \)**.
+1. A sender **(Alice)** generates a quantum state **$$|\psi\rangle$$**.
 2. The quantum key is sent via **a quantum-secured communication channel**.
 3. The receiver **(Bob)** measures the quantum state in a **random basis**.
 4. If an attacker **(Eve)** attempts to intercept, the quantum state collapses, and Alice & Bob detect an anomaly.
@@ -89,10 +87,10 @@ QKD is integrated within NovaNet’s **quantum-resistant cryptographic framework
 
 | **NovaNet Component**            | **QKD Implementation** |
 |----------------------------------|--------------------------------|
-| **Quantum Random Number Generation (QRNG)** | Provides **true entropy for key generation**. |
-| **Quantum Delegated Proof-of-Stake (Q-DPoS)** | Ensures **tamper-proof validator communication using QKD**. |
-| **Post-Quantum Encryption (Lattice-Based Cryptography)** | Encrypts **data using QKD-distributed keys**. |
-| **Quantum-Assisted Smart Contracts** | Enables **secure multi-party computation and private transactions**. |
+| **Quantum Random Number Generation (QRNG)** | Provides true entropy for key generation. |
+| **Quantum Delegated Proof-of-Stake (Q-DPoS)** | Ensures tamper-proof validator communication using QKD. |
+| **Post-Quantum Encryption (Lattice-Based Cryptography)** | Encrypts data using QKD-distributed keys. |
+| **Quantum-Assisted Smart Contracts** | Enables secure multi-party computation and private transactions. |
 
 ---
 
@@ -101,15 +99,13 @@ QKD is integrated within NovaNet’s **quantum-resistant cryptographic framework
 - **Keys are refreshed at quantum-secure intervals**, eliminating brute-force risks.
 
 ### **Mathematical Model for Quantum Key Integrity**
-Each **QKD-generated key** \( K_Q \) is validated using:
+Each **QKD-generated key** $$K_Q$$ is validated using:
 
-$$
-H(K_Q) = \sum_{i=1}^{N} \left( -P_i \log_2 P_i \right)
-$$
+$$H(K_Q) = \sum_{i=1}^{N} \left( -P_i \log_2 P_i \right)$$
 
 Where:
-- \( H(K_Q) \) is the **entropy function ensuring high randomness quality**.
-- \( P_i \) represents **individual bit probability distributions** in the key.
+- $$H(K_Q)$$ is the **entropy function ensuring high randomness quality**.
+- $$P_i$$ represents **individual bit probability distributions** in the key.
 - **If entropy deviates below a threshold, the key is rejected**.
 
 ---
@@ -127,9 +123,9 @@ Where:
 - **Tamper-proof validator and smart contract communication**.
 - **Quantum-randomized entropy preventing MITM and replay attacks**.
 
-QKD is **a fundamental security layer in NovaNet’s quantum-blockchain ecosystem**, ensuring **provably secure cryptographic communications**.
+QKD is a fundamental security layer in NovaNet’s quantum-blockchain ecosystem, ensuring provably secure cryptographic communications.
 
-📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki) 📖
-- [Quantum Secure Cryptographic Framework](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSCF) 🔐
-- [Post-Quantum Cryptographic Standards](https://pq-crystals.org/) 🏛️
+**For full implementation details**, refer to:
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki)
+- [Quantum Secure Cryptographic Framework](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSCF)
+- [Post-Quantum Cryptographic Standards](https://pq-crystals.org/)
