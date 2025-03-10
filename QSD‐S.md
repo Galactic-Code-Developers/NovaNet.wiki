@@ -1,7 +1,7 @@
 # Quantum Delegation Security (QSD-S)
 
 ## **Overview**
-Quantum Delegation Security (**QSD-S**) is an **advanced post-quantum security mechanism** that ensures **tamper-proof validator-delegator transactions** within NovaNet’s **Quantum Delegated Proof-of-Stake (Q-DPoS)** system. By integrating **Quantum Key Distribution (QKD)**, **Quantum Random Number Generation (QRNG)**, and **post-quantum cryptographic authentication**, QSD-S prevents **malicious stake pooling, validator collusion, and Sybil delegation attacks**.
+Quantum Delegation Security (**QSD-S**) is an advanced post-quantum security mechanism that ensures tamper-proof validator-delegator transactions within NovaNet’s Quantum Delegated Proof-of-Stake (Q-DPoS) system. By integrating Quantum Key Distribution (QKD), Quantum Random Number Generation (QRNG), and post-quantum cryptographic authentication, QSD-S prevents malicious stake pooling, validator collusion, and Sybil delegation attacks.
 
 NovaNet Chain integrates **QSD-S** to:
 - **Ensure quantum-resistant security for validator-delegator stake transactions**.
@@ -34,15 +34,13 @@ QSD-S **eliminates these risks** by securing delegation transactions with **quan
 QSD-S prevents delegation fraud by enforcing **quantum-secured validator-delegator identity verification** using **Quantum Key Distribution (QKD)**.
 
 #### **Mathematical Model for QKD-Based Delegation Authentication**
-A delegator **\( d_i \)** registers with validator **\( v_j \)** using **quantum-secured key exchange**:
+A delegator **$$d_i$$** registers with validator **$$v_j$$** using **quantum-secured key exchange**:
 
-$$
-K_{QSD-S}(d_i, v_j) = H(QKD_{key}) \times QRNG_{entropy}
-$$
+$$K_{QSD-S}(d_i, v_j) = H(QKD_{key}) \times QRNG_{entropy}$$
 
 Where:
-- \( H(QKD_{key}) \) is the **quantum-hashed public key generated via QKD**.
-- \( QRNG_{entropy} \) ensures **randomized delegation assignment**.
+- $$H(QKD_{key})$$ is the **quantum-hashed public key generated via QKD**.
+- $$QRNG_{entropy}$$ ensures **randomized delegation assignment**.
 
 This **prevents fake delegators and Sybil-based validator takeovers**.
 
@@ -52,16 +50,14 @@ This **prevents fake delegators and Sybil-based validator takeovers**.
 Validators cannot manipulate delegation due to **QRNG-powered delegation weighting**.
 
 #### **Mathematical Model for Quantum-Randomized Delegation Validation**
-A delegator \( d_i \) is securely matched with validator \( v_j \) as:
+A delegator $$d_i$$ is securely matched with validator $$v_j$$ as:
 
-$$
-P_{QSD-S}(d_i, v_j) = \frac{S(d_i) \times Q(d_i, v_j)}{\sum_{j=1}^{N} S(d_i) \times Q(d_i, v_j)}
-$$
+$$P_{QSD-S}(d_i, v_j) = \frac{S(d_i) \times Q(d_i, v_j)}{\sum_{j=1}^{N} S(d_i) \times Q(d_i, v_j)}$$
 
 Where:
-- \( S(d_i) \) is the **delegator’s stake**.
-- \( Q(d_i, v_j) \) is the **QRNG-derived quantum randomness factor**.
-- \( N \) is the **total number of validators**.
+- $$S(d_i)$$ is the **delegator’s stake**.
+- $$Q(d_i, v_j)$$ is the **QRNG-derived quantum randomness factor**.
+- $$N$$ is the **total number of validators**.
 
 This prevents **stake-weighted delegation monopolization**.
 
@@ -71,16 +67,14 @@ This prevents **stake-weighted delegation monopolization**.
 QSD-S ensures all delegation transactions are **quantum-proof** by using **post-quantum digital signatures (Falcon, Dilithium)**.
 
 #### **Mathematical Model for Lattice-Based Delegation Transactions**
-A delegation signature \( \sigma_{QSD-S} \) is generated as:
+A delegation signature $$\sigma_{QSD-S}$$ is generated as:
 
-$$
-\sigma_{QSD-S} = H(M) \cdot S_{priv} + e
-$$
+$$\sigma_{QSD-S} = H(M) \cdot S_{priv} + e$$
 
 Where:
-- \( H(M) \) is the **hash of the delegation request**.
-- \( S_{priv} \) is the **private signing key**.
-- \( e \) is an **error factor ensuring quantum resistance**.
+- $$H(M)$$ is the **hash of the delegation request**.
+- $$S_{priv}$$ is the **private signing key**.
+- $$e$$ is an **error factor ensuring quantum resistance**.
 
 This **ensures delegation transactions remain tamper-proof and quantum-resistant**.
 
@@ -118,15 +112,13 @@ QSD-S is implemented within NovaNet’s **Quantum Delegated Proof-of-Stake (Q-DP
 - Prevents **validators from maintaining fixed control over delegators**.
 
 #### **Mathematical Model for Delegation Reallocation**
-Delegation assignments are refreshed every **epoch \( E \)** using:
+Delegation assignments are refreshed every **epoch $$E$$** using:
 
-$$
-R(d_i, E) = Q_{rand}(E) \times P_{QSD-S}(d_i, v_j)
-$$
+$$R(d_i, E) = Q_{rand}(E) \times P_{QSD-S}(d_i, v_j)$$
 
 Where:
-- \( Q_{rand}(E) \) is the **epoch-based QRNG entropy function**.
-- \( P_{QSD-S}(d_i, v_j) \) is the **original quantum-weighted probability**.
+- $$Q_{rand}(E)$$ is the **epoch-based QRNG entropy function**.
+- $$P_{QSD-S}(d_i, v_j)$$ is the **original quantum-weighted probability**.
 
 This ensures **long-term delegation fairness**.
 
@@ -145,9 +137,9 @@ This ensures **long-term delegation fairness**.
 - **Prevention of stake monopolization, Sybil delegation, and validator collusion**.
 - **Quantum-resistant cryptographic authentication for validator-delegator transactions**.
 
-QSD-S is **a breakthrough in delegation security**, ensuring **unparalleled fairness, security, and decentralization** in NovaNet’s governance system.
+QSD-S is a breakthrough in delegation security, ensuring **unparalleled fairness, security, and decentralization** in NovaNet’s governance system.
 
-📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki) 📖
-- [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 🔐
-- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 🏛️
+**For full implementation details**, refer to:
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 
+- [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 
+- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 
