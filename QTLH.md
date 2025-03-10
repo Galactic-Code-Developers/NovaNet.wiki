@@ -86,10 +86,10 @@ This ensures that transactions, validator rotations, and time-sensitive events r
 ---
 
 ## **Future Research & Enhancements**
-🔹 **Quantum-Resistant Hash Laddering for Enhanced Time-Lock Security**  
-🔹 **Post-Quantum Multi-Signature Enhancements for QTLH Transactions**  
-🔹 **AI-Powered Adaptive Time-Lock Mechanisms for Governance & Security**  
-🔹 **Integration with Quantum Secure Multi-Party Computation (MPC)**  
+* **Quantum-Resistant Hash Laddering for Enhanced Time-Lock Security**  
+* **Post-Quantum Multi-Signature Enhancements for QTLH Transactions**  
+* **AI-Powered Adaptive Time-Lock Mechanisms for Governance & Security**  
+* **Integration with Quantum Secure Multi-Party Computation (MPC)**  
 
 ---
 
