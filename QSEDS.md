@@ -39,8 +39,8 @@ Data nodes $$D_i$$ and $$D_j$$ share an **entangled data state**, where:
 $$\Psi_{QSEDS} = \frac{1}{\sqrt{2}} (|D_i, 1\rangle |D_j, 1\rangle + |D_i, 0\rangle |D_j, 0\rangle)$$
 
 Where:
-- $$D_i$$ and $$D_j$$ are data storage nodes** entangled via quantum-secured communication channels.
-- The storage state is synchronized instantaneously**, ensuring data integrity and immutability.
+- $$D_i$$ and $$D_j$$ are data storage nodes entangled via quantum-secured communication channels.
+- The storage state is synchronized instantaneously, ensuring data integrity and immutability.
 
 ### **2.2 Quantum-Protected Storage Encryption**
 QSEDS utilizes post-quantum cryptographic encryption methods, ensuring that stored data remains secure even against Shor’s Algorithm-based quantum decryption attempts.
@@ -51,9 +51,9 @@ Data $$M$$ stored on the NovaNet blockchain is encrypted using **lattice-based c
 $$E_{QSEDS}(M) = A \cdot M + e \mod q$$
 
 Where:
-- $$A$$ is a **random lattice matrix**.
-- $$e$$ is a **small noise vector ensuring post-quantum security**.
-- The encryption scheme is **immune to quantum decryption attacks**.
+- $$A$$ is a random lattice matrix.
+- $$e$$ is a small noise vector ensuring post-quantum security.
+- The encryption scheme is immune to quantum decryption attacks.
 
 ---
 
@@ -100,8 +100,8 @@ Where:
 ---
 
 ## **6. Future Research & Enhancements**
-- **Quantum-Lattice Hybrid Storage Security** – Combining **lattice cryptography with quantum entanglement for storage resilience**.
-- **AI-Optimized Data Redundancy Scaling** – Using **machine learning to optimize quantum-entangled storage nodes**.
+- **Quantum-Lattice Hybrid Storage Security** – Combining lattice cryptography with quantum entanglement for storage resilience.
+- **AI-Optimized Data Redundancy Scaling** – Using machine learning to optimize quantum-entangled storage nodes.
 - **Quantum-ZK Proofs for Data Authenticity** – Implementing **zero-knowledge proofs for decentralized data verification**.
 
 ---
@@ -115,6 +115,6 @@ Where:
 QSEDS is a revolutionary advancement in decentralized storage security, ensuring quantum-protected, immutable, and scalable data storage solutions.
 
 📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki) 📖
-- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 🔐
-- [Post-Quantum Cryptographic Standards](https://pq-crystals.org/) 🏛️
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki)
+- [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD)
+- [Post-Quantum Cryptographic Standards](https://pq-crystals.org/)
