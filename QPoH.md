@@ -94,11 +94,11 @@ $$F_{finality} = QTS_v \times AI_{accuracy}$$
 ## **5. QPoH Benefits Over Traditional Finality Mechanisms**
 | **Feature**                   | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QPoH (NovaNet)** |
 |--------------------------------|------------------|------------------|------------------|
-| **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ **High (>1M TPS)** |
-| **Finality Speed**             | ❌ 10-60 Minutes | ⚠️ 12 Seconds | ✅ **Instant Finality (<1s)** |
-| **Energy Efficiency**          | ❌ High Power Use | ⚠️ Medium | ✅ **Ultra-Low (Quantum+AI Optimized)** |
-| **Quantum Resistance**         | ❌ None | ⚠️ Basic | ✅ **Fully Quantum-Secure** |
-| **AI & Quantum Optimization**  | ❌ No AI | ❌ No AI | ✅ **Yes (AI + QHL + QTS)** |
+| **Scalability**                | ❌ Slow (7 TPS)  | ⚠️ Medium (1000 TPS) | ✅ High (>1M TPS) |
+| **Finality Speed**             | ❌ 10-60 Minutes | ⚠️ 12 Seconds | ✅ Instant Finality (<1s) |
+| **Energy Efficiency**          | ❌ High Power Use | ⚠️ Medium | ✅ Ultra-Low (Quantum+AI Optimized) |
+| **Quantum Resistance**         | ❌ None | ⚠️ Basic | ✅ Fully Quantum-Secure |
+| **AI & Quantum Optimization**  | ❌ No AI | ❌ No AI | ✅ Yes (AI + QHL + QTS) |
 
 * **Quantum-Powered Finality** prevents transaction delays.  
 * **AI-Based Fraud Detection** ensures network trust.  
@@ -107,8 +107,8 @@ $$F_{finality} = QTS_v \times AI_{accuracy}$$
 ---
 
 ## **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
-- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
-- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QRC)**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
+- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QUC)**
+- **[Quantum-Resistant Cryptography](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QRC)**
 
 ---
