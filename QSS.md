@@ -33,9 +33,7 @@ Quantum Secure Sharding (QSS) is a next-generation blockchain scaling and securi
 ## Mathematical Model for Quantum Secure Sharding
 The validator **shard assignment probability** in QSS follows a quantum entropy-driven model:
 
-$$
-P_{QSS}(v_i) = \frac{S(v_i) \times Q(v_i)}{\sum_{j=1}^{N} S(v_j) \times Q(v_j)}
-$$
+$$P_{QSS}(v_i) = \frac{S(v_i) \times Q(v_i)}{\sum_{j=1}^{N} S(v_j) \times Q(v_j)}$$
 
 Where:
 - $$S(v_i)$$) is the stake or reputation weight of validator $$v_i \)$$.
@@ -47,9 +45,7 @@ Where:
 - **Shard Collusion Resistance:** A validator cannot **consistently land in the same shard** over multiple epochs.
 - **Cross-Shard Data Validity:** Inter-shard transactions must satisfy:
 
-$$
-H(T_x)_{QSS} = H(T_x)_{src} + H(T_x)_{dest}
-$$
+$$H(T_x)_{QSS} = H(T_x)_{src} + H(T_x)_{dest}$$
 
 where $$H(T_x)$$ represents the cryptographic commitment of a transaction at its **source** and **destination** shards.
 
