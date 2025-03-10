@@ -44,7 +44,7 @@ Where:
 ---
 
 ### **2.2 Entangled Hash Function for Geometric Cryptography**
-EGC HBS introduces **a quantum-secure hash function that operates in entangled geometric space**.
+EGC HBS introduces a quantum-secure hash function that operates in entangled geometric space.
 
 #### **Mathematical Model for Quantum-Resistant Hashing**
 A geometric cryptographic hash function is defined as:
@@ -88,13 +88,13 @@ Where:
 - **Signatures cannot be reused or duplicated**.
 
 ### **3.3 Quantum-ZK Proof Enhancements**
-- **Zero-Knowledge Proofs (QZKPs) integrate with EGC HBS for post-quantum identity verification**.
-- **Ensures privacy-preserving blockchain authentication**.
+- Zero-Knowledge Proofs (QZKPs) integrate with EGC HBS for post-quantum identity verification.
+- Ensures privacy-preserving blockchain authentication.
 
 ---
 
 ## **4. Implementation in NovaNet’s Blockchain Security**
-EGC HBS is integrated within NovaNet’s post-quantum cryptographic framework, ensuring **tamper-proof digital signatures for validator authentication, smart contracts, and private transactions**.
+EGC HBS is integrated within NovaNet’s post-quantum cryptographic framework, ensuring tamper-proof digital signatures for validator authentication, smart contracts, and private transactions.
 
 | **NovaNet Component**            | **EGC HBS Implementation** |
 |----------------------------------|--------------------------------|
