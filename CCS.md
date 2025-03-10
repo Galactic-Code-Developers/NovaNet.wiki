@@ -94,9 +94,9 @@ CCS leverages Quantum Entangled Time Stamping (QETS) to synchronize transactions
 
 ---
 
-## **🚀 Future Enhancements**
-🔹 **AI-Powered Smart Routing Across Multi-Layer Blockchains**  
-🔹 **Quantum-Secured Multi-Signature Cross-Chain Transactions**  
-🔹 **Decentralized AI Nodes for Autonomous Cross-Chain Risk Assessment**  
-🔹 **Enhanced Privacy with Fully Homomorphic Encryption (FHE) for Cross-Chain Data Sharing**  
+## **Future Enhancements**
+* **AI-Powered Smart Routing Across Multi-Layer Blockchains**  
+* **Quantum-Secured Multi-Signature Cross-Chain Transactions**  
+* **Decentralized AI Nodes for Autonomous Cross-Chain Risk Assessment**  
+* **Enhanced Privacy with Fully Homomorphic Encryption (FHE) for Cross-Chain Data Sharing**  
 
