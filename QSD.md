@@ -123,7 +123,7 @@ Where:
 
 QSD is a key innovation in NovaNet’s Q-DPoS, ensuring delegator fairness, security, and decentralization.
 
-📖 **For full implementation details**, refer to:
+**For full implementation details**, refer to:
 - [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki)
 - [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)
 - [Lattice-Based Cryptographic Signatures](https://pq-crystals.org/)
