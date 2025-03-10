@@ -102,7 +102,7 @@ $$P_Q = H_Q(B_t) \oplus R_{opt}$$
 ---
 
 ## **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
-- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
-- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QLS)**
-- **[Quantum-Consistent Block Propagation (QCBP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QCBP)**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
+- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/NovaNetA/wiki/QUC)**
+- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QLS)**
+- **[Quantum-Consistent Block Propagation (QCBP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QCBP)**
