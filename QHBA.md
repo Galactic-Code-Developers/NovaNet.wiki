@@ -25,7 +25,7 @@ Classical auditing mechanisms rely on hash functions that will be broken by quan
 | **Audit Transparency** | Possible validator collusion | Quantum-ZK proofs ensure unbiased verification |
 | **Resistance to Forking** | Chain reorgs affect audit integrity | Immutable audit state via quantum hashing |
 
-✅ **QHBA eliminates these risks** by leveraging **post-quantum cryptographic audits and quantum-hashed verification methods**.
+* **QHBA eliminates these risks** by leveraging post-quantum cryptographic audits and quantum-hashed verification methods.
 
 ---
 
@@ -72,8 +72,8 @@ An auditor generates a zero-knowledge proof $$ZK_{QHBA}$$ for an audit claim:
 $$ZK_{QHBA}(A) = H_{QHBA}(A) \times Q_{rand}(A)$$
 
 Where:
-- $$A$$ is the **audit data being verified**.
-- $$Q_{rand}(A)$$ ensures **quantum entropy protects against tampering**.
+- $$A$$ is the audit data being verified.
+- $$Q_{rand}(A)$$ ensures quantum entropy protects against tampering.
 
 * **Allows validators and governance participants to prove compliance without revealing sensitive audit data**.
 
