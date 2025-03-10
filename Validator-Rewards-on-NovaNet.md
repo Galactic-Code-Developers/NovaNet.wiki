@@ -241,10 +241,10 @@ journalctl -u novanet-validator -f
 ---
 
 ## **10. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
-🔗 [Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSSC)  
-🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)  
+🔗 [Quantum-Secure Smart Contracts](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSSC)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QAVM)  
 
 ---
 
@@ -254,13 +254,13 @@ NovaNet’s **Validator Reward System** is **open-source**, and we welcome contr
 - **Improving documentation and updating validator models.**
 - **Providing research on AI-driven staking rewards.**
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **NovaNet’s AI-powered validator rewards ensure fair, scalable, and decentralized blockchain security!**
+**NovaNet’s AI-powered validator rewards ensure fair, scalable, and decentralized blockchain security!**
