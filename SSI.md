@@ -70,7 +70,7 @@ $$P_{QZK} = H_q (KYC_{NFT}, R_{challenge})$$
 
 Where:  
 - $$P_{QZK}$$ is the **Quantum-Secured Zero-Knowledge Proof**  
-- $$KYC_{NFT}$$* is the **user’s identity credential**  
+- $$KYC_{NFT}$$ is the **user’s identity credential**  
 - $$R_{challenge}$$ is the **random challenge issued by the verifier**  
 
 * **Ensures user identity is verified without disclosing personal information**  
