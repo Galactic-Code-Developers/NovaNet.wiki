@@ -43,7 +43,7 @@ QRNGs generate random numbers by measuring quantum states, typically using **pho
    
 $$|\Psi\rangle = \frac{1}{\sqrt{2}} (|0\rangle + |1\rangle)$$
 
-   - **Outcome $$|0\rangle \) or \( |1\rangle$$ is purely random**.
+   - **Outcome $$|0\rangle$$ or $$|1\rangle$$ is purely random**.
 
 2. Upon **measurement**, the state **collapses randomly**:
    - **50% chance** of $$|0\rangle$$ (binary 0).
