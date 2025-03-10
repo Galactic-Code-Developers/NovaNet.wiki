@@ -155,7 +155,7 @@ NovaNet’s **AI-Powered Governance** is **open-source**, and we welcome contrib
 * **Improving documentation and updating governance models.**  
 * **Providing research on AI-driven decentralized governance.**  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
