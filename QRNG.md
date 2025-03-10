@@ -179,7 +179,7 @@ NovaNet’s **Quantum Delegated Proof-of-Stake (Q-DPoS)** system ensures validat
 1. **QRNG-generated entropy $$Q_{rand}$$** is fed into Orin for validation.
 2. The **Quantum Fairness Factor (QFF)** is computed:
   
-   $$QFF(v_i) = H(Q_{rand}) \times W(v_i)$4
+   $$QFF(v_i) = H(Q_{rand}) \times W(v_i)$$
    
    - **$$W(v_i)$$ represents the validator’s stake weight**.
    - **QRNG entropy prevents deterministic validator selection**.
@@ -222,7 +222,7 @@ QRNG’s integration into NovaNet Chain represents the future of blockchain secu
 NVIDIA Orin’s **real-time quantum entropy processing** is **critical for securing NovaNet’s hybrid quantum-blockchain infrastructure**.
 
 For further technical details, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 📖
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 
 - [NIST Quantum Randomness Standards](https://csrc.nist.gov/projects/random-bit-generation)
 - [NVIDIA Orin Security Documentation](https://developer.nvidia.com/embedded/jetson-orin)
 - [Post-Quantum Cryptography](https://pq-crystals.org/)
