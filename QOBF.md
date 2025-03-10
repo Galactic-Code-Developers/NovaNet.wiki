@@ -131,10 +131,10 @@ NovaNet’s **Quantum-Optimized Block Finality (QOBF)** revolutionizes blockchai
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
-🔗 [Quantum-Assisted Validator Selection (QAVS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVS)  
-🔗 [Quantum Secure Blockchain Architecture](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QSBA)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
+🔗 [Quantum-Assisted Validator Selection (QAVS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QAVS)  
+🔗 [Quantum Secure Blockchain Architecture](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSBA)  
 
 ---
 
@@ -149,4 +149,4 @@ NovaNet’s **Quantum-Optimized Block Finality** is **open-source**, and we welc
 📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🚀 **QOBF is redefining blockchain scalability and security with quantum-enhanced finality.**
+**QOBF is redefining blockchain scalability and security with quantum-enhanced finality.**
