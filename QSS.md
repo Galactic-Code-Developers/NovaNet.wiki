@@ -45,9 +45,7 @@ Where:
 - **Shard Collusion Resistance:** A validator cannot **consistently land in the same shard** over multiple epochs.
 - **Cross-Shard Data Validity:** Inter-shard transactions must satisfy:
 
-$$(T_x)_{QSS} = $$
-
-$$H(T_x)_{src}$$ 
+$$(T_x)_{QSS} =$$ $$H(T_x)_{src}$$ 
 
 $$H(T_x)_{dest}$$
 
