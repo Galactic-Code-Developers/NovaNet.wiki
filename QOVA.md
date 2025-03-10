@@ -19,12 +19,12 @@ In classical **Proof-of-Stake (PoS)** systems, validator selection is:
 
 | **Feature**               | **Traditional PoS Validator Selection** | **Quantum-Optimized Validator Assignment (QOVA)** |
 |---------------------------|--------------------------------|--------------------------------|
-| **Selection Bias**        | Favoring high-stake validators | **Quantum randomness ensures unbiased assignments** |
-| **Security Against Collusion** | Prone to stake monopolization | **Quantum entropy prevents collusion** |
-| **Randomness Source**     | Pseudo-random (software-based) | **QRNG-based true quantum randomness** |
-| **Resistance to Attacks** | Manipulable by stake pooling | **Quantum-resilient validator selection** |
+| **Selection Bias**        | Favoring high-stake validators | Quantum randomness ensures unbiased assignments |
+| **Security Against Collusion** | Prone to stake monopolization | Quantum entropy prevents collusion |
+| **Randomness Source**     | Pseudo-random (software-based) | QRNG-based true quantum randomness |
+| **Resistance to Attacks** | Manipulable by stake pooling | Quantum-resilient validator selection |
 
-QOVA addresses these challenges by integrating **Quantum Random Number Generation (QRNG) entropy**, ensuring validator assignments are **truly unpredictable**.
+QOVA addresses these challenges by integrating Quantum Random Number Generation (QRNG) entropy, ensuring that validator assignments are **truly unpredictable**.
 
 ---
 
@@ -38,7 +38,7 @@ Each validator $$v_i$$ is assigned a probability of selection:
 $$P_{QOVA}(v_i) = \frac{S(v_i) \times Q(v_i)}{\sum_{j=1}^{N} S(v_j) \times Q(v_j)}$$
 
 Where:
-- $$S(v_i)$$) represents **validator stake weight**.
+- $$S(v_i)$$ represents **validator stake weight**.
 - $$Q(v_i)$$ is the **QRNG-generated quantum randomness factor**.
 - $$N$$) is the **total number of eligible validators**.
 
