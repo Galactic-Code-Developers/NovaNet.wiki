@@ -44,10 +44,10 @@ Any validator exceeding a **fraud score threshold** is **flagged for investigati
 ---
 
 ## **Security Features**
-✅ **Self-Learning AI Models** – Adapts fraud detection in real time.  
-✅ **Quantum-Assisted Risk Assessment** – Provides ultra-fast fraud evaluation.  
-✅ **Governance-Driven Transparency** – All fraud detection logs are **on-chain & auditable**.  
-✅ **Automated Validator Removal** – Protects the network from persistent malicious actors.  
+* **Self-Learning AI Models** – Adapts fraud detection in real time.  
+* **Quantum-Assisted Risk Assessment** – Provides ultra-fast fraud evaluation.  
+* **Governance-Driven Transparency** – All fraud detection logs are **on-chain & auditable**.  
+* **Automated Validator Removal** – Protects the network from persistent malicious actors.  
 
 ---
 
@@ -61,7 +61,7 @@ AI-VFD integrates with the **NovaNet Core & Validator Infrastructure**, specific
 ---
 
 ## **Future Enhancements**
-🚀 **Quantum AI for Instant Fraud Detection** – Applying **QML (Quantum Machine Learning)** to speed up fraud detection.  
-🚀 **AI-Based Dynamic Staking Adjustments** – Penalizing or boosting validator staking weights based on fraud scores.  
-🚀 **Cross-Chain Fraud Prevention** – Extending AI-VFD to detect fraud **across multiple blockchains & validator networks**.  
+**Quantum AI for Instant Fraud Detection** – Applying **QML (Quantum Machine Learning)** to speed up fraud detection.  
+**AI-Based Dynamic Staking Adjustments** – Penalizing or boosting validator staking weights based on fraud scores.  
+**Cross-Chain Fraud Prevention** – Extending AI-VFD to detect fraud **across multiple blockchains & validator networks**.  
 
