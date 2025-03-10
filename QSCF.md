@@ -1,7 +1,7 @@
 # Quantum Secure Cryptographic Framework (QSCF)
 
 ## **Overview**
-Quantum Secure Cryptographic Framework (**QSCF**) is a quantum-resistant security architecture designed to safeguard NovaNet Chain’s cryptographic infrastructure against both classical and quantum attacks. QSCF integrates post-quantum cryptographic algorithms, Quantum Random Number Generation (QRNG), and Quantum Key Distribution (QKD) to ensure end-to-end cryptographic security** for transactions, validator authentication, smart contracts, and decentralized applications.
+Quantum Secure Cryptographic Framework (**QSCF**) is a quantum-resistant security architecture designed to safeguard NovaNet Chain’s cryptographic infrastructure against both classical and quantum attacks. QSCF integrates post-quantum cryptographic algorithms, Quantum Random Number Generation (QRNG), and Quantum Key Distribution (QKD) to ensure end-to-end cryptographic security for transactions, validator authentication, smart contracts, and decentralized applications.
 
 NovaNet Chain integrates **QSCF** to:
 - **Ensure post-quantum security for all cryptographic primitives**.
@@ -64,7 +64,7 @@ A message $$M$$ is encrypted using:
 $$E_{QSCF}(M) = A \cdot M + e \mod q$$
 
 Where:
-- $$A4$ is a **random lattice matrix**.
+- $$A$$ is a **random lattice matrix**.
 - $$e$$ is a **small noise vector ensuring quantum resistance**.
 
 This prevents **Shor’s Algorithm from breaking encryption**.
