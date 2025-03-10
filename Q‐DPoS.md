@@ -116,8 +116,8 @@ Where:
 
 ## **4. Implementation in NovaNet**
 NovaNet’s **Q-DPoS is fully integrated into Layer-1 and Layer-2 solutions**:  
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
 
 ∙ **All smart contracts, validator nodes, and security mechanisms are quantum-enhanced.**  
 
@@ -132,14 +132,14 @@ NovaNet’s **Q-DPoS is fully integrated into Layer-1 and Layer-2 solutions**:
 ∙ **Preventing Sybil attacks with Quantum Hashing and Post-Quantum Cryptography (PQC)**  
 ∙ **Accelerating transactions using Quantum-Assisted ZK-Proofs (QD-ZKA)**  
 
-🌍 **This is the next evolution of blockchain governance and security.**  
+**This is the next evolution of blockchain governance and security.**  
 
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEVP)  
-🔗 [Quantum-Assisted ZK-Rollups](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/NovaZK)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QEVP)  
+🔗 [Quantum-Assisted ZK-Rollups](https://github.com/Galactic-Code-Developers/NovaNet/wiki/NovaZK)  
 
 ---
 
@@ -150,13 +150,13 @@ NovaNet is **open-source**, and we welcome contributions! You can help by:
 ∙ **Improving documentation and updating consensus models.**  
 ∙ **Providing research on quantum computing and blockchain integration.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
 🌍 **NovaNet Q-DPoS is setting the new standard for blockchain security!**
