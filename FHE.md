@@ -70,7 +70,7 @@ $$Dec(Enc(m_1) + Enc(m_2)) = m_1 + m_2$$
 
 ---
 
-## **Example: Privacy-Preserving DeFi Transactions Using FHE**
+## **Use Case: Privacy-Preserving DeFi Transactions Using FHE**
 1. A user deposits **encrypted assets** into a DeFi contract.  
 2. The contract **performs computations on encrypted balances** to **distribute rewards**.  
 3. AI-driven FHE computations **optimize DeFi lending rates** without exposing user positions.  
