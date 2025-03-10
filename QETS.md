@@ -93,10 +93,10 @@ $$PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})$$
 ## **5. QETS Benefits Over Traditional Timestamping**
 | **Feature**                     | **PoW (Bitcoin)** | **PoS (Ethereum)** | **QETS (NovaNet)** |
 |---------------------------------|------------------|------------------|------------------|
-| **Time Synchronization Precision** | ❌ Delayed (~10 min) | ⚠️ Varies (~12 sec) | ✅ **Instant (<1s)** |
-| **Tamper-Resistant Time Anchoring** | ❌ None | ⚠️ Hash-Based | ✅ **Quantum-Secure** |
-| **Fork Prevention via Time Consistency** | ❌ Prone to Forking | ⚠️ Medium Risk | ✅ **Zero Forking Risk** |
-| **AI-Based Time Verification**  | ❌ No AI | ❌ No AI | ✅ **Yes (AI + Quantum Analytics)** |
+| **Time Synchronization Precision** | ❌ Delayed (~10 min) | ⚠️ Varies (~12 sec) | ✅ Instant (<1s) |
+| **Tamper-Resistant Time Anchoring** | ❌ None | ⚠️ Hash-Based | ✅ Quantum-Secure |
+| **Fork Prevention via Time Consistency** | ❌ Prone to Forking | ⚠️ Medium Risk | ✅ Zero Forking Risk |
+| **AI-Based Time Verification**  | ❌ No AI | ❌ No AI | ✅ Yes (AI + Quantum Analytics) |
 
 * **Quantum-Secure Timestamp Anchoring prevents time forgery.**  
 * **Validators cannot manipulate timestamps for their benefit.**  
@@ -104,8 +104,8 @@ $$PQTA(T_q) = H_q(T_q || \text{previous timestamp hash})$$
 
 ---
 
-## 📜 **Related Links**
-- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)**
-- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QLS)**
-- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QUC)**
-- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QPoH)**
+## **Related Links**
+- **[NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)**
+- **[Quantum Ledger Synchronization (QLS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QLS)**
+- **[Quantum Unified Consensus (QUC)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QUC)**
+- **[Quantum Proof-of-History (QPoH)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QPoH)**
