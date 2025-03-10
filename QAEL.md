@@ -89,15 +89,15 @@ Where:
 ---
 
 ## **3. Security & Performance Advantages**
-### **🔹 Quantum-Optimized Smart Contracts**
+### **Quantum-Optimized Smart Contracts**
 * **Accelerates transaction finality through quantum entanglement**  
 * **Optimized for large-scale DeFi, AI-based dApps, and enterprise solutions**  
 
-### **🔹 Near-Zero Gas Fees**
+### **Near-Zero Gas Fees**
 * **AI-driven execution reduces computational overhead**  
 * **Quantum Batch Processing minimizes blockchain congestion**  
 
-### **🔹 Future-Proof Security Against Quantum Attacks**
+### **Future-Proof Security Against Quantum Attacks**
 * **Prevents potential quantum decryption attacks on smart contracts**  
 * **Utilizes Post-Quantum Cryptography (PQC) for transaction validation**  
 
@@ -106,9 +106,9 @@ Where:
 ## **4. Implementation in NovaNet**
 QAEL is fully integrated into NovaNet’s **Quantum Blockchain Infrastructure**:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
-🔹 **Smart Contract Execution: QAEL ensures ultra-fast and cost-efficient processing**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for High-Scalability Transactions)**  
+* **Smart Contract Execution: QAEL ensures ultra-fast and cost-efficient processing**  
 
 * **NovaNet provides the world’s first hybrid quantum-classical execution layer**  
 
@@ -121,31 +121,31 @@ QAEL is fully integrated into NovaNet’s **Quantum Blockchain Infrastructure**:
 * **Enhancing blockchain scalability and smart contract efficiency**  
 * **Future-proofing transaction security with Post-Quantum Cryptography (PQC)**  
 
-🌍 **QAEL is leading the evolution of quantum-powered smart contract execution!**  
+**QAEL is leading the evolution of quantum-powered smart contract execution!**  
 
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QAVM)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-DPoS)  
-🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEVP)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Assisted Virtual Machine (QAVM)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QAVM)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)  
+🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QEVP)  
 
 ---
 
 ## **7. How to Contribute**
 QAEL is **open-source**, and we welcome contributions! You can help by:  
-✔ **Forking the repository and submitting pull requests.**  
-✔ **Improving documentation and updating quantum execution models.**  
-✔ **Providing research on hybrid quantum-classical computing for blockchain.**  
+* **Forking the repository and submitting pull requests.**  
+* **Improving documentation and updating quantum execution models.**  
+* **Providing research on hybrid quantum-classical computing for blockchain.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **QAEL is redefining smart contract execution with quantum-enhanced performance!**
+**QAEL is redefining smart contract execution with quantum-enhanced performance!**
