@@ -127,9 +127,9 @@ Where:
 ---
 
 ## **6. Future Research & Enhancements**
-- **AI-Optimized Quantum Hash-Based Signatures** – Using machine learning to refine cryptographic entropy structures.
-- **Quantum-ZK Proof Scaling for Private Transactions** – Enhancing confidential smart contract execution.
-- **Post-Quantum Digital Identity Security** – Implementing QKD-based authentication for validator ID management.
+- AI-Optimized Quantum Hash-Based Signatures – Using machine learning to refine cryptographic entropy structures.
+- Quantum-ZK Proof Scaling for Private Transactions – Enhancing confidential smart contract execution.
+- Post-Quantum Digital Identity Security – Implementing QKD-based authentication for validator ID management.
 
 ---
 
