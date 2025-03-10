@@ -121,10 +121,10 @@ Where:
 ## **3. Implementation in NovaNet**
 AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain Infrastructure**:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Transparent Voting)**  
-🔹 **Validator Selection: AI + Quantum-Assisted Validator Pools (QEVP)**  
-🔹 **Governance Voting: AI-Enhanced Proposal Evaluation & Security**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Transparent Voting)**  
+* **Validator Selection: AI + Quantum-Assisted Validator Pools (QEVP)**  
+* **Governance Voting: AI-Enhanced Proposal Evaluation & Security**  
 
 * **NovaNet provides the world’s first AI-driven, quantum-assisted governance model**  
 
@@ -137,7 +137,7 @@ AI-Powered Governance is fully integrated into **NovaNet’s Quantum Blockchain 
 * **Encouraging voter participation with AI-driven engagement rewards**  
 * **Protecting blockchain governance from Sybil attacks and fraud**  
 
-🌍 **AIPG ensures a fair, intelligent, and decentralized governance model!**  
+**AIPG ensures a fair, intelligent, and decentralized governance model!**  
 
 ---
 
