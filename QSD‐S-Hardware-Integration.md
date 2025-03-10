@@ -24,7 +24,7 @@ Traditional **software-based random number generators (PRNGs)** introduce the fo
 | **Performance for Delegation Validation** | Slow entropy generation | **AI-optimized high-throughput entropy** |
 | **Resistance to Validator Collusion** | Validators can game delegation | **Non-deterministic quantum randomness prevents manipulation** |
 
-✅ **Nvidia Orin-based QRNG processing eliminates these risks** by **generating true quantum entropy for validator-delegator authentication**.
+* **Nvidia Orin-based QRNG processing eliminates these risks** by **generating true quantum entropy for validator-delegator authentication**.
 
 ---
 
@@ -59,7 +59,7 @@ Where:
 - \( H(QKD_{key}) \) is the **quantum-generated validator identity hash**.
 - \( QRNG_{entropy} \) is **high-entropy randomness processed by Nvidia Orin**.
 
-✅ **Prevents fake delegator pools and Sybil-based validator takeovers**.
+* **Prevents fake delegator pools and Sybil-based validator takeovers**.
 
 ---
 
@@ -82,7 +82,7 @@ Where:
 - \( H(Delegation_{history}) \) stores **hashed delegation cycles**.
 - \( AI_{anomaly\_detection} \) detects **irregular stake patterns**.
 
-✅ **Ensures validator transparency and prevents stake pooling exploits**.
+* **Ensures validator transparency and prevents stake pooling exploits**.
 
 ---
 
@@ -100,7 +100,7 @@ Where:
 - \( S(d_i) \) is the **delegator’s stake weight**.
 - \( Q(d_i, v_j) \) is **Nvidia Orin-processed quantum randomness**.
 
-✅ **Prevents validators from biasing delegation towards pre-selected pools**.
+* **Prevents validators from biasing delegation towards pre-selected pools**.
 
 ---
 
@@ -129,7 +129,7 @@ QSD-S is **fully integrated into NovaNet’s validator nodes**, using **Nvidia O
 | **AI-Based Validator Fraud Detection** | **Nvidia Orin scans stake transactions for manipulation patterns**. |
 | **Quantum-Protected Validator Reputation System** | Uses **quantum hashing to maintain trust metrics**. |
 
-✅ **This ensures NovaNet validator security remains quantum-resistant and tamper-proof**.
+* **This ensures NovaNet validator security remains quantum-resistant and tamper-proof**.
 
 ---
 
@@ -147,6 +147,6 @@ QSD-S is **fully integrated into NovaNet’s validator nodes**, using **Nvidia O
 - **AI-driven fraud detection for stake centralization and delegation manipulation**.
 
 📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki) 📖
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 📖
 - [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 🔐
 - [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 🏛️
