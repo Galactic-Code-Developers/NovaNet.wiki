@@ -3,8 +3,9 @@
 ## **Introduction**
 Post-Quantum Cryptographic Protection (**PQCP**) is NovaNet’s **security framework** designed to ensure that blockchain transactions, smart contracts, and cryptographic keys remain **resistant to quantum computing attacks**.  
 
-Quantum computers pose a major threat to traditional cryptography. Algorithms such as RSA, ECC, and SHA-256 can be broken using Shor’s and Grover’s algorithms.  
-NovaNet integrates **Post-Quantum Cryptographic Protection (PQCP)** to:  
+Quantum computers pose a major threat to traditional cryptography. Shor's and Grover's algorithms can break algorithms such as RSA, ECC, and SHA-256.
+
+### NovaNet integrates **Post-Quantum Cryptographic Protection (PQCP)** to:  
 
 * **Prevent quantum-based decryption attacks on blockchain transactions**  
 * **Secure smart contracts, validator nodes, and cross-chain bridges**  
@@ -120,22 +121,22 @@ Where:
 ## **4. Implementation in NovaNet**
 Post-Quantum Cryptographic Protection (PQCP) is fully integrated into **NovaNet’s security model**:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Secure Transactions)**  
-🔹 **Smart Contracts: PQCP ensures long-term quantum-resistant security**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Secure Transactions)**  
+* **Smart Contracts: PQCP ensures long-term quantum-resistant security**  
 
 * **NovaNet is a quantum-secured blockchain ready for future threats**  
 
 ---
 
 ## **5. Conclusion: Why PQCP is Essential for Blockchain Security**
-🚀 **NovaNet’s Post-Quantum Cryptographic Protection ensures:**  
+**NovaNet’s Post-Quantum Cryptographic Protection ensures:**  
 * **Quantum-resistant transactions using Lattice-Based Cryptography**  
 * **Secure key exchange and wallet protection against quantum attacks**  
 * **Quantum-Resistant Zero-Knowledge Proofs for privacy**  
 * **Long-term security for smart contracts, validators, and cross-chain bridges**  
 
-🌍 **PQCP sets the standard for future-proof blockchain security!**  
+**PQCP sets the standard for future-proof blockchain security!**  
 
 ---
 
@@ -153,7 +154,7 @@ PQCP is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on Post-Quantum Cryptography (PQC).**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
@@ -162,4 +163,4 @@ PQCP is **open-source**, and we welcome contributions! You can help by:
 📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **PQCP is redefining blockchain security in the quantum age!**
+**PQCP is redefining blockchain security in the quantum age!**
