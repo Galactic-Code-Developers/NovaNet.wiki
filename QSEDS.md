@@ -31,10 +31,10 @@ QSEDS solves these issues by integrating Quantum Key Distribution (QKD), Quantum
 
 ## **2. How QSEDS Works**
 ### **2.1 Quantum-Assisted Entangled Data Synchronization**
-QSEDS ensures that **stored data is entangled across multiple storage nodes**, meaning that modifications, retrievals, and verifications remain synchronized across the NovaNet blockchain.
+QSEDS ensures that stored data is entangled across multiple storage nodes, meaning that modifications, retrievals, and verifications remain synchronized across the NovaNet blockchain.
 
 #### **Mathematical Model for Quantum Entangled Data Storage**
-Data nodes $$D_i$$ and $$D_j$$ share an **entangled data state**, where:
+Data nodes $$D_i$$ and $$D_j$$ share an entangled data state, where:
 
 $$\Psi_{QSEDS} = \frac{1}{\sqrt{2}} (|D_i, 1\rangle |D_j, 1\rangle + |D_i, 0\rangle |D_j, 0\rangle)$$
 
@@ -59,12 +59,12 @@ Where:
 
 ## **3. Security Enhancements of QSEDS**
 ### **3.1 Prevention of Data Tampering**
-- **Quantum entanglement ensures stored data remains consistent across nodes**.
-- **Any attempt to alter stored information collapses the entangled state**, triggering an **integrity alert**.
+- Quantum entanglement ensures stored data remains consistent across nodes.
+- Any attempt to alter stored information collapses the entangled state, triggering an **integrity alert.
 
 ### **3.2 Quantum Key Distribution (QKD) for Data Authentication**
-- **QKD enables quantum-secured key exchanges**, preventing **man-in-the-middle attacks**.
-- **Keys are generated via quantum randomness, ensuring unpredictability**.
+- QKD enables quantum-secured key exchanges, preventing man-in-the-middle attacks.
+- Keys are generated via quantum randomness, ensuring unpredictability.
 
 ### **3.3 Resistance to Quantum Decryption Attacks**
 - **All stored data is encrypted using lattice-based cryptography**, resistant to **quantum adversarial decryption**.
@@ -72,30 +72,30 @@ Where:
 ---
 
 ## **4. Implementation in NovaNet’s Decentralized Storage**
-QSEDS is integrated within the **NovaNet’s decentralized data storage system**, ensuring **secure, immutable, and quantum-resistant data coordination**.
+QSEDS is integrated within the NovaNet’s decentralized data storage system, ensuring secure, immutable, and quantum-resistant data coordination.
 
 | **NovaNet Component**            | **QSEDS Implementation** |
 |----------------------------------|--------------------------------|
-| **Quantum Random Number Generation (QRNG)** | Provides **entropy for secure key generation**. |
-| **Quantum Key Distribution (QKD)** | Ensures **tamper-proof authentication and access control**. |
-| **Lattice-Based Cryptographic Encryption** | Protects **stored data from quantum decryption threats**. |
-| **Entangled Storage Nodes** | Synchronize **data across multiple decentralized locations**. |
+| **Quantum Random Number Generation (QRNG)** | Provides entropy for secure key generation. |
+| **Quantum Key Distribution (QKD)** | Ensures tamper-proof authentication and access control. |
+| **Lattice-Based Cryptographic Encryption** | Protects stored data from quantum decryption threats. |
+| **Entangled Storage Nodes** | Synchronize data across multiple decentralized locations. |
 
 ---
 
 ## **5. Quantum-Optimized Data Retrieval & Synchronization**
-- QSEDS **ensures that all data modifications are entangled**, preventing inconsistencies.
-- Data retrievals are **secured using quantum-resistant authentication keys**.
+- QSEDS ensures that all data modifications are entangled, preventing inconsistencies.
+- Data retrievals are secured using quantum-resistant authentication keys.
 
 ### **Mathematical Model for Quantum Storage Verification**
-To verify **data integrity**, QSEDS uses:
+To verify data integrity, QSEDS uses:
 
 $$V_{QSEDS}(D_x) = H(E_{QSEDS}(D_x)) \times Q_{rand}(D_x)$$
 
 Where:
-- $$H(E_{QSEDS}(D_x))$$ is the **quantum-hashed encrypted data state**.
-- $$Q_{rand}(D_x)$$ is the **QRNG-generated entropy factor ensuring tamper-proof verification**.
-- **If verification fails, data integrity is compromised, triggering an automatic rollback**.
+- $$H(E_{QSEDS}(D_x))$$ is the quantum-hashed encrypted data state.
+- $$Q_{rand}(D_x)$$ is the QRNG-generated entropy factor ensuring tamper-proof verification.
+- If verification fails, data integrity is compromised, triggering an automatic rollback.
 
 ---
 
@@ -108,13 +108,13 @@ Where:
 
 ## **7. Conclusion**
 **Quantum Secure Entangled Data Storage (QSEDS) ensures:**
-- **Quantum-entangled data synchronization across storage nodes**.
-- **Post-quantum encryption to prevent quantum decryption attacks**.
-- **Tamper-proof data integrity using quantum-secured authentication**.
+- Quantum-entangled data synchronization across storage nodes.
+- Post-quantum encryption to prevent quantum decryption attacks.
+- Tamper-proof data integrity using quantum-secured authentication.
 
 QSEDS is a revolutionary advancement in decentralized storage security, ensuring quantum-protected, immutable, and scalable data storage solutions.
 
-📖 **For full implementation details**, refer to:
-- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki)
+**For full implementation details**, refer to:
+- [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki)
 - [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD)
 - [Post-Quantum Cryptographic Standards](https://pq-crystals.org/)
