@@ -6,8 +6,8 @@ Post-quantum signatures (PQ-Sigs) ensure cryptographic security even against qua
 ### **1.1 Why Post-Quantum Signatures?**
 Traditional cryptographic signatures (**ECDSA, RSA**) rely on **integer factorization** and **elliptic curve cryptography (ECC)**, both of which are **vulnerable to quantum computing** via **Shor’s Algorithm**.
 
-🔹 **PQ-Sigs use lattice-based, hash-based, and multivariate polynomial cryptography to secure blockchain transactions.**  
-🔹 **NovaNet's PQ-Sigs implementation ensures future-proof validator authentication, governance voting, and AI-powered transaction security.**  
+* **PQ-Sigs use lattice-based, hash-based, and multivariate polynomial cryptography to secure blockchain transactions.**  
+* **NovaNet's PQ-Sigs implementation ensures future-proof validator authentication, governance voting, and AI-powered transaction security.**  
 
 ---
 
@@ -63,18 +63,18 @@ NovaNet smart contracts use **PQ-Sigs** for **secure execution**. The AI-based c
 ## **5. AI-Driven PQ-Sig Fraud Detection**
 NovaNet uses AI models to detect anomalies in post-quantum signatures, ensuring that forged transactions are instantly identified and rejected.
 
-🔹 **AI-based PQ-Sig anomaly detection prevents Sybil attacks.**  
-🔹 **AI-enhanced validator fraud detection ensures signature consistency across blocks.**  
-🔹 **PQ-Sig smart contract signing ensures that governance votes remain tamper-proof.**  
+* **AI-based PQ-Sig anomaly detection prevents Sybil attacks.**  
+* **AI-enhanced validator fraud detection ensures signature consistency across blocks.**  
+* **PQ-Sig smart contract signing ensures that governance votes remain tamper-proof.**  
 
 ---
 
 ## **6. PQ-Sigs for Cross-Chain Security**
 NovaNet supports quantum-resistant cross-chain transactions using PQ-Sigs, ensuring quantum-secure interoperability with Ethereum, Polkadot, and Cosmos.
 
-🔹 **PQ-Sig verification for Ethereum-based assets bridged into NovaNet**  
-🔹 **Quantum-safe validator authentication across multiple blockchains**  
-🔹 **AI-assisted PQ-Sig verification in smart contract cross-chain executions**  
+* **PQ-Sig verification for Ethereum-based assets bridged into NovaNet**  
+* **Quantum-safe validator authentication across multiple blockchains**  
+* **AI-assisted PQ-Sig verification in smart contract cross-chain executions**  
 
 ---
 
