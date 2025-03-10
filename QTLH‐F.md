@@ -84,10 +84,10 @@ This ensures that blockchain transactions, validator rotations, and time-sensiti
 ---
 
 ## **Future Research & Enhancements**
-🔹 **Quantum-Secure Multi-Party Computation (MPC) for QTLH-F**  
-🔹 **AI-Optimized Dynamic Time-Lock Adjustments for Governance & Validator Security**  
-🔹 **Integration with Zero-Knowledge Proofs for Privacy-Preserving Time-Lock Hashing**  
-🔹 **Quantum-Assisted Key Management for Decentralized Identity Solutions**  
+* **Quantum-Secure Multi-Party Computation (MPC) for QTLH-F**  
+* **AI-Optimized Dynamic Time-Lock Adjustments for Governance & Validator Security**  
+* **Integration with Zero-Knowledge Proofs for Privacy-Preserving Time-Lock Hashing**  
+* **Quantum-Assisted Key Management for Decentralized Identity Solutions**  
 
 ---
 
