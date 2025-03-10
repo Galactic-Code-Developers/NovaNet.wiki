@@ -7,12 +7,12 @@ A detailed breakdown of **QSD-S’s validator fraud detection mechanisms**, ensu
 ### **1. Overview of Validator Fraud Risks in Delegation Systems**
 Traditional **Delegated Proof-of-Stake (DPoS) models** suffer from various security vulnerabilities that allow validators to **exploit delegation rules** for unfair advantages. Some common fraud tactics include:
 
-- **Stake Pooling Attacks** – Validators create **artificial delegators** to boost their stake power unfairly.
-- **Collusion-Based Delegation Manipulation** – Large validators coordinate to **rotate delegation assignments** within trusted entities.
-- **Sybil Delegation Exploits** – Validators generate **multiple fake identities** to **gain a disproportionate share of delegations**.
-- **Delegation Bribery & Off-Chain Influence** – Delegators are incentivized **off-chain** to stake in ways that benefit malicious actors.
+- **Stake Pooling Attacks** – Validators create artificial delegators to boost their stake power unfairly.
+- **Collusion-Based Delegation Manipulation** – Large validators coordinate to rotate delegation assignments within trusted entities.
+- **Sybil Delegation Exploits** – Validators generate multiple fake identities** to gain a disproportionate share of delegations.
+- **Delegation Bribery & Off-Chain Influence** – Delegators are incentivized **off-chain to stake in ways that benefit malicious actors.
 
-QSD-S eliminates these vulnerabilities by integrating **Quantum-Assisted Fraud Detection (QAFD)**.
+QSD-S eliminates these vulnerabilities by integrating Quantum-Assisted Fraud Detection (QAFD).
 
 ---
 
@@ -37,7 +37,7 @@ QAFD is **a multi-layered fraud detection system** that leverages:
 2. **Mathematical Model for Validator Identity Verification**
    A delegator **$$d_i$$** is authenticated against validator $$v_j$$:
 
-   $$ID_{QSD-S}(d_i, v_j) = H(QKD_{key}) \times QRNG_{entropy}$$
+$$ID_{QSD-S}(d_i, v_j) = H(QKD_{key}) \times QRNG_{entropy}$$
 
    Where:
    - $$H(QKD_{key})$$ is the **hash commitment of the quantum-generated identity key**.
@@ -58,7 +58,7 @@ QAFD is **a multi-layered fraud detection system** that leverages:
 2. **Mathematical Model for Delegation Randomization**
    A delegator $$d_i$$ is securely assigned to validator $$v_j$$:
 
-   $$P_{QSD-S}(d_i, v_j) = \frac{S(d_i) \times Q(d_i, v_j)}{\sum_{j=1}^{N} S(d_i) \times Q(d_i, v_j)}$$
+$$P_{QSD-S}(d_i, v_j) = \frac{S(d_i) \times Q(d_i, v_j)}{\sum_{j=1}^{N} S(d_i) \times Q(d_i, v_j)}$$
 
    Where:
    - $$S(d_i)$$ is the **delegator’s stake**.
@@ -85,7 +85,7 @@ QAFD is **a multi-layered fraud detection system** that leverages:
 3. **Mathematical Model for AI-Assisted Delegation Fraud Scoring**
    Each validator $$v_j$$ receives a fraud score:
 
-   $$Fraud_{score}(v_j) = H(Delegation_{history}) \times AI_{anomaly\_detection}$$
+$$Fraud_{score}(v_j) = H(Delegation_{history}) \times AI_{anomaly\_detection}$$
 
    Where:
    - $$H(Delegation_{history})$$ stores **hashed delegation patterns**.
@@ -108,7 +108,7 @@ QAFD is **a multi-layered fraud detection system** that leverages:
 2. **Mathematical Model for Quantum Delegation Rotation**
    Delegation assignments refresh every **epoch $$E$$)**:
 
-   $$R(d_i, E) = Q_{rand}(E) \times P_{QSD-S}(d_i, v_j)$$
+$$R(d_i, E) = Q_{rand}(E) \times P_{QSD-S}(d_i, v_j)$$
 
    Where:
    - $$Q_{rand}(E)$$ is the **epoch-based QRNG entropy function**.
@@ -146,7 +146,7 @@ QSD-S is fully integrated into **NovaNet’s Quantum Delegated Proof-of-Stake (Q
 
 QSD-S is a game-changer in validator security, ensuring trust, decentralization, and quantum resilience in NovaNet’s governance system.
 
-📖 **For full implementation details**, refer to:
+**For full implementation details**, refer to:
 - [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki) 
 - [Quantum Secure Delegation (QSD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QSD) 
 - [Quantum Key Distribution (QKD)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QKD) 
