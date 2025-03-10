@@ -83,15 +83,15 @@ $$\Psi_{sync} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |B_i\\rangle$$
 ---
 
 ## **3. Security & Performance Advantages of QEL**
-### **🔹 Quantum-Secured Data Integrity**
+### **Quantum-Secured Data Integrity**
 * **Any modification to past transactions invalidates the entire ledger**  
 * **Impossible for attackers to forge transaction history**  
 
-### **🔹 Near-Instantaneous Finality**
+### **Near-Instantaneous Finality**
 * **Eliminates block confirmation delays**  
 * **Ensures rapid ledger updates across all nodes**  
 
-### **🔹 Future-Proof Against Quantum Attacks**
+### **Future-Proof Against Quantum Attacks**
 * **Quantum Hashing prevents blockchain vulnerabilities**  
 * **Ledger security remains intact even in a post-quantum world**  
 
@@ -100,22 +100,22 @@ $$\Psi_{sync} = \\frac{1}{\\sqrt{N}} \\sum_{i=1}^{N} |B_i\\rangle$$
 ## **4. Implementation in NovaNet**
 Quantum Entangled Ledger (QEL) is fully integrated into NovaNet’s infrastructure:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Scalable Transactions)**  
-🔹 **Validator Authentication: QEL ensures secure block validation & record-keeping**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Scalable Transactions)**  
+* **Validator Authentication: QEL ensures secure block validation & record-keeping**  
 
 * **NovaNet’s blockchain ledger is the first to integrate quantum entanglement principles.**  
 
 ---
 
 ## **5. Why QEL is the Future of Blockchain Data Security**
-🚀 **NovaNet’s QEL transforms blockchain technology by:**  
+**NovaNet’s QEL transforms blockchain technology by:**  
 * **Using Quantum Entanglement to ensure transaction integrity**  
 * **Eliminating block confirmation delays via Quantum Ledger Synchronization**  
 * **Integrating Quantum Hashing to prevent future quantum attacks**  
 * **Providing ultra-secure and scalable ledger technology**  
 
-🌍 **QEL is setting the foundation for the next-generation quantum blockchain!**  
+**QEL is setting the foundation for the next-generation quantum blockchain!**  
 
 ---
 
@@ -133,7 +133,7 @@ QEL is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on quantum entanglement applications in blockchain.**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
 
 ---
 
