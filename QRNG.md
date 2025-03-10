@@ -1,4 +1,4 @@
-# Quantum Random Number Generation (QRNG) in NovaNet Chain
+# Quantum Random Number Generation (QRNG) in NovaNet
 
 ## **Overview**
 Quantum Random Number Generation (QRNG) is a cryptographic mechanism that leverages the principles of quantum mechanics to produce truly unpredictable random numbers. Unlike traditional pseudo-random number generators (PRNGs), which rely on deterministic algorithms, QRNG extracts randomness from quantum states, ensuring unbiased and tamper-proof randomness.
