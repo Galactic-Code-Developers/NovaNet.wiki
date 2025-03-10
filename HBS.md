@@ -3,7 +3,7 @@
 ## **Introduction**
 Hash-based signatures (HBS) are quantum-resistant cryptographic signature schemes that provide secure, efficient, and post-quantum safe authentication for blockchain transactions and smart contracts.  
 
-Traditional digital signature schemes like **ECDSA and RSA** are vulnerable to **quantum computing attacks**, specifically **Shor’s Algorithm**, which can efficiently break these cryptographic systems.  
+Traditional digital signature schemes like ECDSA and RSA are vulnerable to quantum computing attacks, specifically Shor’s Algorithm, which can efficiently break these cryptographic systems.  
 NovaNet integrates **Hash-Based Signatures (XMSS & SPHINCS+)** to:  
 
 * **Ensure post-quantum security for blockchain transactions**  
@@ -97,9 +97,9 @@ $$S_{SPHINCS} = H(M, WOTS^+_i)$$
 ## **4. Implementation in NovaNet**
 NovaNet replaces **traditional ECDSA-based signatures** with **XMSS and SPHINCS+** for secure blockchain transactions.
 
-🔹 **Validator Authentication**: Validators sign blocks using XMSS for long-term security.  
-🔹 **Smart Contract Execution**: SPHINCS+ is used for stateless, scalable contract signing.  
-🔹 **Cross-Chain Messaging**: Secure quantum-resistant bridging between networks.  
+* **Validator Authentication**: Validators sign blocks using XMSS for long-term security.  
+* **Smart Contract Execution**: SPHINCS+ is used for stateless, scalable contract signing.  
+* **Cross-Chain Messaging**: Secure quantum-resistant bridging between networks.  
 
 * **Ensures long-term security for all blockchain operations**  
 
@@ -112,7 +112,7 @@ NovaNet replaces **traditional ECDSA-based signatures** with **XMSS and SPHINCS+
 * **No Private Key Exposure** – Prevents cryptographic key reuse attacks.  
 * **Optimized for Blockchain Transactions** – Low overhead and efficient verification.  
 
-🌍 **XMSS & SPHINCS+ are redefining cryptographic security for decentralized applications!**  
+**XMSS & SPHINCS+ are redefining cryptographic security for decentralized applications!**  
 
 ---
 
@@ -139,4 +139,4 @@ NovaNet’s **Post-Quantum Cryptographic Security** is **open-source**, and we w
 📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **XMSS & SPHINCS+ are redefining blockchain security in a post-quantum world!**
+**XMSS & SPHINCS+ are redefining blockchain security in a post-quantum world!**
