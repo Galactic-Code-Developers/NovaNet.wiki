@@ -52,7 +52,7 @@ $$E_{QSEDS}(M) = A \cdot M + e \mod q$$
 
 Where:
 - $$A$$ is a **random lattice matrix**.
-- $$e$$) is a **small noise vector ensuring post-quantum security**.
+- $$e$$ is a **small noise vector ensuring post-quantum security**.
 - The encryption scheme is **immune to quantum decryption attacks**.
 
 ---
