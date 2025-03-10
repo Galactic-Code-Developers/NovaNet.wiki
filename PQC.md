@@ -1,7 +1,7 @@
 # Post-Quantum Cryptography (PQC)
 
 ## **Introduction**
-Post-Quantum Cryptography (**PQC**) refers to cryptographic algorithms designed to be secure against **attacks from quantum computers**.  
+Post-quantum cryptography (**PQC**) refers to cryptographic algorithms designed to be secure against attacks from quantum computers.  
 Traditional cryptographic systems, such as RSA, ECC, and SHA-based encryption, will become obsolete as quantum computers can efficiently break them using algorithms like Shor’s and Grover’s.
 
 NovaNet integrates **Post-Quantum Cryptography (PQC)** to:  
@@ -116,31 +116,31 @@ Where:
 ## **4. Implementation of PQC in NovaNet**
 Post-Quantum Cryptography (PQC) is fully integrated into NovaNet’s infrastructure:
 
-🔹 **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
-🔹 **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Private Transactions)**  
-🔹 **Validator Authentication: Lattice-Based Cryptography for Secure Staking**  
-🔹 **Smart Contracts: XMSS & SPHINCS+ Signatures for Post-Quantum Security**  
+* **Layer-1: NovaChain (Quantum-Secured DPoS Blockchain Core)**  
+* **Layer-2: NovaZK (Quantum-Assisted ZK-Rollups for Private Transactions)**  
+* **Validator Authentication: Lattice-Based Cryptography for Secure Staking**  
+* **Smart Contracts: XMSS & SPHINCS+ Signatures for Post-Quantum Security**  
 
 * **NovaNet provides the most advanced quantum-resistant blockchain security model**  
 
 ---
 
 ## **5. Conclusion: Why Post-Quantum Cryptography is Essential**
-🚀 **NovaNet’s Post-Quantum Cryptography ensures:**  
+**NovaNet’s Post-Quantum Cryptography ensures:**  
 * **Protection against quantum attacks on blockchain networks**  
 * **Secure key exchange and smart contract signing with lattice-based cryptography**  
 * **Quantum-Resistant Zero-Knowledge Proofs for privacy and scalability**  
 * **Long-term security for transactions, identities, and decentralized applications (dApps)**  
 
-🌍 **PQC is the foundation for quantum-secured blockchains!**  
+**PQC is the foundation for quantum-secured blockchains!**  
 
 ---
 
 ## **6. Related Links**
-🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Whitepaper)  
-🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Q-ZKPs)  
-🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/Quantum-DPoS)  
-🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA/wiki/QEVP)  
+🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
+🔗 [Quantum-Assisted ZK-Proofs (Q-ZKPs)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-ZKPs)  
+🔗 [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
+🔗 [Quantum Entangled Validator Pools (QEVP)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QEVP)  
 
 ---
 
@@ -150,13 +150,13 @@ PQC is **open-source**, and we welcome contributions! You can help by:
 * **Improving documentation and updating security models.**  
 * **Providing research on Post-Quantum Cryptography (PQC).**  
 
-🚀 **Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/Blockchain-NovaNet-NOVA)  
+**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
 📢 **Join the NovaNet Community!**  
 💬 **Discord:** [Join Discussion](https://discord.gg/NovaNet)  
-📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNet_Official)  
+📢 **Twitter:** [@NovaNet_Official](https://twitter.com/NovaNetChain)  
 👨‍💻 **Telegram:** [Community Chat](https://t.me/NovaNetChat)  
 
-🌍 **PQC is redefining the security of decentralized blockchain networks!**
+**PQC is redefining the security of decentralized blockchain networks!**
