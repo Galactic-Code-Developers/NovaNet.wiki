@@ -58,6 +58,7 @@ NovaNet is being deployed in four structured phases:
 ## NovaNet Ecosystem
 * **NOVA Token** – Used for staking, validator rewards, and governance.
 * **AI-Powered Governance** – Prevents manipulation of voting power.
+* **SmartID KYC NFTs** – Self-Sovereign Identity (SSI) model for Web3 authentication.
 * **Cross-Chain Interoperability** – Native support for Ethereum, Solana, and Polkadot bridges.
 * **Quantum-Secured Validator Reputation Scoring** – AI-assisted validator performance tracking.
 
