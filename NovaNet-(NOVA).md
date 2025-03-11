@@ -3,7 +3,7 @@
 ## What is NovaNet?
 NovaNet is a next-generation Quantum Blockchain designed to integrate:
 * Quantum-Assisted Smart Contracts
-* AI-Optimized Consensus (Q-DPoS)
+* AI-Optimized Consensus [(Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q%E2%80%90DPoS)
 * Quantum-Resistant Cryptography
 * ZK-Rollups for Privacy Transactions
 * Gasless Transactions and a Sustainable Validator Economy
@@ -78,7 +78,7 @@ Start contributing: [GitHub Repository](https://github.com/Galactic-Code-Develop
 ## Additional Resources
 🔗 [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Whitepaper)  
 🔗 [Glossary of Terms](https://github.com/Galactic-Code-Developers/NovaNet/wiki/NovaNet-Quantum-Blockchain-Glossary)  
-🔗 [Consensus Mechanism Overview](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Quantum-DPoS)  
+🔗 [Consensus Mechanism Overview](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q%E2%80%90DPoS)  
 🔗 [NovaNet Core](https://github.com/Galactic-Code-Developers/NovaNet-Core)  
 🔗 [NovaNet Validator](https://github.com/Galactic-Code-Developers/NovaNet-Validator)  
 
