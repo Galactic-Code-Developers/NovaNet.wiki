@@ -132,5 +132,5 @@ NovaNet’s AI-powered validator governance enhances security, decentralization,
 
 For full implementation details, refer to:
 - [NovaNet Whitepaper](https://github.com/Galactic-Code-Developers/NovaNet-Core/wiki)
-- [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q-DPoS)
+- [Quantum Delegated Proof-of-Stake (Q-DPoS)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/Q%E2%80%90DPoS)
 - [Quantum-Assisted Delegation Rotation (QADR)](https://github.com/Galactic-Code-Developers/NovaNet/wiki/QADR)
