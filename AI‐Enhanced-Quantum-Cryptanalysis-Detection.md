@@ -41,13 +41,11 @@ AI analyzes cryptographic performance metrics and detects inconsistencies that s
 #### Mathematical Model for AI-Based Cryptographic Anomaly Detection
 A cryptographic function is assessed for quantum vulnerabilities using:
 
-\[
-C_{QuantumRisk}(X) = H_{PQCP}(X) \times AI_{Anomaly}(X)
-\]
+$$C_{QuantumRisk}(X) = H_{PQCP}(X) \times AI_{Anomaly}(X)$$
 
 Where:
-- \( H_{PQCP}(X) \) represents the hash function of post-quantum cryptographic security
-- \( AI_{Anomaly}(X) \) detects deviations in cryptographic entropy that may indicate quantum interference
+- $$H_{PQCP}(X)$$ represents the hash function of post-quantum cryptographic security
+- $$AI_{Anomaly}(X)$$ detects deviations in cryptographic entropy that may indicate quantum interference
 
 This allows AI to flag cryptographic structures that may be vulnerable to quantum attacks.
 
@@ -59,12 +57,10 @@ Once a quantum threat is detected, AI dynamically adjusts cryptographic defenses
 #### Mathematical Model for AI-Assisted Cryptographic Reinforcement
 The cryptographic defense response is calculated as:
 
-\[
-Defense_{PQ}(X) = C_{QuantumRisk}(X) \times AI_{Mitigation}(X)
-\]
+$$Defense_{PQ}(X) = C_{QuantumRisk}(X) \times AI_{Mitigation}(X)$$
 
 Where:
-- \( AI_{Mitigation}(X) \) represents the AI-assisted optimization of cryptographic resilience
+- $$AI_{Mitigation}(X)$$ represents the AI-assisted optimization of cryptographic resilience
 - The system automatically strengthens encryption and adjusts security parameters in real time
 
 This ensures that NovaNet remains resilient even as quantum threats evolve.
@@ -77,13 +73,11 @@ AI continuously evaluates cryptographic key exchanges to prevent quantum-based d
 #### Mathematical Model for AI-Assisted Key Exchange Security
 AI evaluates key exchange integrity using:
 
-\[
-K_{Secure}(X) = H_{Lattice}(X) \times AI_{KeyMonitor}(X)
-\]
+$$K_{Secure}(X) = H_{Lattice}(X) \times AI_{KeyMonitor}(X)$$
 
 Where:
-- \( H_{Lattice}(X) \) represents the hash of a lattice-based post-quantum cryptographic key
-- \( AI_{KeyMonitor}(X) \) ensures key integrity by flagging quantum decryption attempts
+- $$H_{Lattice}(X)$$ represents the hash of a lattice-based post-quantum cryptographic key
+- $$AI_{KeyMonitor}(X)$$ ensures key integrity by flagging quantum decryption attempts
 
 This prevents malicious actors from intercepting cryptographic keys through quantum-powered brute force techniques.
 
