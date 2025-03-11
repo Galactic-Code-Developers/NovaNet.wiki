@@ -9,14 +9,14 @@ Traditional blockchain virtual machines (e.g., **EVM, WASM**) suffer from:
 * Vulnerability to future quantum attacks  
 
 **NovaNet QAVM solves these challenges by:**
-* Integrating Quantum-Assisted Processing** for ultra-fast smart contract execution  
+* Integrating Quantum-Assisted Processing for ultra-fast smart contract execution  
 * Optimizing gas fees through AI-driven computation scaling  
 * Securing transactions with Post-Quantum Cryptography (PQC)  
 
 ---
 
 ## **1. How QAVM Works**
-QAVM introduces a hybrid **Quantum-Classical Execution Model**, which accelerates computations using **Quantum Dot Processors (QD-PUs)** while maintaining compatibility with classical blockchain infrastructure.
+QAVM introduces a hybrid Quantum-Classical Execution Model, which accelerates computations using Quantum Dot Processors (QD-PUs) while maintaining compatibility with classical blockchain infrastructure.
 
 ### **Step 1: Smart Contract Compilation & Quantum Optimization**
 When a smart contract is deployed on QAVM:
@@ -69,8 +69,8 @@ NovaNet **protects smart contract execution with:
 
 $$H_q = H_m \\times QR_h$$
 
-* **Prevents smart contract vulnerabilities to quantum attacks**  
-* **Ensures secure transaction verification and data integrity**  
+* Prevents smart contract vulnerabilities to quantum attacks  
+* Ensures secure transaction verification and data integrity  
 
 ---
 
@@ -90,16 +90,16 @@ $$H_q = H_m \\times QR_h$$
 
 ## **3. Key Advantages of QAVM**
 ### **Ultra-Fast Execution with Quantum Parallel Processing**
-* **Processes multiple smart contract operations simultaneously**  
-* **Accelerates complex computations required for DeFi, AI-driven dApps, and more**  
+* Processes multiple smart contract operations simultaneously  
+* Accelerates complex computations required for DeFi, AI-driven dApps, and more  
 
 ### **AI-Based Execution Optimization**
-* **Reduces gas fees by up to 80%** through AI-driven execution scheduling  
-* **Ensures workload balancing between quantum and classical processors**  
+* Reduces gas fees by up to 80%** through AI-driven execution scheduling  
+* Ensures workload balancing between quantum and classical processors  
 
 ### **Future-Proof Security with Post-Quantum Cryptography**
-* **Protects against attacks from future quantum computers**  
-* **Ensures that QAVM-based transactions remain tamper-proof**  
+* Protects against attacks from future quantum computers  
+* Ensures that QAVM-based transactions remain tamper-proof  
 
 ---
 
@@ -114,11 +114,11 @@ QAVM is fully integrated into NovaNet’s **Quantum Blockchain Infrastructure**:
 ---
 
 ## **5. Conclusion: Why QAVM is the Future of Smart Contract Execution**
-**QAVM solves traditional virtual machine limitations by:**  
-* **Leveraging Quantum Computing for ultra-fast execution**  
-* **Reducing gas fees with AI-driven execution scaling**  
-* **Securing transactions with Post-Quantum Cryptography (PQC)**  
-* **Providing a hybrid Quantum-Classical execution environment for dApps**  
+**QAVM solves traditional virtual machine limitations by:  
+* **Leveraging Quantum Computing for ultra-fast execution  
+* **Reducing gas fees with AI-driven execution scaling  
+* Securing transactions with Post-Quantum Cryptography (PQC)  
+* Providing a hybrid Quantum-Classical execution environment for dApps  
 
 **QAVM is the first truly Quantum-Optimized Smart Contract Execution Layer!**  
 
@@ -134,11 +134,11 @@ QAVM is fully integrated into NovaNet’s **Quantum Blockchain Infrastructure**:
 
 ## **7. How to Contribute**
 QAVM is **open-source**, and we welcome contributions! You can help by:  
-* **Forking the repository and submitting pull requests.**  
-* **Improving documentation and updating smart contract execution mechanisms.**  
-* **Providing research on quantum computing and blockchain integration.**  
+* Forking the repository and submitting pull requests.  
+* Improving documentation and updating smart contract execution mechanisms.  
+* Providing research on quantum computing and blockchain integration.  
 
-**Start contributing:** [GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
+**Start contributing:**[GitHub Repository](https://github.com/Galactic-Code-Developers/NovaNet)  
 
 ---
 
